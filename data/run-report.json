@@ -1,23 +1,23 @@
 {
-  "startedAt": "2026-11-30T12:56:42.965Z",
-  "finishedAt": "2026-11-30T14:04:05.593Z",
-  "durationSec": 4043,
+  "startedAt": "2026-11-30T18:54:40.709Z",
+  "finishedAt": "2026-11-30T21:26:00.592Z",
+  "durationSec": 9080,
   "skipDeploy": false,
   "totals": {
-    "published": 49372,
-    "previous": 49507,
-    "fetched": 69617,
-    "us": 53911,
-    "added": 275,
-    "removed": 225,
-    "deadLinksCaught": 224,
-    "linksChecked": 7553,
-    "inconclusiveChecks": 0,
-    "awaitingVerification": 3173,
-    "httpRequests": 10273,
+    "published": 49419,
+    "previous": 49372,
+    "fetched": 69685,
+    "us": 53977,
+    "added": 993,
+    "removed": 695,
+    "deadLinksCaught": 229,
+    "linksChecked": 4731,
+    "inconclusiveChecks": 1,
+    "awaitingVerification": 3194,
+    "httpRequests": 7939,
     "files": 275,
-    "indexBytes": 11577942,
-    "manifestBytes": 81971,
+    "indexBytes": 11590645,
+    "manifestBytes": 84329,
     "companiesOk": 69,
     "companiesFailing": 0
   },
@@ -40,28 +40,28 @@
       "name": "Adobe",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 154,
-      "us": 154,
-      "added": 1,
-      "removed": 0,
+      "fetched": 150,
+      "us": 150,
+      "added": 2,
+      "removed": 6,
       "dead": 0,
-      "detailsFetched": 1,
-      "published": 154,
-      "ms": 10588
+      "detailsFetched": 2,
+      "published": 150,
+      "ms": 11459
     },
     {
       "slug": "airbnb",
       "name": "Airbnb",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 198,
-      "us": 96,
-      "added": 0,
-      "removed": 0,
+      "fetched": 194,
+      "us": 92,
+      "added": 2,
+      "removed": 6,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 88,
-      "ms": 1290
+      "published": 85,
+      "ms": 1273
     },
     {
       "slug": "google",
@@ -81,84 +81,84 @@
       "name": "Amazon",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 12428,
-      "us": 12428,
-      "added": 5,
-      "removed": 5,
-      "dead": 0,
+      "fetched": 12443,
+      "us": 12443,
+      "added": 104,
+      "removed": 89,
+      "dead": 3,
       "detailsFetched": 0,
-      "published": 11630,
-      "ms": 237054
+      "published": 11643,
+      "ms": 239031
     },
     {
       "slug": "amd",
       "name": "AMD",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 634,
-      "us": 634,
-      "added": 0,
-      "removed": 0,
+      "fetched": 638,
+      "us": 638,
+      "added": 8,
+      "removed": 4,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 605,
-      "ms": 8000
+      "published": 609,
+      "ms": 7956
     },
     {
       "slug": "american-express",
       "name": "American Express",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 138,
-      "us": 137,
-      "added": 0,
+      "fetched": 148,
+      "us": 147,
+      "added": 10,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 135,
-      "ms": 14841
+      "detailsFetched": 10,
+      "published": 145,
+      "ms": 23277
     },
     {
       "slug": "anduril",
       "name": "Anduril",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2597,
-      "us": 2471,
-      "added": 0,
-      "removed": 1,
+      "fetched": 2602,
+      "us": 2477,
+      "added": 20,
+      "removed": 14,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 2431,
-      "ms": 8318
+      "published": 2437,
+      "ms": 5973
     },
     {
       "slug": "anthropic",
       "name": "Anthropic",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 630,
-      "us": 493,
-      "added": 0,
+      "fetched": 629,
+      "us": 494,
+      "added": 1,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 490,
-      "ms": 1367
+      "published": 491,
+      "ms": 1485
     },
     {
       "slug": "apple",
       "name": "Apple",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4578,
-      "us": 4578,
-      "added": 0,
-      "removed": 0,
-      "dead": 0,
-      "detailsFetched": 0,
-      "published": 3341,
-      "ms": 248324
+      "fetched": 4569,
+      "us": 4569,
+      "added": 18,
+      "removed": 20,
+      "dead": 1,
+      "detailsFetched": 21,
+      "published": 3340,
+      "ms": 407249
     },
     {
       "slug": "applied-materials",
@@ -178,14 +178,14 @@
       "name": "Bank of America",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1966,
-      "us": 673,
-      "added": 1,
-      "removed": 3,
+      "fetched": 1970,
+      "us": 672,
+      "added": 22,
+      "removed": 23,
       "dead": 0,
-      "detailsFetched": 1,
-      "published": 668,
-      "ms": 100939
+      "detailsFetched": 22,
+      "published": 667,
+      "ms": 123803
     },
     {
       "slug": "berkshire-hathaway",
@@ -205,126 +205,126 @@
       "name": "Block",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 183,
+      "fetched": 182,
       "us": 119,
-      "added": 0,
-      "removed": 0,
+      "added": 1,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
       "published": 118,
-      "ms": 348
+      "ms": 231
     },
     {
       "slug": "broadcom",
       "name": "Broadcom",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 460,
-      "us": 281,
-      "added": 0,
-      "removed": 0,
+      "fetched": 471,
+      "us": 290,
+      "added": 10,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 270,
-      "ms": 23350
+      "detailsFetched": 10,
+      "published": 279,
+      "ms": 35632
     },
     {
       "slug": "caterpillar",
       "name": "Caterpillar",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 324,
-      "us": 324,
-      "added": 0,
-      "removed": 1,
+      "fetched": 342,
+      "us": 342,
+      "added": 18,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 303,
-      "ms": 18771
+      "detailsFetched": 18,
+      "published": 320,
+      "ms": 39632
     },
     {
       "slug": "chevron",
       "name": "Chevron",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 106,
+      "fetched": 97,
       "us": 27,
-      "added": 1,
-      "removed": 4,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 1,
+      "detailsFetched": 0,
       "published": 26,
-      "ms": 7343
+      "ms": 6149
     },
     {
       "slug": "cisco",
       "name": "Cisco",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1273,
-      "us": 379,
-      "added": 4,
-      "removed": 53,
+      "fetched": 1304,
+      "us": 403,
+      "added": 35,
+      "removed": 11,
       "dead": 0,
-      "detailsFetched": 7,
-      "published": 374,
-      "ms": 71319
+      "detailsFetched": 38,
+      "published": 398,
+      "ms": 106902
     },
     {
       "slug": "citigroup",
       "name": "Citigroup",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1407,
-      "us": 1407,
-      "added": 0,
-      "removed": 2,
+      "fetched": 1404,
+      "us": 1404,
+      "added": 21,
+      "removed": 24,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 1198,
-      "ms": 77476
+      "detailsFetched": 21,
+      "published": 1196,
+      "ms": 96552
     },
     {
       "slug": "cloudflare",
       "name": "Cloudflare",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 540,
-      "us": 301,
-      "added": 0,
-      "removed": 0,
+      "fetched": 537,
+      "us": 298,
+      "added": 4,
+      "removed": 7,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 299,
-      "ms": 1094
+      "published": 296,
+      "ms": 1309
     },
     {
       "slug": "coca-cola",
       "name": "Coca-Cola",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 56,
-      "us": 56,
-      "added": 0,
-      "removed": 0,
+      "fetched": 61,
+      "us": 61,
+      "added": 6,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 53,
-      "ms": 4726
+      "detailsFetched": 6,
+      "published": 58,
+      "ms": 11515
     },
     {
       "slug": "coinbase",
       "name": "Coinbase",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 257,
-      "us": 193,
-      "added": 0,
-      "removed": 0,
+      "fetched": 256,
+      "us": 192,
+      "added": 1,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 192,
-      "ms": 1219
+      "published": 191,
+      "ms": 1120
     },
     {
       "slug": "costco",
@@ -344,42 +344,42 @@
       "name": "CrowdStrike",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 212,
-      "us": 212,
-      "added": 14,
-      "removed": 2,
+      "fetched": 207,
+      "us": 207,
+      "added": 4,
+      "removed": 9,
       "dead": 0,
-      "detailsFetched": 14,
-      "published": 211,
-      "ms": 27900
+      "detailsFetched": 4,
+      "published": 206,
+      "ms": 16504
     },
     {
       "slug": "databricks",
       "name": "Databricks",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 893,
-      "us": 474,
+      "fetched": 887,
+      "us": 468,
       "added": 1,
-      "removed": 0,
+      "removed": 6,
       "dead": 1,
       "detailsFetched": 0,
-      "published": 453,
-      "ms": 6501
+      "published": 447,
+      "ms": 1639
     },
     {
       "slug": "datadog",
       "name": "Datadog",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 390,
-      "us": 214,
-      "added": 0,
-      "removed": 0,
+      "fetched": 389,
+      "us": 213,
+      "added": 1,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 213,
-      "ms": 1999
+      "published": 212,
+      "ms": 393
     },
     {
       "slug": "discord",
@@ -393,35 +393,35 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 30,
-      "ms": 131
+      "ms": 136
     },
     {
       "slug": "doordash",
       "name": "DoorDash",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 400,
-      "us": 397,
-      "added": 0,
-      "removed": 1,
+      "fetched": 395,
+      "us": 392,
+      "added": 1,
+      "removed": 6,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 327,
-      "ms": 802
+      "published": 322,
+      "ms": 3530
     },
     {
       "slug": "dropbox",
       "name": "Dropbox",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 51,
-      "us": 36,
+      "fetched": 52,
+      "us": 35,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 36,
-      "ms": 1888
+      "published": 35,
+      "ms": 905
     },
     {
       "slug": "eli-lilly",
@@ -441,14 +441,14 @@
       "name": "Epic Games",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 138,
-      "us": 115,
+      "fetched": 135,
+      "us": 112,
       "added": 0,
-      "removed": 0,
+      "removed": 3,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 115,
-      "ms": 1047
+      "published": 112,
+      "ms": 1012
     },
     {
       "slug": "exxon-mobil",
@@ -468,42 +468,42 @@
       "name": "Figma",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 138,
-      "us": 93,
+      "fetched": 136,
+      "us": 92,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 93,
-      "ms": 1973
+      "published": 92,
+      "ms": 964
     },
     {
       "slug": "ge-aerospace",
       "name": "GE Aerospace",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 582,
-      "us": 46,
-      "added": 0,
-      "removed": 0,
+      "fetched": 593,
+      "us": 47,
+      "added": 2,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 3,
-      "published": 45,
-      "ms": 33295
+      "detailsFetched": 4,
+      "published": 46,
+      "ms": 34315
     },
     {
       "slug": "ge-vernova",
       "name": "GE Vernova",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2117,
-      "us": 293,
-      "added": 0,
-      "removed": 1,
+      "fetched": 2131,
+      "us": 299,
+      "added": 13,
+      "removed": 7,
       "dead": 0,
-      "detailsFetched": 62,
-      "published": 292,
-      "ms": 199743
+      "detailsFetched": 78,
+      "published": 298,
+      "ms": 213555
     },
     {
       "slug": "goldman-sachs",
@@ -523,14 +523,14 @@
       "name": "Home Depot",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 946,
-      "us": 946,
-      "added": 0,
-      "removed": 2,
+      "fetched": 945,
+      "us": 945,
+      "added": 13,
+      "removed": 14,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 740,
-      "ms": 50402
+      "detailsFetched": 13,
+      "published": 738,
+      "ms": 62978
     },
     {
       "slug": "ibm",
@@ -557,21 +557,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 82,
-      "ms": 2113
+      "ms": 1333
     },
     {
       "slug": "intel",
       "name": "Intel",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 946,
-      "us": 484,
-      "added": 0,
-      "removed": 1,
+      "fetched": 940,
+      "us": 482,
+      "added": 1,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 7,
-      "published": 471,
-      "ms": 55314
+      "detailsFetched": 6,
+      "published": 469,
+      "ms": 53281
     },
     {
       "slug": "intuit",
@@ -591,42 +591,42 @@
       "name": "Johnson & Johnson",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1479,
-      "us": 370,
-      "added": 1,
-      "removed": 18,
+      "fetched": 1526,
+      "us": 401,
+      "added": 36,
+      "removed": 5,
       "dead": 0,
-      "detailsFetched": 1,
-      "published": 368,
-      "ms": 75439
+      "detailsFetched": 36,
+      "published": 397,
+      "ms": 122160
     },
     {
       "slug": "jpmorgan-chase",
       "name": "JPMorgan Chase",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4966,
-      "us": 4966,
-      "added": 8,
-      "removed": 15,
+      "fetched": 4918,
+      "us": 4918,
+      "added": 75,
+      "removed": 122,
       "dead": 0,
-      "detailsFetched": 8,
-      "published": 4160,
-      "ms": 275397
+      "detailsFetched": 75,
+      "published": 4128,
+      "ms": 340296
     },
     {
       "slug": "kla",
       "name": "KLA",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 497,
-      "us": 496,
-      "added": 1,
-      "removed": 1,
+      "fetched": 494,
+      "us": 493,
+      "added": 4,
+      "removed": 7,
       "dead": 0,
-      "detailsFetched": 2,
-      "published": 488,
-      "ms": 28441
+      "detailsFetched": 5,
+      "published": 485,
+      "ms": 35838
     },
     {
       "slug": "lam-research",
@@ -659,42 +659,42 @@
       "name": "Lyft",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 143,
-      "us": 72,
+      "fetched": 141,
+      "us": 70,
       "added": 0,
-      "removed": 0,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 71,
-      "ms": 382
+      "published": 69,
+      "ms": 127
     },
     {
       "slug": "mastercard",
       "name": "Mastercard",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 613,
-      "us": 211,
-      "added": 0,
-      "removed": 0,
+      "fetched": 513,
+      "us": 158,
+      "added": 1,
+      "removed": 54,
       "dead": 0,
-      "detailsFetched": 2,
-      "published": 208,
-      "ms": 34799
+      "detailsFetched": 4,
+      "published": 155,
+      "ms": 38796
     },
     {
       "slug": "merck",
       "name": "Merck",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 668,
-      "us": 172,
-      "added": 0,
-      "removed": 2,
+      "fetched": 687,
+      "us": 181,
+      "added": 9,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 3,
-      "published": 170,
-      "ms": 37631
+      "detailsFetched": 12,
+      "published": 179,
+      "ms": 50094
     },
     {
       "slug": "meta",
@@ -740,28 +740,28 @@
       "name": "MongoDB",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 423,
-      "us": 169,
-      "added": 0,
-      "removed": 0,
+      "fetched": 419,
+      "us": 167,
+      "added": 2,
+      "removed": 4,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 169,
-      "ms": 1173
+      "published": 167,
+      "ms": 592
     },
     {
       "slug": "morgan-stanley",
       "name": "Morgan Stanley",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 813,
-      "us": 812,
-      "added": 0,
-      "removed": 0,
+      "fetched": 809,
+      "us": 808,
+      "added": 4,
+      "removed": 8,
       "dead": 0,
-      "detailsFetched": 1,
-      "published": 788,
-      "ms": 43513
+      "detailsFetched": 5,
+      "published": 785,
+      "ms": 50455
     },
     {
       "slug": "netflix",
@@ -781,70 +781,70 @@
       "name": "Notion",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 173,
-      "us": 85,
-      "added": 0,
-      "removed": 0,
+      "fetched": 174,
+      "us": 86,
+      "added": 2,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 85,
-      "ms": 1075
+      "published": 86,
+      "ms": 1025
     },
     {
       "slug": "nvidia",
       "name": "NVIDIA",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2628,
-      "us": 1383,
-      "added": 3,
-      "removed": 6,
+      "fetched": 2625,
+      "us": 1382,
+      "added": 7,
+      "removed": 8,
       "dead": 0,
-      "detailsFetched": 3,
+      "detailsFetched": 7,
       "published": 1352,
-      "ms": 145091
+      "ms": 151633
     },
     {
       "slug": "openai",
       "name": "OpenAI",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 875,
-      "us": 673,
-      "added": 0,
-      "removed": 0,
+      "fetched": 871,
+      "us": 668,
+      "added": 3,
+      "removed": 8,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 651,
-      "ms": 705
+      "published": 646,
+      "ms": 561
     },
     {
       "slug": "oracle",
       "name": "Oracle",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2102,
-      "us": 2101,
-      "added": 0,
-      "removed": 12,
+      "fetched": 2100,
+      "us": 2099,
+      "added": 29,
+      "removed": 31,
       "dead": 0,
-      "detailsFetched": 0,
+      "detailsFetched": 29,
       "published": 2074,
-      "ms": 121941
+      "ms": 154224
     },
     {
       "slug": "palantir",
       "name": "Palantir",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 301,
-      "us": 235,
+      "fetched": 298,
+      "us": 233,
       "added": 0,
-      "removed": 0,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 235,
-      "ms": 1411
+      "published": 233,
+      "ms": 2177
     },
     {
       "slug": "palo-alto-networks",
@@ -853,40 +853,40 @@
       "status": "ok",
       "fetched": 1325,
       "us": 593,
-      "added": 1,
-      "removed": 1,
+      "added": 5,
+      "removed": 5,
       "dead": 0,
-      "detailsFetched": 2,
+      "detailsFetched": 6,
       "published": 589,
-      "ms": 71847
+      "ms": 75272
     },
     {
       "slug": "paypal",
       "name": "PayPal",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 378,
-      "us": 222,
+      "fetched": 377,
+      "us": 221,
       "added": 0,
       "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 220,
-      "ms": 20043
+      "published": 219,
+      "ms": 21205
     },
     {
       "slug": "perplexity",
       "name": "Perplexity",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 150,
-      "us": 129,
+      "fetched": 148,
+      "us": 127,
       "added": 0,
-      "removed": 0,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 128,
-      "ms": 2309
+      "published": 126,
+      "ms": 490
     },
     {
       "slug": "philip-morris-international",
@@ -906,42 +906,42 @@
       "name": "Pinterest",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 165,
-      "us": 125,
-      "added": 0,
-      "removed": 0,
+      "fetched": 159,
+      "us": 119,
+      "added": 2,
+      "removed": 8,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 122,
-      "ms": 869
+      "published": 116,
+      "ms": 945
     },
     {
       "slug": "plaid",
       "name": "Plaid",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 144,
-      "us": 137,
+      "fetched": 143,
+      "us": 136,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 136,
-      "ms": 259
+      "published": 135,
+      "ms": 1011
     },
     {
       "slug": "procter-and-gamble",
       "name": "Procter & Gamble",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 213,
-      "us": 213,
-      "added": 0,
-      "removed": 1,
+      "fetched": 214,
+      "us": 214,
+      "added": 1,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 207,
-      "ms": 13097
+      "detailsFetched": 1,
+      "published": 208,
+      "ms": 14218
     },
     {
       "slug": "qualcomm",
@@ -961,14 +961,14 @@
       "name": "Ramp",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 183,
-      "us": 169,
+      "fetched": 182,
+      "us": 168,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 169,
-      "ms": 382
+      "published": 168,
+      "ms": 333
     },
     {
       "slug": "reddit",
@@ -982,77 +982,77 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 132,
-      "ms": 1124
+      "ms": 931
     },
     {
       "slug": "rippling",
       "name": "Rippling",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 413,
-      "us": 223,
-      "added": 223,
+      "fetched": 418,
+      "us": 224,
+      "added": 224,
       "removed": 0,
-      "dead": 223,
-      "detailsFetched": 223,
+      "dead": 224,
+      "detailsFetched": 224,
       "published": 0,
-      "ms": 232421
+      "ms": 232133
     },
     {
       "slug": "robinhood",
       "name": "Robinhood",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 162,
-      "us": 146,
+      "fetched": 161,
+      "us": 145,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 142,
-      "ms": 2058
+      "published": 141,
+      "ms": 951
     },
     {
       "slug": "roblox",
       "name": "Roblox",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 256,
-      "us": 233,
-      "added": 0,
+      "fetched": 257,
+      "us": 234,
+      "added": 1,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 232,
-      "ms": 1821
+      "published": 233,
+      "ms": 982
     },
     {
       "slug": "rtx",
       "name": "RTX",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4271,
-      "us": 3364,
-      "added": 3,
-      "removed": 6,
+      "fetched": 4252,
+      "us": 3341,
+      "added": 59,
+      "removed": 82,
       "dead": 0,
-      "detailsFetched": 24,
-      "published": 3267,
-      "ms": 268862
+      "detailsFetched": 80,
+      "published": 3244,
+      "ms": 314716
     },
     {
       "slug": "salesforce",
       "name": "Salesforce",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 568,
-      "us": 568,
-      "added": 1,
-      "removed": 6,
+      "fetched": 572,
+      "us": 572,
+      "added": 11,
+      "removed": 7,
       "dead": 0,
-      "detailsFetched": 1,
-      "published": 561,
-      "ms": 33416
+      "detailsFetched": 11,
+      "published": 564,
+      "ms": 41293
     },
     {
       "slug": "scale-ai",
@@ -1066,7 +1066,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 124,
-      "ms": 495
+      "ms": 1992
     },
     {
       "slug": "servicenow",
@@ -1086,56 +1086,56 @@
       "name": "Snap",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 198,
-      "us": 129,
-      "added": 0,
-      "removed": 0,
+      "fetched": 199,
+      "us": 130,
+      "added": 2,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 126,
-      "ms": 10774
+      "detailsFetched": 2,
+      "published": 127,
+      "ms": 12743
     },
     {
       "slug": "snowflake",
       "name": "Snowflake",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 383,
-      "us": 225,
-      "added": 0,
-      "removed": 0,
+      "fetched": 382,
+      "us": 222,
+      "added": 1,
+      "removed": 4,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 224,
-      "ms": 1472
+      "published": 221,
+      "ms": 1190
     },
     {
       "slug": "spacex",
       "name": "SpaceX",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2938,
-      "us": 2935,
-      "added": 0,
-      "removed": 0,
+      "fetched": 2987,
+      "us": 2984,
+      "added": 66,
+      "removed": 17,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 2880,
-      "ms": 5328
+      "published": 2928,
+      "ms": 5418
     },
     {
       "slug": "stripe",
       "name": "Stripe",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 772,
-      "us": 377,
-      "added": 0,
-      "removed": 0,
+      "fetched": 765,
+      "us": 369,
+      "added": 2,
+      "removed": 10,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 377,
-      "ms": 1625
+      "published": 369,
+      "ms": 343
     },
     {
       "slug": "tesla",
@@ -1155,28 +1155,28 @@
       "name": "Texas Instruments",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 513,
-      "us": 512,
-      "added": 0,
-      "removed": 0,
+      "fetched": 510,
+      "us": 509,
+      "added": 2,
+      "removed": 5,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 509,
-      "ms": 37945
+      "detailsFetched": 2,
+      "published": 506,
+      "ms": 38277
     },
     {
       "slug": "tiktok",
       "name": "TikTok",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4069,
-      "us": 1801,
-      "added": 1,
-      "removed": 0,
+      "fetched": 4068,
+      "us": 1800,
+      "added": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 1788,
-      "ms": 47850
+      "published": 1787,
+      "ms": 48178
     },
     {
       "slug": "uber",
@@ -1209,14 +1209,14 @@
       "name": "Visa",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 310,
-      "us": 310,
-      "added": 0,
-      "removed": 2,
+      "fetched": 311,
+      "us": 311,
+      "added": 8,
+      "removed": 7,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 308,
-      "ms": 17722
+      "detailsFetched": 8,
+      "published": 309,
+      "ms": 26251
     },
     {
       "slug": "walmart",
@@ -1236,56 +1236,56 @@
       "name": "Wells Fargo",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 882,
-      "us": 882,
-      "added": 6,
-      "removed": 63,
+      "fetched": 963,
+      "us": 963,
+      "added": 106,
+      "removed": 25,
       "dead": 0,
-      "detailsFetched": 6,
-      "published": 397,
-      "ms": 55451
+      "detailsFetched": 106,
+      "published": 438,
+      "ms": 190771
     },
     {
       "slug": "workday",
       "name": "Workday",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 150,
-      "us": 148,
-      "added": 0,
-      "removed": 7,
+      "fetched": 157,
+      "us": 154,
+      "added": 9,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 2,
-      "published": 147,
-      "ms": 22401
+      "detailsFetched": 12,
+      "published": 153,
+      "ms": 33043
     },
     {
       "slug": "xai",
       "name": "xAI",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 300,
+      "fetched": 299,
       "us": 276,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 269,
-      "ms": 693
+      "ms": 270
     },
     {
       "slug": "zoom",
       "name": "Zoom",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 17,
-      "us": 17,
-      "added": 0,
-      "removed": 8,
+      "fetched": 20,
+      "us": 20,
+      "added": 3,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 16,
-      "ms": 2734
+      "detailsFetched": 3,
+      "published": 19,
+      "ms": 5741
     }
   ],
   "unclassified": [
@@ -1515,15 +1515,27 @@
     },
     {
       "company": "visa",
+      "title": "Vice President, Dispute Processing"
+    },
+    {
+      "company": "visa",
+      "title": "Manager, Visa Crypto GTM"
+    },
+    {
+      "company": "visa",
+      "title": "Director, Visa Crypto Solutions GTM"
+    },
+    {
+      "company": "visa",
+      "title": "Senior Director, Agentic Strategic Initiatives"
+    },
+    {
+      "company": "visa",
       "title": "Director, Visa Consulting & Analytics (VCA), EMF Practice"
     },
     {
       "company": "visa",
       "title": "Manager, Agentic Strategic Initiatives"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Director, Agentic Strategic Initiatives"
     },
     {
       "company": "visa",
@@ -1540,10 +1552,6 @@
     {
       "company": "visa",
       "title": "Director, Visa Destinations & Experiences"
-    },
-    {
-      "company": "visa",
-      "title": "RFP Manager"
     },
     {
       "company": "visa",
@@ -1707,10 +1715,6 @@
     },
     {
       "company": "visa",
-      "title": "Senior Manager – Card Benefit Partner Development"
-    },
-    {
-      "company": "visa",
       "title": "Senior Manager - Visa Consulting & Analytics"
     },
     {
@@ -1739,10 +1743,6 @@
     },
     {
       "company": "visa",
-      "title": "Sr. Manager, Pricing"
-    },
-    {
-      "company": "visa",
       "title": "Director, Payment Ecosystem Risk and Control – LAC"
     },
     {
@@ -1763,11 +1763,23 @@
     },
     {
       "company": "visa",
-      "title": "Director, Payables Global Process Owner"
+      "title": "Manager, Global Corporate Development"
     },
     {
-      "company": "visa",
-      "title": "Manager, Global Corporate Development"
+      "company": "broadcom",
+      "title": "Product Line Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "Account Director – SLED (Bay Area)"
+    },
+    {
+      "company": "broadcom",
+      "title": "Account Director – State of California (Sacramento)"
+    },
+    {
+      "company": "broadcom",
+      "title": "Federal Civilian Strategic Account Director"
     },
     {
       "company": "broadcom",
@@ -1883,10 +1895,6 @@
     },
     {
       "company": "intel",
-      "title": "Module Engineering - Day Shift 5 or 7"
-    },
-    {
-      "company": "intel",
       "title": "Signal Integrity Engineering Intern"
     },
     {
@@ -1988,6 +1996,74 @@
     {
       "company": "intel",
       "title": "Lead Humanoid Robotics System Architect"
+    },
+    {
+      "company": "mastercard",
+      "title": "Director, North American B2B Secular Shift – B2C Retail & Restaurants"
+    },
+    {
+      "company": "mastercard",
+      "title": "Director, North American B2B Secular Shift – Property & Casualty Insurance"
+    },
+    {
+      "company": "mastercard",
+      "title": "Manager, Economic Modeling"
+    },
+    {
+      "company": "mastercard",
+      "title": "Director, Risk Management"
+    },
+    {
+      "company": "mastercard",
+      "title": "Manager, Meeting & Travel Services"
+    },
+    {
+      "company": "mastercard",
+      "title": "Director, Mergers and Acquisitions"
+    },
+    {
+      "company": "mastercard",
+      "title": "Manager, Technology Control Testing, Services Technology Risk"
+    },
+    {
+      "company": "mastercard",
+      "title": "Vice President, Enterprise Order Management"
+    },
+    {
+      "company": "mastercard",
+      "title": "Vice President, Process Excellence & Standardization"
+    },
+    {
+      "company": "mastercard",
+      "title": "Associate Managing Consultant, Advisors & Consulting Services, Deploy"
+    },
+    {
+      "company": "mastercard",
+      "title": "Executive Assistant"
+    },
+    {
+      "company": "mastercard",
+      "title": "Lead Platform Architect"
+    },
+    {
+      "company": "mastercard",
+      "title": "Vice President, Global Public Sector, Tolling and Parking"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Data Governance and Stewardship Lead - JJMT Electrophysiology"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Sr Specialist, Payer Mktg & Analytics"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Field Reimbursement Manager - Neuroscience, (Raleigh, NC) - Patient Engagement and Customer Solutions (PECS)"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Senior Oncology District Manager, Lung and Head & Neck"
     },
     {
       "company": "johnson-and-johnson",
@@ -2295,10 +2371,6 @@
     },
     {
       "company": "johnson-and-johnson",
-      "title": "Senior Oncology District Manager"
-    },
-    {
-      "company": "johnson-and-johnson",
       "title": "Associate Director, Forecasting - Lung"
     },
     {
@@ -2320,18 +2392,6 @@
     {
       "company": "johnson-and-johnson",
       "title": "Field Reimbursement Manager, Neuroscience – (Oklahoma City, OK) – Patient Engagement & Customer Solutions (PECS)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior District Manager, Oncology, Lung Head & Neck"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior District Manager, Oncology, Lung Head & Neck"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior District Manager, Oncology, Lung Head & Neck"
     },
     {
       "company": "johnson-and-johnson",
@@ -2390,200 +2450,24 @@
       "title": "ASAM/ SAM - Omaha"
     },
     {
-      "company": "mastercard",
-      "title": "Director, North American B2B Secular Shift – B2C Retail & Restaurants"
+      "company": "caterpillar",
+      "title": "Engineering Project Team Leader"
     },
     {
-      "company": "mastercard",
-      "title": "Director, North American B2B Secular Shift – Property & Casualty Insurance"
+      "company": "caterpillar",
+      "title": "Engineering Project Team Leader"
     },
     {
-      "company": "mastercard",
-      "title": "Product Development Manager - Digital Assets & Money Movement"
+      "company": "caterpillar",
+      "title": "Engineering Specialist - Performance/Simulation/Application"
     },
     {
-      "company": "mastercard",
-      "title": "Product Development Manager - Digital Assets & Money Movement"
+      "company": "caterpillar",
+      "title": "Material Specialist - 1st Shift - East Peoria Bldg KK - Supplemental"
     },
     {
-      "company": "mastercard",
-      "title": "Manager, Partner Success"
-    },
-    {
-      "company": "mastercard",
-      "title": "Manager, Economic Modeling"
-    },
-    {
-      "company": "mastercard",
-      "title": "Director, Risk Management"
-    },
-    {
-      "company": "mastercard",
-      "title": "Senior Product Manger - Technical"
-    },
-    {
-      "company": "mastercard",
-      "title": "Manager, Meeting & Travel Services"
-    },
-    {
-      "company": "mastercard",
-      "title": "Director, Mergers and Acquisitions"
-    },
-    {
-      "company": "mastercard",
-      "title": "Manager, Technology Control Testing, Services Technology Risk"
-    },
-    {
-      "company": "mastercard",
-      "title": "Director, Global Network Economics & Value Optimization"
-    },
-    {
-      "company": "mastercard",
-      "title": "Manager, Network Economics & Value Optimization"
-    },
-    {
-      "company": "mastercard",
-      "title": "Senior Specialist, Open Banking Mortgage Solutions"
-    },
-    {
-      "company": "mastercard",
-      "title": "Vice President, Enterprise Order Management"
-    },
-    {
-      "company": "mastercard",
-      "title": "Vice President, Process Excellence & Standardization"
-    },
-    {
-      "company": "mastercard",
-      "title": "Associate Managing Consultant, Advisors & Consulting Services, Deploy"
-    },
-    {
-      "company": "mastercard",
-      "title": "Director, Small and Medium Business Product Commercialization - North America"
-    },
-    {
-      "company": "mastercard",
-      "title": "Executive Assistant"
-    },
-    {
-      "company": "mastercard",
-      "title": "Director, Cardholder Services, Global Servicing"
-    },
-    {
-      "company": "mastercard",
-      "title": "Lead Platform Architect"
-    },
-    {
-      "company": "mastercard",
-      "title": "Manager, US Mid-Market, Product Innovation"
-    },
-    {
-      "company": "mastercard",
-      "title": "Vice President, Global Public Sector, Tolling and Parking"
-    },
-    {
-      "company": "cisco",
-      "title": "Consulting Engineering Technical Leader"
-    },
-    {
-      "company": "cisco",
-      "title": "Splunk Admin (Remote)"
-    },
-    {
-      "company": "cisco",
-      "title": "Consulting Engineering Technical Leader"
-    },
-    {
-      "company": "cisco",
-      "title": "Project Specialist I (Intern) - United States"
-    },
-    {
-      "company": "cisco",
-      "title": "Senior Manager, Strategic Programs & Content"
-    },
-    {
-      "company": "cisco",
-      "title": "Partner Alliance Manager - Splunk PBST"
-    },
-    {
-      "company": "cisco",
-      "title": "2024886 Consulting Engineering Technical Leader - Enterprise Networking/Automation"
-    },
-    {
-      "company": "cisco",
-      "title": "2024826 Consulting Engineering Technical Leader"
-    },
-    {
-      "company": "cisco",
-      "title": "Advanced Packaging Layout Engineering Team Leader (Substrate & Interposer) (Hybrid)"
-    },
-    {
-      "company": "cisco",
-      "title": "Account Development Representative II (Full Time) United States - Virtual Demand Center"
-    },
-    {
-      "company": "cisco",
-      "title": "Safety Engineering Technical Leader (Hybrid)"
-    },
-    {
-      "company": "cisco",
-      "title": "Signal and Power Integrity Technical Leader (Hybrid)"
-    },
-    {
-      "company": "cisco",
-      "title": "Consulting Engineering Technical Leader"
-    },
-    {
-      "company": "cisco",
-      "title": "Consulting Engineering Technical Leader"
-    },
-    {
-      "company": "cisco",
-      "title": "Advanced Packaging Layout Engineering Team Leader (Substrate & Interposer) (Hybrid)"
-    },
-    {
-      "company": "chevron",
-      "title": "CS&L Pipeline Scheduler"
-    },
-    {
-      "company": "chevron",
-      "title": "Senior Events Activation Advisor"
-    },
-    {
-      "company": "chevron",
-      "title": "Forensic Investigator"
-    },
-    {
-      "company": "chevron",
-      "title": "Airplane Pilot"
-    },
-    {
-      "company": "chevron",
-      "title": "Field Specialist"
-    },
-    {
-      "company": "chevron",
-      "title": "Measurement Specialist A"
-    },
-    {
-      "company": "chevron",
-      "title": "E&I Specialist A"
-    },
-    {
-      "company": "chevron",
-      "title": "Principal Solution Architect"
-    },
-    {
-      "company": "chevron",
-      "title": "Senior Marine Terminals Advisor"
-    },
-    {
-      "company": "chevron",
-      "title": "SAP MDG Senior Architect"
-    },
-    {
-      "company": "chevron",
-      "title": "Field Specialist"
+      "company": "caterpillar",
+      "title": "Senior Performance/Simulation/Application Engineering Specialist"
     },
     {
       "company": "caterpillar",
@@ -2888,6 +2772,122 @@
     {
       "company": "caterpillar",
       "title": "2027 Engineering Corporate Internship Program Welding"
+    },
+    {
+      "company": "caterpillar",
+      "title": "2027 Engineering Rotational Product Development Program-Welding"
+    },
+    {
+      "company": "caterpillar",
+      "title": "2027 Engineering Corporate Parallel Co-op Program"
+    },
+    {
+      "company": "caterpillar",
+      "title": "2027 Engineering Rotational Development Program (ERDP) - Product Development Track"
+    },
+    {
+      "company": "chevron",
+      "title": "CS&L Pipeline Scheduler"
+    },
+    {
+      "company": "chevron",
+      "title": "Senior Events Activation Advisor"
+    },
+    {
+      "company": "chevron",
+      "title": "Forensic Investigator"
+    },
+    {
+      "company": "chevron",
+      "title": "Airplane Pilot"
+    },
+    {
+      "company": "chevron",
+      "title": "Field Specialist"
+    },
+    {
+      "company": "chevron",
+      "title": "Measurement Specialist A"
+    },
+    {
+      "company": "chevron",
+      "title": "E&I Specialist A"
+    },
+    {
+      "company": "chevron",
+      "title": "Principal Solution Architect"
+    },
+    {
+      "company": "chevron",
+      "title": "Senior Marine Terminals Advisor"
+    },
+    {
+      "company": "chevron",
+      "title": "SAP MDG Senior Architect"
+    },
+    {
+      "company": "chevron",
+      "title": "Field Specialist"
+    },
+    {
+      "company": "cisco",
+      "title": "Leader, Enterprise Premiers"
+    },
+    {
+      "company": "cisco",
+      "title": "Leader, Invoice to Pay (I2P)"
+    },
+    {
+      "company": "cisco",
+      "title": "Solutions Development Architect"
+    },
+    {
+      "company": "cisco",
+      "title": "Solutions Development Architect"
+    },
+    {
+      "company": "cisco",
+      "title": "Partner Ecosystem Acceleration BDM"
+    },
+    {
+      "company": "cisco",
+      "title": "Senior Manager, Architecture & Competitive Enablement"
+    },
+    {
+      "company": "cisco",
+      "title": "Senior Manager, Strategic Programs & Content"
+    },
+    {
+      "company": "cisco",
+      "title": "Consulting Engineering Technical Leader"
+    },
+    {
+      "company": "cisco",
+      "title": "Consulting Engineering Technical Leader"
+    },
+    {
+      "company": "cisco",
+      "title": "Project Specialist I (Intern) - United States"
+    },
+    {
+      "company": "cisco",
+      "title": "Partner Alliance Manager - Splunk PBST"
+    },
+    {
+      "company": "cisco",
+      "title": "2024886 Consulting Engineering Technical Leader - Enterprise Networking/Automation"
+    },
+    {
+      "company": "cisco",
+      "title": "2024826 Consulting Engineering Technical Leader"
+    },
+    {
+      "company": "cisco",
+      "title": "Advanced Packaging Layout Engineering Team Leader (Substrate & Interposer) (Hybrid)"
+    },
+    {
+      "company": "cisco",
+      "title": "Account Development Representative II (Full Time) United States - Virtual Demand Center"
     }
   ]
 }
