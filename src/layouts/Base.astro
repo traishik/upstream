@@ -24,7 +24,7 @@ const nav = modules
   .filter((m) => m.enabled && m.navLabel)
   .sort((a, b) => (a.navOrder ?? 99) - (b.navOrder ?? 99));
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || '';
+const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'kW4BnFIO4pj4c_EHuvW6K19r9xAasox_EbVCZxFQA3Y';
 ---
 <!doctype html>
 <html lang="en" data-serif={site.displaySerif}>
