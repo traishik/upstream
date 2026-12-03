@@ -36,3 +36,8 @@ export function loadRunReport(): any | null {
   const p = join(DATA, 'run-report.json');
   return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : null;
 }
+
+/** Ids of the newest roles that really get a pre-rendered /jobs/<id>/ page (those with a stored record). */
+export function prerenderedIds(m: Manifest = loadManifest()): string[] {
+  return m.newest.filter((r) => loadJob(r.i) !== undefined).map((r) => r.i);
+}

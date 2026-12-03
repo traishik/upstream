@@ -14,6 +14,8 @@ interface Props {
   levels: Facet[];
   companies: Pick<CompanyInfo, 'slug' | 'name' | 'tier' | 'mode' | 'count'>[];
   newest: Row[];
+  /** ids that actually have a pre-rendered /jobs/<id>/ page (a role without a stored description has none) */
+  prerenderedIds?: string[];
   includeFrontline: boolean;
   /** House or direct creatives from config/ads.yaml (empty = no list ads). */
   ads?: { id?: string; eyebrow?: string; sponsor?: string; headline: string; body?: string; cta?: string; url: string }[];
@@ -49,7 +51,7 @@ function writeUrl(f: Filters) {
 }
 const isDefault = (f: Filters) => !f.q && !f.fn.length && !f.level && !f.type && !f.company && !f.tier && !f.workplace && !f.loc && !f.posted && !f.frontline && !f.radar && f.sort === 'newest';
 
-export default function JobBoard({ total, functions, levels, companies, newest, includeFrontline, ads = [] }: Props) {
+export default function JobBoard({ total, functions, levels, companies, newest, prerenderedIds, includeFrontline, ads = [] }: Props) {
   const [f, setF] = useState<Filters>(EMPTY);
   const [ready, setReady] = useState(false);
   const [loaded, setLoaded] = useState<Record<string, Row[]>>({});
@@ -62,7 +64,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
 
   const names = useMemo(() => Object.fromEntries(companies.map((c) => [c.slug, c.name])), [companies]);
   const tiers = useMemo(() => Object.fromEntries(companies.map((c) => [c.slug, c.tier])), [companies]);
-  const prerendered = useMemo(() => new Set(newest.map((r) => r.i)), [newest]);
+  const prerendered = useMemo(() => new Set(prerenderedIds ?? newest.map((r) => r.i)), [prerenderedIds, newest]);
 
   // URL → state on mount; remember the previous visit for the "new since last visit" highlight.
   useEffect(() => {

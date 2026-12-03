@@ -4,13 +4,13 @@ import Hero from '@/components/ui/Hero.astro';
 import CompanyMark from '@/components/ui/CompanyMark.astro';
 import JobRowView from '@/modules/jobs/components/JobRowView.tsx';
 import { copy } from '@content/copy';
-import { loadManifest } from '@/lib/manifest';
+import { loadManifest, prerenderedIds } from '@/lib/manifest';
 import { timeAgo } from '@/lib/jobs';
 import { modules } from '@site';
 const m = loadManifest();
 const names = Object.fromEntries(m.companies.map((c) => [c.slug, c.name]));
 const featured = [...m.companies].filter((c) => c.count > 0).sort((a, b) => b.count - a.count).slice(0, 12);
-const pre = new Set(m.newest.map((r) => r.i));
+const pre = new Set(prerenderedIds(m));
 const fns = m.functions.filter((f) => f.count > 0 && f.id !== 'other').sort((a, b) => b.count - a.count);
 // Homepage widgets from enabled modules (site.config.ts → homepageWidget).
 const widgetFiles = import.meta.glob('../modules/*/widget.astro', { eager: true }) as Record<string, { default: any }>;

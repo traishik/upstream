@@ -6,10 +6,10 @@ For Traishik. Plain answers on running Upstream: what it costs, how to watch it,
 
 | | |
 |---|---|
-| Website | https://upstreamjobs.pages.dev |
+| Website | https://upstreamjobs.org |
 | Code | https://github.com/traishik/upstream (public) |
 | Job refresh | Every 6 hours (GitHub Actions → Cloudflare Pages) |
-| Status page (unlisted) | https://upstreamjobs.pages.dev/status |
+| Status page (unlisted) | https://upstreamjobs.org/status |
 
 ## Costs: $0 today
 

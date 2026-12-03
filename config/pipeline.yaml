@@ -6,7 +6,7 @@ cadence: "0 */6 * * *"
 # Frontline/hourly roles (store, warehouse, drivers, tellers…). Excluded by default.
 includeFrontline: false
 
-userAgent: "UpstreamBot/0.1 (+https://upstreamjobs.pages.dev/about#bot; job index linking to official postings)"
+userAgent: "UpstreamBot/0.1 (+https://upstreamjobs.org/about#bot; job index linking to official postings)"
 
 http:
   minIntervalMsPerHost: 1000   # at most 1 request/second per host

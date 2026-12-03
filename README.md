@@ -2,7 +2,7 @@
 
 Jobs straight from company career pages. Every listing comes from the company's own careers site (or the hiring system that site uses), is checked to be live, and links straight to the official posting.
 
-> **Live:** https://upstreamjobs.pages.dev · **Code:** https://github.com/traishik/upstream · Refreshes every 6 hours via GitHub Actions.
+> **Live:** https://upstreamjobs.org · **Code:** https://github.com/traishik/upstream · Refreshes every 6 hours via GitHub Actions.
 > Owner's guide (costs, analytics, SEO, positioning): `docs/owner-guide.md` · QA report: `docs/qa-report.md`.
 
 ## Quick start
@@ -101,7 +101,7 @@ npm run db:migrate                              # creates the feedback + insider
 npx wrangler pages project create upstreamjobs --production-branch main
 ```
 
-**Turnstile (spam check):** Cloudflare dashboard → Turnstile → Add widget for `upstreamjobs.pages.dev` (and your custom domain later).
+**Turnstile (spam check):** Cloudflare dashboard → Turnstile → Add widget for `upstreamjobs.org` (keep `upstreamjobs.pages.dev` listed too).
 - Site key (public): put it in Pages → Settings → Environment variables as `PUBLIC_TURNSTILE_SITE_KEY` for builds. In GitHub Actions it's a repository variable.
 - Secret: `npx wrangler pages secret put TURNSTILE_SECRET --project-name upstreamjobs`.
 - Until then the site uses Cloudflare's documented **test** keys, which always pass. Fine locally, not in production.
@@ -145,7 +145,7 @@ Ads never appear between a reader and an Apply button.
 
 - **Visitors, unique users and clicks:** `npm run admin -- stats` (terminal) or `npm run admin -- stats:report` (an HTML dashboard in `exports/`). Data is first-party and anonymous; see `/privacy`.
 - **Traffic sources and page speed (optional):** Cloudflare dashboard → Workers & Pages → upstreamjobs → Metrics → enable **Web Analytics** (free, cookie-free).
-- **Google:** verify the site in [Search Console](https://search.google.com/search-console). Use the HTML-tag method: set `PUBLIC_GOOGLE_SITE_VERIFICATION` as a GitHub Actions variable (or in `.env`), rebuild, then submit `https://upstreamjobs.pages.dev/sitemap-index.xml`.
+- **Google:** verify the site in [Search Console](https://search.google.com/search-console). Use the HTML-tag method: set `PUBLIC_GOOGLE_SITE_VERIFICATION` as a GitHub Actions variable (or in `.env`), rebuild, then submit `https://upstreamjobs.org/sitemap-index.xml`.
 
 ## Deploying by hand
 

@@ -4,7 +4,7 @@ import CompanyMark from '@/components/ui/CompanyMark.astro';
 import LinkOnlyCard from '@/components/ui/LinkOnlyCard.astro';
 import InsiderPrompt from '@/components/ui/InsiderPrompt.astro';
 import JobRowView from '@/modules/jobs/components/JobRowView.tsx';
-import { loadAllRows, loadManifest } from '@/lib/manifest';
+import { loadAllRows, loadManifest, prerenderedIds } from '@/lib/manifest';
 import { postedOrSeen, type Row } from '@/lib/jobs';
 import InsiderCard from '@/components/ui/InsiderCard.astro';
 import { sharedAgo, visibleNotes } from '@/lib/insiders';
@@ -16,7 +16,7 @@ export function getStaticPaths() {
   const rows = loadAllRows();
   const byCompany = new Map<string, Row[]>();
   for (const r of rows) (byCompany.get(r.c) ?? byCompany.set(r.c, []).get(r.c)!).push(r);
-  const prerendered = m.newest.map((r) => r.i);
+  const prerendered = prerenderedIds(m);
   return m.companies.map((c) => ({
     params: { slug: c.slug },
     props: { c, rows: (byCompany.get(c.slug) ?? []).sort((a, b) => postedOrSeen(b) - postedOrSeen(a)).slice(0, 50), prerendered },

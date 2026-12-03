@@ -30,7 +30,7 @@ jobs:
       - name: Run pipeline
         id: pipeline
         env:
-          SEED_FROM_SITE: https://upstreamjobs.pages.dev   # cold start: rebuild memory from the live site
+          SEED_FROM_SITE: https://upstreamjobs.org   # cold start: rebuild memory from the live site
         run: |
           set +e
           npm run pipeline

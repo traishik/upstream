@@ -6,7 +6,7 @@ export const site = {
   name: 'Upstream', // [SITE NAME] placeholder: working name
   tagline: 'Real jobs. Real companies. Straight from the source.', // [TAGLINE] placeholder
   owner: 'Traishik Akuli',
-  url: 'https://upstreamjobs.pages.dev', // swap for the custom domain later
+  url: 'https://upstreamjobs.org',
   /** Data older than this shows a quiet "may be stale" notice. */
   staleAfterHours: 24,
   /** Cloudflare Turnstile site key (public by design). The secret lives only in Cloudflare. */
