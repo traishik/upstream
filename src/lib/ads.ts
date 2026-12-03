@@ -15,6 +15,9 @@ const cfg = parse(readFileSync(fromRoot('config', 'ads.yaml'), 'utf8')) as AdsCo
 
 export const networkEnabled = () => Boolean(cfg.network?.enabled && cfg.network.client);
 export const networkConfig = () => cfg.network;
+/** AdSense publisher id ("ca-pub-…") once the account exists, even while ads are still switched off,
+ *  so Google can review the site (account meta tag + ads.txt). Empty until set in config/ads.yaml. */
+export const adsenseClient = () => (cfg.network?.provider === 'adsense' && /^ca-pub-\d+$/.test(cfg.network.client ?? '') ? cfg.network.client : '');
 
 const day = (d: string | Date) => new Date(d).toISOString().slice(0, 10);
 /** Direct sponsors in their date window win; otherwise network (if on); otherwise house. */

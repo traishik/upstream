@@ -10,6 +10,7 @@ import ThemeToggle from '@/components/ui/ThemeToggle.astro';
 import { isEnabled } from '@/lib/modules';
 import Analytics from '@/components/ui/Analytics.astro';
 import { loadManifest } from '@/lib/manifest';
+import { adsenseClient } from '@/lib/ads';
 const gen = loadManifest().generatedAt;
 const refreshed = new Date(gen).getTime() > 0 ? new Date(gen).toUTCString().replace(/:\d\d GMT$/, " UTC") : "pending first run";
 
@@ -24,6 +25,7 @@ const nav = modules
   .filter((m) => m.enabled && m.navLabel)
   .sort((a, b) => (a.navOrder ?? 99) - (b.navOrder ?? 99));
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const adsenseAccount = isEnabled('ads') ? adsenseClient() : '';
 const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'kW4BnFIO4pj4c_EHuvW6K19r9xAasox_EbVCZxFQA3Y';
 ---
 <!doctype html>
@@ -48,6 +50,7 @@ const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'k
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={new URL('/og.png', Astro.site)} />
     {googleVerification && <meta name="google-site-verification" content={googleVerification} />}
+    {adsenseAccount && <meta name="google-adsense-account" content={adsenseAccount} />}
     <meta name="theme-color" content="#F6F2EA" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script is:inline>
