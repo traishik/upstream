@@ -59,7 +59,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/run-report.json
           git commit -m "Run report $(date -u +%Y-%m-%dT%H:%MZ)" || echo "no change"
-          git push
+          git pull --rebase && git push
       - name: Keep schedule enabled
         if: github.event_name == 'schedule'
         run: gh workflow enable refresh.yml
