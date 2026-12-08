@@ -85,3 +85,28 @@ export function freshness(r: Pick<Row, 'p' | 'fs'>, now = Date.now()): Freshness
 export const freshnessLabel = (f: Freshness) =>
   f.tier === 'fresh' ? (f.days === 0 ? 'Posted today' : `Fresh · ${f.days}d`) :
   f.basis === 'posted' ? `Open ${f.days} days` : `Seen ${f.days}+ days`;
+
+/**
+ * Freshest first, across all companies. Many careers sites (Workday in particular) only say "Posted today",
+ * so the stored time is really the minute we crawled them, and sorting on it lists roles company by company
+ * in crawl order. Instead: rank by whole days old, then take companies in turns within each day, keeping
+ * each company's own roles newest-first.
+ */
+export function sortFreshest<T>(items: T[], company: (x: T) => string, time: (x: T) => number, now = Date.now()): T[] {
+  const age = (x: T) => Math.max(0, Math.floor((now - time(x)) / 864e5));
+  const sorted = items.map((x) => ({ x, d: age(x), t: time(x) })).sort((a, b) => a.d - b.d || b.t - a.t);
+  const out: T[] = [];
+  for (let i = 0; i < sorted.length; ) {
+    let j = i;
+    while (j < sorted.length && sorted[j].d === sorted[i].d) j++;
+    const queues = new Map<string, T[]>();
+    for (let k = i; k < j; k++) {
+      const c = company(sorted[k].x);
+      (queues.get(c) ?? queues.set(c, []).get(c)!).push(sorted[k].x);
+    }
+    const lists = [...queues.values()];
+    for (let round = 0; out.length < j; round++) for (const q of lists) if (round < q.length) out.push(q[round]);
+    i = j;
+  }
+  return out;
+}

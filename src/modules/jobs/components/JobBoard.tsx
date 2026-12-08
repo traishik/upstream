@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import JobRowView from './JobRowView';
-import { EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, freshness, minToMs, postedOrSeen, type CompanyInfo, type Facet, type Row } from '@/lib/jobs';
+import { EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, freshness, minToMs, postedOrSeen, sortFreshest, type CompanyInfo, type Facet, type Row } from '@/lib/jobs';
+import MultiSelect from './MultiSelect';
 
 /**
  * The job board (React island).
@@ -22,11 +23,11 @@ interface Props {
 }
 
 type Filters = {
-  q: string; fn: string[]; level: string; type: string; company: string; tier: string; workplace: string;
-  loc: string; posted: string; sort: 'newest' | 'company'; frontline: '' | 'only' | 'hide';
+  q: string; fn: string[]; level: string[]; type: string[]; company: string[]; tier: string; workplace: string;
+  loc: string[]; posted: string; sort: 'newest' | 'company'; frontline: '' | 'only' | 'hide';
   radar: '' | 'hide-long' | 'fresh';
 };
-const EMPTY: Filters = { q: '', fn: [], level: '', type: '', company: '', tier: '', workplace: '', loc: '', posted: '', sort: 'newest', frontline: '', radar: '' };
+const EMPTY: Filters = { q: '', fn: [], level: [], type: [], company: [], tier: '', workplace: '', loc: [], posted: '', sort: 'newest', frontline: '', radar: '' };
 const PAGE = 48;
 const AD_EVERY = 12;
 
@@ -34,8 +35,8 @@ function readUrl(): Filters {
   const p = new URLSearchParams(location.search);
   const csv = (k: string) => (p.get(k) ?? '').split(',').filter(Boolean);
   return {
-    q: p.get('q') ?? '', fn: csv('function'), level: p.get('level') ?? '', type: p.get('type') ?? '', company: p.get('company') ?? '',
-    tier: p.get('tier') ?? '', workplace: p.get('workplace') ?? '', loc: p.get('loc') ?? '', posted: p.get('posted') ?? '',
+    q: p.get('q') ?? '', fn: csv('function'), level: csv('level'), type: csv('type'), company: csv('company'),
+    tier: p.get('tier') ?? '', workplace: p.get('workplace') ?? '', loc: csv('loc'), posted: p.get('posted') ?? '',
     sort: p.get('sort') === 'company' ? 'company' : 'newest', frontline: (p.get('frontline') as Filters['frontline']) ?? '',
     radar: (p.get('radar') as Filters['radar']) ?? '',
   };
@@ -44,12 +45,13 @@ function writeUrl(f: Filters) {
   const p = new URLSearchParams();
   if (f.q) p.set('q', f.q);
   if (f.fn.length) p.set('function', f.fn.join(','));
-  for (const k of ['level', 'type', 'company', 'tier', 'workplace', 'loc', 'posted', 'frontline', 'radar'] as const) if (f[k]) p.set(k, f[k]);
+  for (const k of ['level', 'type', 'company', 'loc'] as const) if (f[k].length) p.set(k, f[k].join(','));
+  for (const k of ['tier', 'workplace', 'posted', 'frontline', 'radar'] as const) if (f[k]) p.set(k, f[k]);
   if (f.sort !== 'newest') p.set('sort', f.sort);
-  const qs = p.toString();
+  const qs = p.toString().replace(/%2C/g, ',');
   history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
 }
-const isDefault = (f: Filters) => !f.q && !f.fn.length && !f.level && !f.type && !f.company && !f.tier && !f.workplace && !f.loc && !f.posted && !f.frontline && !f.radar && f.sort === 'newest';
+const isDefault = (f: Filters) => !f.q && !f.fn.length && !f.level.length && !f.type.length && !f.company.length && !f.tier && !f.workplace && !f.loc.length && !f.posted && !f.frontline && !f.radar && f.sort === 'newest';
 
 export default function JobBoard({ total, functions, levels, companies, newest, prerenderedIds, includeFrontline, ads = [] }: Props) {
   const [f, setF] = useState<Filters>(EMPTY);
@@ -88,9 +90,9 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
       const track = (window as any).upstreamTrack as undefined | ((e: string, p?: object) => void);
       if (track) {
         if (f.q !== prev.q && f.q.trim().length >= 2) track('search', { q: f.q.trim().toLowerCase().slice(0, 60), results: resultsCount.current });
-        for (const k of ['level', 'type', 'company', 'tier', 'workplace', 'posted', 'radar', 'sort', 'frontline'] as const) if (f[k] !== prev[k] && f[k]) track('filter', { key: k, value: String(f[k]).slice(0, 40) });
-        for (const id of f.fn) if (!prev.fn.includes(id)) track('filter', { key: 'function', value: id });
-        if (f.loc !== prev.loc && f.loc.trim().length >= 2) track('filter', { key: 'location', value: f.loc.trim().toLowerCase().slice(0, 40) });
+        for (const k of ['tier', 'workplace', 'posted', 'radar', 'sort', 'frontline'] as const) if (f[k] !== prev[k] && f[k]) track('filter', { key: k, value: String(f[k]).slice(0, 40) });
+        for (const [k, key] of [['fn', 'function'], ['level', 'level'], ['type', 'type'], ['company', 'company'], ['loc', 'location']] as const)
+          for (const v of f[k]) if (!prev[k].includes(v)) track('filter', { key, value: v.toLowerCase().slice(0, 40) });
       }
       lastTracked.current = f;
     }, 1200);
@@ -137,12 +139,12 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
 
   const results = useMemo(() => {
     const words = f.q.toLowerCase().split(/\s+/).filter(Boolean);
-    const locQ = f.loc.toLowerCase().trim();
+    const locQ = f.loc.map((l) => l.toLowerCase().trim()).filter(Boolean);
     const cutoff = f.posted ? now - ({ '24h': 1, '7d': 7, '30d': 30 }[f.posted] ?? 0) * 864e5 : 0;
     const out = source.filter((r) => {
-      if (f.level && !f.level.split(',').includes(r.l)) return false;
-      if (f.type && r.e !== f.type) return false;
-      if (f.company && r.c !== f.company) return false;
+      if (f.level.length && !f.level.includes(r.l)) return false;
+      if (f.type.length && !f.type.includes(r.e)) return false;
+      if (f.company.length && !f.company.includes(r.c)) return false;
       if (f.tier && tiers[r.c] !== f.tier) return false;
       if (f.workplace && r.w !== f.workplace) return false;
       if (f.frontline === 'only' && !r.fl) return false;
@@ -153,17 +155,23 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
         if (f.radar === 'fresh' && fr.tier !== 'fresh') return false;
         if (f.radar === 'hide-long' && (fr.tier === 'long' || fr.tier === 'evergreen')) return false;
       }
-      if (locQ && !(locQ === 'remote' ? r.w === 'remote' : r.loc.some((l) => l.toLowerCase().includes(locQ)))) return false;
+      if (locQ.length && !locQ.some((q) => (q === 'remote' ? r.w === 'remote' : r.loc.some((l) => l.toLowerCase().includes(q))))) return false;
       if (words.length) {
         const hay = `${r.t} ${names[r.c] ?? ''} ${r.loc.join(' ')}`.toLowerCase();
         if (!words.every((w) => hay.includes(w))) return false;
       }
       return true;
     });
-    if (f.sort === 'company') out.sort((a, b) => (names[a.c] ?? '').localeCompare(names[b.c] ?? '') || postedOrSeen(b) - postedOrSeen(a));
-    else out.sort((a, b) => postedOrSeen(b) - postedOrSeen(a));
-    return out;
+    if (f.sort === 'company') return out.sort((a, b) => (names[a.c] ?? '').localeCompare(names[b.c] ?? '') || postedOrSeen(b) - postedOrSeen(a));
+    return sortFreshest(out, (r) => r.c, postedOrSeen, now);
   }, [source, f, names, tiers, now]);
+
+  // Location choices: city names from the roles loaded so far, most common first ("Seattle, WA" and "Seattle, Washington" → Seattle).
+  const locOptions = useMemo(() => {
+    const n = new Map<string, number>();
+    for (const r of source) for (const l of new Set(r.loc.map(cityOf))) if (l) n.set(l, (n.get(l) ?? 0) + 1);
+    return [['Remote', 'Remote'] as [string, string], ...[...n].filter(([c]) => c !== 'Remote').sort((a, b) => b[1] - a[1]).slice(0, 400).map(([c]) => [c, c] as [string, string])];
+  }, [source]);
 
   const set = (patch: Partial<Filters>) => setF((cur) => ({ ...cur, ...patch }));
   const toggleFn = (id: string) => set({ fn: f.fn.includes(id) ? f.fn.filter((x) => x !== id) : [...f.fn, id] });
@@ -172,6 +180,11 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
   resultsCount.current = results.length;
   const shown = results.slice(0, limit);
   const fnLabel = Object.fromEntries(functions.map((x) => [x.id, x.label]));
+  const levelOpts = levels.filter((l) => l.count).map((l) => [l.id, LEVEL_SHORT[l.id] ?? l.label] as [string, string]);
+  const typeOpts = Object.entries(EMPLOYMENT);
+  const companyOpts = companies.filter((c) => c.mode === 'fetch' && c.count).map((c) => [c.slug, c.name] as [string, string]);
+  const label = (k: 'level' | 'type' | 'company' | 'loc', v: string) =>
+    (k === 'level' ? levelOpts : k === 'type' ? typeOpts : k === 'company' ? companyOpts : []).find(([id]) => id === v)?.[1] ?? v;
 
   return (
     <div className="flex flex-col gap-8">
@@ -199,15 +212,12 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
         </fieldset>
 
         <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
-          <Select label="Level" value={f.level} onChange={(v) => set({ level: v })} options={[['', 'All levels'], ...levels.filter((l) => l.count).map((l) => [l.id, LEVEL_SHORT[l.id] ?? l.label] as [string, string])]} cls={field} />
-          <Select label="Type" value={f.type} onChange={(v) => set({ type: v })} options={[['', 'All types'], ...Object.entries(EMPLOYMENT)]} cls={field} />
-          <Select label="Company" value={f.company} onChange={(v) => set({ company: v })} options={[['', 'All companies'], ...companies.filter((c) => c.mode === 'fetch' && c.count).map((c) => [c.slug, c.name] as [string, string])]} cls={field} />
+          <MultiSelect label="Level" all="All levels" value={f.level} onChange={(v) => set({ level: v })} options={levelOpts} cls={field} />
+          <MultiSelect label="Type" all="All types" value={f.type} onChange={(v) => set({ type: v })} options={typeOpts} cls={field} />
+          <MultiSelect label="Company" all="All companies" value={f.company} onChange={(v) => set({ company: v })} options={companyOpts} cls={field} searchable />
           <Select label="Tier" value={f.tier} onChange={(v) => set({ tier: v })} options={[['', 'All tiers'], ['A', 'S&P top 50'], ['B', 'Top tech'], ['C', 'Leading private']]} cls={field} />
           <Select label="Workplace" value={f.workplace} onChange={(v) => set({ workplace: v })} options={[['', 'Anywhere'], ...Object.entries(WORKPLACE)]} cls={field} />
-          <label className="block">
-            <span className="meta mb-2 block">Location</span>
-            <input value={f.loc} onChange={(e) => set({ loc: e.target.value })} placeholder="City, state or “remote”" className={field} />
-          </label>
+          <MultiSelect label="Location" all="All locations" value={f.loc} onChange={(v) => set({ loc: v })} options={locOptions} cls={field} searchable allowCustom placeholder="City, state or “remote”" />
           <Select label="Posted" value={f.posted} onChange={(v) => set({ posted: v })} options={[['', 'Any time'], ['24h', 'Past 24 hours'], ['7d', 'Past week'], ['30d', 'Past month']]} cls={field} />
           <Select label="Ghost-job radar" value={f.radar} onChange={(v) => set({ radar: v as Filters['radar'] })} options={[['', 'Show all'], ['hide-long', `Hide roles open ${RADAR.longDays}+ days`], ['fresh', `Fresh only (≤ ${RADAR.freshDays} days)`]]} cls={field} />
           <Select label="Sort" value={f.sort} onChange={(v) => set({ sort: v as Filters['sort'] })} options={[['newest', 'Newest first'], ['company', 'Company A–Z']]} cls={field} />
@@ -225,6 +235,9 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
         </p>
         <div className="flex flex-wrap gap-2">
           {f.fn.map((id) => <button key={id} onClick={() => toggleFn(id)} className="meta rounded-full border border-hairline px-3 py-1 hover:border-accent">{fnLabel[id]} ×</button>)}
+          {(['level', 'type', 'company', 'loc'] as const).flatMap((k) => f[k].map((v) => (
+            <button key={`${k}:${v}`} onClick={() => set({ [k]: f[k].filter((x) => x !== v) })} className="meta rounded-full border border-hairline px-3 py-1 hover:border-accent" aria-label={`Remove ${label(k, v)}`}>{label(k, v)} ×</button>
+          )))}
           {!isDefault(f) && <button onClick={() => setF(EMPTY)} className="meta link">Clear all</button>}
         </div>
       </div>
@@ -286,4 +299,13 @@ function Select({ label, value, onChange, options, cls }: { label: string; value
       </select>
     </label>
   );
+}
+
+/** "Seattle, WA" / "Seattle, Washington, USA" / "Costa Mesa, CA (OC-00)" → the city part. */
+function cityOf(l: string): string {
+  const c = l.split(/[,(;]/)[0].replace(/\s+(office|campus|hq)$/i, '').trim().replace(/\s+/g, ' ');
+  if (/^(us|usa|united states( of america)?)$/i.test(c)) return '';
+  if (/^new york( city)?$/i.test(c)) return 'New York';
+  if (/remote/i.test(c)) return 'Remote';
+  return c;
 }

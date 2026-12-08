@@ -7,11 +7,13 @@ import { site } from '@site';
   <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
     <div class="grid gap-12 md:grid-cols-[280px_1fr]">
       <div>
-        <div class="aspect-[4/5] w-full rounded-[var(--radius)] border border-dashed border-hairline-strong bg-surface" role="img" aria-label="Portrait placeholder">
-          <div class="grid h-full place-items-center"><span class="meta">Portrait</span></div>
-        </div>
+        <picture>
+          <source srcset="/about/portrait.webp" type="image/webp" />
+          <img src="/about/portrait.jpg" width="560" height="699" alt={`${site.owner} crouching on a sandy beach, smiling and petting a dog`} class="aspect-[4/5] w-full rounded-[var(--radius)] border border-hairline object-cover" loading="eager" decoding="async" />
+        </picture>
         <p class="mt-4 font-serif text-2xl">{site.owner}</p>
         <p class="meta mt-1">Builder</p>
+        <a class="link mt-3 inline-block text-sm" href="https://www.linkedin.com/in/traishikakuli/" rel="me noopener" target="_blank">LinkedIn ↗</a>
       </div>
       <div>
         <p class="meta flex items-center gap-4"><span class="rule-accent inline-block"></span>About</p>

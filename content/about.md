@@ -1,11 +1,9 @@
 <!--
   ✏️ DRAFT FOR TRAISHIK TO EDIT. Everything below is a starting point in the site's voice.
-  Replace the story, milestones and links with your own words. Portrait goes in /public/about/portrait.jpg.
+  Replace the story, milestones and links with your own words. Portrait: /public/about/portrait.jpg (+ .webp).
 -->
 
 ## Why I built this
-
-*[Your story goes here. A starting draft:]*
 
 I've been on both sides of the hiring table. I've written job descriptions, sat in debriefs, and also refreshed my inbox waiting for replies that never came. The part that wore me down wasn't rejection. It was not knowing whether the role I'd spent an evening on was even real.
 
@@ -23,9 +21,8 @@ If it helps you, tell me. If something's missing, tell me that too. This is buil
 ## Milestones
 
 - **2022:** MBA, William & Mary · joined Amazon
-- **2026:** Joined TikTok Shop · built Upstream *[edit]*
+- **2026:** Joined TikTok Shop · built Upstream
 
 ## Find me
 
-- LinkedIn: *[link]*
-- Email: *[link]*
+- LinkedIn: [linkedin.com/in/traishikakuli](https://www.linkedin.com/in/traishikakuli/)
