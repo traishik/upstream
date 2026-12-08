@@ -87,13 +87,40 @@ export const freshnessLabel = (f: Freshness) =>
   f.basis === 'posted' ? `Open ${f.days} days` : `Seen ${f.days}+ days`;
 
 /**
- * Freshest first, across all companies. Many careers sites (Workday in particular) only say "Posted today",
- * so the stored time is really the minute we crawled them, and sorting on it lists roles company by company
- * in crawl order. Instead: rank by whole days old, then take companies in turns within each day, keeping
- * each company's own roles newest-first.
+ * When a role appeared, in ms: its posted time, or when we first saw it if that is earlier or more exact.
+ * - Workday's "Posted today" arrives as the minute we crawled it, so a later re-crawl must not make it look newer.
+ * - A date-only posted value (midnight UTC) is only a day; if we first saw the role that same day, our time is sharper.
+ */
+export function listedAt(p: number | undefined, fs: number): number {
+  if (p === undefined) return minToMs(fs);
+  if (p % 1440 === 0 && fs >= p && fs < p + 1440) return minToMs(fs);
+  return minToMs(Math.min(p, fs));
+}
+export const rowListedAt = (r: Pick<Row, 'p' | 'fs'>) => listedAt(r.p, r.fs);
+/** True when the only posting info is a calendar date, so hours would be false precision. */
+export const dateOnly = (r: Pick<Row, 'p' | 'fs'>) => r.p !== undefined && r.p % 1440 === 0 && !(r.fs >= r.p && r.fs < r.p + 1440);
+
+/** "Posted 6h ago" / "Posted 3d ago" / "Posted today" — the same clock the Newest sort uses. */
+export function listedLabel(r: Pick<Row, 'p' | 'fs'>, now = Date.now()): string {
+  const t = rowListedAt(r);
+  const verb = r.p !== undefined ? 'Posted' : 'Added';
+  if (dateOnly(r)) {
+    const d = Math.max(0, Math.floor((now - t) / 864e5));
+    return d === 0 ? `${verb} today` : d === 1 ? `${verb} yesterday` : d < 30 ? `${verb} ${d}d ago` : `${verb} ${timeAgo(t, now)}`;
+  }
+  return `${verb} ${timeAgo(t, now)}`;
+}
+
+/**
+ * Newest first, across all companies. Strictly by the age shown on each row (rounded the same way),
+ * so a role shown as 12h old never sits above one shown as 6h old. Within the same shown age, companies
+ * take turns: one crawl brings in a company's roles together, and their exact minutes mean nothing.
  */
 export function sortFreshest<T>(items: T[], company: (x: T) => string, time: (x: T) => number, now = Date.now()): T[] {
-  const age = (x: T) => Math.max(0, Math.floor((now - time(x)) / 864e5));
+  const age = (x: T) => {
+    const h = Math.max(0, (now - time(x)) / 36e5);
+    return h < 1.5 ? Math.round(h * 60) / 60 : h < 36 ? Math.round(h) : Math.round(h / 24) * 24;
+  };
   const sorted = items.map((x) => ({ x, d: age(x), t: time(x) })).sort((a, b) => a.d - b.d || b.t - a.t);
   const out: T[] = [];
   for (let i = 0; i < sorted.length; ) {

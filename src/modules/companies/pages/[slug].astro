@@ -5,7 +5,7 @@ import LinkOnlyCard from '@/components/ui/LinkOnlyCard.astro';
 import InsiderPrompt from '@/components/ui/InsiderPrompt.astro';
 import JobRowView from '@/modules/jobs/components/JobRowView.tsx';
 import { loadAllRows, loadManifest, prerenderedIds } from '@/lib/manifest';
-import { postedOrSeen, type Row } from '@/lib/jobs';
+import { rowListedAt, type Row } from '@/lib/jobs';
 import InsiderCard from '@/components/ui/InsiderCard.astro';
 import { sharedAgo, visibleNotes } from '@/lib/insiders';
 import { isEnabled } from '@/lib/modules';
@@ -19,7 +19,7 @@ export function getStaticPaths() {
   const prerendered = prerenderedIds(m);
   return m.companies.map((c) => ({
     params: { slug: c.slug },
-    props: { c, rows: (byCompany.get(c.slug) ?? []).sort((a, b) => postedOrSeen(b) - postedOrSeen(a)).slice(0, 50), prerendered },
+    props: { c, rows: (byCompany.get(c.slug) ?? []).sort((a, b) => rowListedAt(b) - rowListedAt(a)).slice(0, 50), prerendered },
   }));
 }
 const { c, rows, prerendered } = Astro.props;

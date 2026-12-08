@@ -8,7 +8,7 @@ import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Classifier } from './classify.ts';
 import type { Company, Job } from './types.ts';
-import { sortFreshest } from '../src/lib/jobs.ts';
+import { listedAt, sortFreshest } from '../src/lib/jobs.ts';
 
 export const toMin = (iso?: string) => (iso ? Math.round(new Date(iso).getTime() / 60000) : undefined);
 export const shardOf = (id: string) => id.slice(0, 2);
@@ -48,7 +48,7 @@ export function writeOutputs(opts: {
   mkdirSync(join(publicDir, 'idx'), { recursive: true });
   mkdirSync(join(publicDir, 'desc'), { recursive: true });
 
-  const byNewest = sortFreshest(jobs, (j) => j.company, (j) => new Date(j.postedAt ?? j.firstSeenAt).getTime());
+  const byNewest = sortFreshest(jobs, (j) => j.company, (j) => listedAt(toMin(j.postedAt), toMin(j.firstSeenAt)!));
   const byFn = new Map<string, Row[]>();
   const shards = new Map<string, Record<string, Job>>();
   for (const j of byNewest) {

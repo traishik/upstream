@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import JobRowView from './JobRowView';
-import { EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, freshness, minToMs, postedOrSeen, sortFreshest, type CompanyInfo, type Facet, type Row } from '@/lib/jobs';
+import { EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, freshness, minToMs, postedOrSeen, rowListedAt, sortFreshest, type CompanyInfo, type Facet, type Row } from '@/lib/jobs';
 import MultiSelect from './MultiSelect';
 
 /**
@@ -149,7 +149,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
       if (f.workplace && r.w !== f.workplace) return false;
       if (f.frontline === 'only' && !r.fl) return false;
       if (f.frontline === 'hide' && r.fl) return false;
-      if (cutoff && postedOrSeen(r) < cutoff) return false;
+      if (cutoff && rowListedAt(r) < cutoff) return false;
       if (f.radar) {
         const fr = freshness(r, now);
         if (f.radar === 'fresh' && fr.tier !== 'fresh') return false;
@@ -163,7 +163,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
       return true;
     });
     if (f.sort === 'company') return out.sort((a, b) => (names[a.c] ?? '').localeCompare(names[b.c] ?? '') || postedOrSeen(b) - postedOrSeen(a));
-    return sortFreshest(out, (r) => r.c, postedOrSeen, now);
+    return sortFreshest(out, (r) => r.c, rowListedAt, now);
   }, [source, f, names, tiers, now]);
 
   // Location choices: city names from the roles loaded so far, most common first ("Seattle, WA" and "Seattle, Washington" → Seattle).

@@ -1,4 +1,4 @@
-import { LEVEL_SHORT, WORKPLACE, freshness, freshnessLabel, jobHref, minToMs, timeAgo, type Row } from '@/lib/jobs';
+import { LEVEL_SHORT, WORKPLACE, freshness, freshnessLabel, jobHref, listedLabel, minToMs, timeAgo, type Row } from '@/lib/jobs';
 
 /** React twin of JobRow.astro: used by the board, the home page and saved roles. */
 export function Monogram({ name, size = 'md' }: { name: string; size?: 'sm' | 'md' | 'lg' }) {
@@ -36,15 +36,17 @@ export default function JobRowView({ row, companyName, isNew, prerendered, now }
             <Pill>{WORKPLACE[row.w] ?? row.w}</Pill>
             <Pill>{LEVEL_SHORT[row.l] ?? row.l}</Pill>
             {row.e !== 'full-time' && <Pill>{row.e === 'contract' ? 'Contract' : row.e === 'part-time' ? 'Part-time' : 'Internship'}</Pill>}
-            {fr.tier === 'fresh' && <Pill tone="live">{freshnessLabel(fr)}</Pill>}
             {(fr.tier === 'long' || fr.tier === 'evergreen') && <Pill tone="accent" title="Open a long time. It may be an evergreen posting; a referral helps.">{freshnessLabel(fr)}</Pill>}
             {row.s && <span className="text-xs">{row.s}</span>}
           </div>
         </div>
-        <p className="meta col-start-2 flex items-center gap-2 sm:col-start-3 sm:justify-self-end" suppressHydrationWarning>
-          <span className="inline-block size-1.5 rounded-full bg-live" aria-hidden="true" />
-          Verified live · {timeAgo(minToMs(row.v), now)}
-        </p>
+        <div className="col-start-2 flex flex-col gap-1 sm:col-start-3 sm:items-end sm:justify-self-end" suppressHydrationWarning>
+          <p className={`meta ${fr.tier === 'fresh' ? 'text-live' : 'text-ink'}`}>{listedLabel(row, now)}</p>
+          <p className="meta flex items-center gap-2 !text-[0.625rem]">
+            <span className="inline-block size-1.5 rounded-full bg-live" aria-hidden="true" />
+            Verified live {timeAgo(minToMs(row.v), now)}
+          </p>
+        </div>
       </a>
     </li>
   );
