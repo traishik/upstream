@@ -1,0 +1,10 @@
+---
+import Base from '@/layouts/Base.astro';
+import Unsubscribe from '@/modules/account/components/Unsubscribe.tsx';
+---
+<Base title="Unsubscribe" noindex>
+  <section class="mx-auto max-w-4xl px-4 pb-24 pt-16 sm:px-8">
+    <h1 class="text-[length:var(--t-h1)]">Weekly email</h1>
+    <div class="mt-8"><Unsubscribe client:load /></div>
+  </section>
+</Base>

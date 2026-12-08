@@ -37,4 +37,11 @@ export const definitions: Record<string, ModuleDefinition> = {
   projects: { routes: [{ pattern: '/projects', entrypoint: 'pages/index.astro' }], widget: 'widget.astro' },
   books: { routes: [{ pattern: '/books', entrypoint: 'pages/index.astro' }], widget: 'widget.astro' },
   resources: { routes: [{ pattern: '/resources', entrypoint: 'pages/index.astro' }], widget: 'widget.astro' },
+  account: {
+    routes: [
+      { pattern: '/signin', entrypoint: 'pages/signin.astro' },
+      { pattern: '/account', entrypoint: 'pages/account.astro' },
+      { pattern: '/account/unsubscribe', entrypoint: 'pages/unsubscribe.astro' },
+    ],
+  },
 };

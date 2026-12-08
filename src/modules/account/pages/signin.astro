@@ -1,0 +1,14 @@
+---
+import Base from '@/layouts/Base.astro';
+import SignIn from '@/modules/account/components/SignIn.tsx';
+import { site } from '@site';
+const siteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY || site.turnstileSiteKey;
+---
+<Base title="Sign in" noindex>
+  <section class="mx-auto max-w-4xl px-4 pb-24 pt-16 sm:px-8">
+    <p class="meta flex items-center gap-4"><span class="rule-accent inline-block"></span>Your account</p>
+    <h1 class="mt-6 text-[length:var(--t-h1)]">Sign in</h1>
+    <p class="mt-4 max-w-2xl text-muted">Save roles and see them on any device. Tell us what you’re looking for, and we can send you a weekly pick of new roles that match.</p>
+    <div class="mt-12"><SignIn client:load siteKey={siteKey} /></div>
+  </section>
+</Base>

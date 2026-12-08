@@ -137,3 +137,12 @@ export function sortFreshest<T>(items: T[], company: (x: T) => string, time: (x:
   }
   return out;
 }
+
+/** "Seattle, WA" / "Seattle, Washington, USA" / "Costa Mesa, CA (OC-00)" → the city part. */
+export function cityOf(l: string): string {
+  const c = l.split(/[,(;]/)[0].replace(/\s+(office|campus|hq)$/i, '').trim().replace(/\s+/g, ' ');
+  if (/^(us|usa|united states( of america)?)$/i.test(c)) return '';
+  if (/^new york( city)?$/i.test(c)) return 'New York';
+  if (/remote/i.test(c)) return 'Remote';
+  return c;
+}

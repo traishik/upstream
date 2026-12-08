@@ -75,6 +75,7 @@ const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'k
               <li><a href={`/${m.id}`} class="transition-colors duration-200 hover:text-ink" aria-current={Astro.url.pathname.startsWith(`/${m.id}`) ? "page" : undefined}>{m.navLabel}</a></li>
             ))}
             {isEnabled('jobs') && <li><a href="/saved" class="transition-colors duration-200 hover:text-ink">Saved</a></li>}
+            {site.accountsInNav && <li><a href="/signin" data-account-link class="transition-colors duration-200 hover:text-ink">Sign in</a></li>}
           </ul>
           <ThemeToggle />
           <details class="relative md:hidden">
@@ -82,11 +83,18 @@ const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'k
             <ul class="absolute right-0 z-20 mt-2 w-48 rounded-[var(--radius)] border border-hairline bg-surface p-2 text-sm shadow-sm">
               {nav.map((m) => <li><a href={`/${m.id}`} class="block rounded-[var(--radius)] px-3 py-2 hover:bg-surface-2">{m.navLabel}</a></li>)}
               {isEnabled('jobs') && <li><a href="/saved" class="block rounded-[var(--radius)] px-3 py-2 hover:bg-surface-2">Saved</a></li>}
+              {site.accountsInNav && <li><a href="/signin" data-account-link class="block rounded-[var(--radius)] px-3 py-2 hover:bg-surface-2">Sign in</a></li>}
             </ul>
           </details>
         </nav>
       </div>
     </header>
+    {site.accountsInNav && (
+      <script is:inline>
+        // Signed-in browsers carry a harmless up_in=1 hint cookie (the session itself is HttpOnly).
+        if (/(?:^|; )up_in=1/.test(document.cookie)) for (const a of document.querySelectorAll('[data-account-link]')) { a.textContent = 'Account'; a.setAttribute('href', '/account'); }
+      </script>
+    )}
     <main id="main" class="flex-1">
       <slot />
     </main>

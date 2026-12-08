@@ -7,16 +7,25 @@ import { isEnabled } from '@/lib/modules';
 import { site } from '@site';
 const network = isEnabled('ads') && networkEnabled();
 const provider = networkConfig()?.provider === 'adsense' ? 'Google AdSense' : networkConfig()?.provider;
-const updated = 'November 2026';
+const updated = 'December 2026';
 ---
 <Base title="Privacy" description={`How ${site.name} handles your data: as little as possible.`}>
   <section class="mx-auto max-w-3xl px-4 pb-24 pt-16 sm:px-8">
     <p class="meta flex items-center gap-4"><span class="rule-accent inline-block"></span>Updated {updated}</p>
     <h1 class="mt-6 text-[length:var(--t-h1)]">Privacy</h1>
     <div class="prose-job mt-10">
-      <p>The short version: we collect as little as we can, we never sell anything about you, and you don't need an account.</p>
+      <p>The short version: we collect as little as we can and we never sell anything about you. You can browse every role without an account; you only need one to save roles.</p>
+      <h2>Your account</h2>
+      <p>To save roles you sign in with Google or with a one-time link sent to your email. No passwords. When you do, we store:</p>
+      <ul>
+        <li><strong>Your email address</strong>, and your name if you sign in with Google. From Google we receive only your name, email and a Google account ID. We never see your password or anything else in your Google account.</li>
+        <li><strong>Your saved roles</strong> and the <strong>preferences</strong> you choose on your account page (functions, levels, locations, workplace, companies).</li>
+        <li><strong>Whether you want the weekly email</strong>, and when you said so. It is off unless you tick the box. Every email has a one-click unsubscribe, and you can switch it off on your account page.</li>
+        <li><strong>A sign-in cookie</strong> that keeps you signed in for up to 90 days on that browser (we store only a scrambled form of it), plus a small "signed in" cookie that lets the menu show "Account". These are the only cookies we set, and they are needed for signing in, not for tracking.</li>
+      </ul>
+      <p>We use this only to run your account and, if you asked for it, to send the weekly email. Sign-in and weekly emails are sent through our email provider, Resend, which processes your address only to deliver them. You can <strong>delete your account</strong> at any time from your account page: your email, saved roles and preferences are erased straight away.</p>
       <h2>What stays on your device</h2>
-      <p>Saved roles, your theme, the time of your last visit (for “new since last visit”) and whether you hid the encouragement line are kept in your browser's local storage. They never leave your device. Clear your browser data and they're gone.</p>
+      <p>Your theme, the time of your last visit (for “new since last visit”) and whether you hid the encouragement line are kept in your browser's local storage. They never leave your device. Clear your browser data and they're gone. If you save a role before signing in, it waits here and moves into your account when you sign in.</p>
       <h2>What we store when you write to us</h2>
       <ul>
         <li><strong>Feedback:</strong> your message, the type you picked, an optional email (only if you want a reply), and whether we may quote your first name.</li>

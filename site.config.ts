@@ -15,6 +15,8 @@ export const site = {
   cfAnalyticsToken: '',
   /** Which serif carries headlines. Bodoni Moda chosen at the Phase 1 review (2026-11-14). */
   displaySerif: 'bodoni' as 'cormorant' | 'bodoni',
+  /** Show "Sign in / Account" in the header. Turn on once Google and/or email sign-in keys are set in Cloudflare. */
+  accountsInNav: false,
 } as const;
 
 export type ModuleId =
@@ -26,7 +28,8 @@ export type ModuleId =
   | 'insiders'
   | 'projects'
   | 'books'
-  | 'resources';
+  | 'resources'
+  | 'account';
 
 export interface ModuleEntry {
   id: ModuleId;
@@ -49,4 +52,6 @@ export const modules: ModuleEntry[] = [
   { id: 'projects', enabled: false, navLabel: 'Projects', navOrder: 5 },
   { id: 'books', enabled: false, navLabel: 'Books', navOrder: 6 },
   { id: 'resources', enabled: false, navLabel: 'Resources', navOrder: 7 },
+  // Sign-in (Google or email link), account preferences, newsletter opt-in. Pages Functions live in functions/api/.
+  { id: 'account', enabled: true },
 ];

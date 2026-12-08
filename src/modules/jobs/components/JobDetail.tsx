@@ -1,23 +1,53 @@
 import { useEffect, useState } from 'react';
 import { EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, formatSalary, freshness, freshnessLabel, readSaved, timeAgo, writeSaved, type JobRecord } from '@/lib/jobs';
 import { Monogram } from './JobRowView';
+import { accountsOn, addSaved, getMe, listSaved, removeSaved, signinHref } from '@/lib/account';
 
-/** Save role (localStorage only, no accounts). */
+/**
+ * Save role. With accounts switched on, saving needs sign-in: a signed-out click keeps the role on this
+ * device and goes to /signin, and it moves into the account right after. Without accounts, it stays local.
+ */
 export function SaveButton({ id, title, company }: { id: string; title: string; company: string }) {
   const [saved, setSaved] = useState(false);
-  useEffect(() => setSaved(Boolean(readSaved()[id])), [id]);
-  const toggle = () => {
+  const [mode, setMode] = useState<'local' | 'account' | 'signin'>('local');
+  const [busy, setBusy] = useState(false);
+  useEffect(() => {
+    setSaved(Boolean(readSaved()[id]));
+    getMe().then(async (m) => {
+      if (!accountsOn(m)) return;
+      if (!m.user) return setMode('signin');
+      setMode('account');
+      setSaved((await listSaved()).some((x) => x.id === id));
+    });
+  }, [id]);
+  const toggle = async () => {
+    const entry = { id, t: title, c: company, savedAt: Date.now() };
+    if (mode === 'signin') {
+      writeSaved({ ...readSaved(), [id]: entry });
+      (window as any).upstreamTrack?.('save', { company, job: id, signin: 1 });
+      location.href = signinHref();
+      return;
+    }
+    if (mode === 'account') {
+      setBusy(true);
+      const ok = saved ? await removeSaved(id) : await addSaved(entry);
+      setBusy(false);
+      if (ok) setSaved(!saved);
+      (window as any).upstreamTrack?.(saved ? 'unsave' : 'save', { company, job: id });
+      return;
+    }
     const all = readSaved();
     if (all[id]) delete all[id];
-    else all[id] = { id, t: title, c: company, savedAt: Date.now() };
+    else all[id] = entry;
     writeSaved(all);
     setSaved(Boolean(all[id]));
     (window as any).upstreamTrack?.(all[id] ? 'save' : 'unsave', { company, job: id });
   };
   return (
-    <button type="button" onClick={toggle} aria-pressed={saved}
-      className={`inline-flex h-14 items-center gap-2 rounded-full border px-6 text-sm transition-colors duration-200 ${saved ? 'border-accent text-accent' : 'border-hairline-strong hover:border-accent'}`}>
-      <span aria-hidden="true">{saved ? '★' : '☆'}</span> {saved ? 'Saved' : 'Save role'}
+    <button type="button" onClick={toggle} aria-pressed={saved} disabled={busy}
+      title={mode === 'signin' ? 'Sign in to save roles and see them on any device' : undefined}
+      className={`inline-flex h-14 items-center gap-2 rounded-full border px-6 text-sm transition-colors duration-200 disabled:opacity-60 ${saved ? 'border-accent text-accent' : 'border-hairline-strong hover:border-accent'}`}>
+      <span aria-hidden="true">{saved ? '★' : '☆'}</span> {saved ? 'Saved' : mode === 'signin' ? 'Sign in to save' : 'Save role'}
     </button>
   );
 }

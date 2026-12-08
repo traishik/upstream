@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import JobRowView from './JobRowView';
-import { EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, freshness, minToMs, postedOrSeen, rowListedAt, sortFreshest, type CompanyInfo, type Facet, type Row } from '@/lib/jobs';
+import { EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, freshness, minToMs, postedOrSeen, cityOf, rowListedAt, sortFreshest, type CompanyInfo, type Facet, type Row } from '@/lib/jobs';
 import MultiSelect from './MultiSelect';
 
 /**
@@ -301,11 +301,3 @@ function Select({ label, value, onChange, options, cls }: { label: string; value
   );
 }
 
-/** "Seattle, WA" / "Seattle, Washington, USA" / "Costa Mesa, CA (OC-00)" → the city part. */
-function cityOf(l: string): string {
-  const c = l.split(/[,(;]/)[0].replace(/\s+(office|campus|hq)$/i, '').trim().replace(/\s+/g, ' ');
-  if (/^(us|usa|united states( of america)?)$/i.test(c)) return '';
-  if (/^new york( city)?$/i.test(c)) return 'New York';
-  if (/remote/i.test(c)) return 'Remote';
-  return c;
-}
