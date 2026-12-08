@@ -16,7 +16,7 @@ export const site = {
   /** Which serif carries headlines. Bodoni Moda chosen at the Phase 1 review (2026-11-14). */
   displaySerif: 'bodoni' as 'cormorant' | 'bodoni',
   /** Show "Sign in / Account" in the header. Turn on once Google and/or email sign-in keys are set in Cloudflare. */
-  accountsInNav: false,
+  accountsInNav: true,
 } as const;
 
 export type ModuleId =
