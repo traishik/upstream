@@ -7,7 +7,7 @@
 network:
   enabled: false               # flip to true only after approval; the privacy page updates automatically
   provider: adsense            # adsense is the only provider wired so far
-  client: ""                   # e.g. ca-pub-1234567890
+  client: "ca-pub-3475033058761817"                 # e.g. ca-pub-1234567890
   slots: { home: "", list: "", detail: "" }   # ad unit ids per placement
 
 direct: []
