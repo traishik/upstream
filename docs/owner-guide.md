@@ -96,3 +96,25 @@ npm run admin -- stats                     # how it's going
 ```
 
 Check `/status` occasionally. If a company shows `error` for more than a day, its careers site probably changed. That's a small config or fetcher fix.
+
+## Accounts: sign in with Google or an email link
+
+Saving a role needs sign-in once either method below is switched on. Until then, saves stay on the device as before.
+Nothing secret goes in the repo: the two secrets are typed by you into `wrangler pages secret put`.
+
+**Email links (Resend, free up to 3,000 emails a month)**
+1. Create a Resend account at resend.com and add the domain `upstreamjobs.org`.
+2. Resend shows a few DNS records (DKIM, SPF, MX for a `send.` subdomain). Add them in Cloudflare → upstreamjobs.org → DNS, then press Verify in Resend.
+3. In Resend, create an API key with "Sending access" only.
+4. In a terminal: `cd ~/"Claude Folder/upstream" && npx wrangler pages secret put RESEND_API_KEY --project-name upstreamjobs` and paste the key.
+5. `EMAIL_FROM` is already in wrangler.toml (`Upstream <hello@upstreamjobs.org>`).
+
+**Google sign-in (free)**
+1. console.cloud.google.com → new project "Upstream".
+2. Google Auth Platform → Branding: app name Upstream, your support email, authorized domain `upstreamjobs.org`. Audience: External, then Publish app. Data access: only `openid`, `email`, `profile` (these need no Google review).
+3. Clients → Create client → Web application. Authorized redirect URI: `https://upstreamjobs.org/api/auth/google/callback`.
+4. Put the Client ID in wrangler.toml as `GOOGLE_CLIENT_ID` (it is public).
+5. In a terminal: `npx wrangler pages secret put GOOGLE_CLIENT_SECRET --project-name upstreamjobs` and paste the secret.
+
+Then set `accountsInNav: true` in site.config.ts so the header shows "Sign in" / "Account", and redeploy.
+Check with `curl https://upstreamjobs.org/api/me`: `configured` shows which methods are on.

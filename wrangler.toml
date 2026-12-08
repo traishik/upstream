@@ -13,3 +13,8 @@ migrations_dir = "migrations"
 # Turnstile site key (public). The secret is set with `wrangler pages secret put TURNSTILE_SECRET`.
 TURNSTILE_SITE_KEY = "0x4AAAAAAGCwElHHNvKy2G4y"
 # TURNSTILE_SECRET is a secret: `npx wrangler pages secret put TURNSTILE_SECRET` (locally: .dev.vars)
+
+# Accounts (see docs/owner-guide.md → Accounts). Public values only; the secrets are set with
+# `npx wrangler pages secret put RESEND_API_KEY` and `... GOOGLE_CLIENT_SECRET`.
+EMAIL_FROM = "Upstream <hello@upstreamjobs.org>"
+# GOOGLE_CLIENT_ID = ""   # paste the OAuth client id here once created
