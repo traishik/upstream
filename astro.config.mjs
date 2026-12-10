@@ -31,7 +31,7 @@ export default defineConfig({
   integrations: [
     upstreamModules(),
     react(),
-    sitemap({ filter: (page) => !/\/(styleguide|status|saved|jobs\/view)\/?$/.test(page) }),
+    sitemap({ filter: (page) => !/\/(styleguide|status|saved|signin|account|account\/unsubscribe|jobs\/view)\/?$/.test(page) }), // keep noindex pages out: listing them is a Search Console error
   ],
   vite: { plugins: [tailwindcss()] },
 });

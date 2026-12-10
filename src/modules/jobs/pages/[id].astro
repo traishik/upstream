@@ -4,29 +4,24 @@ import Base from '@/layouts/Base.astro';
 import JobDetail from '@/modules/jobs/components/JobDetail.tsx';
 import SaveIsland from '@/modules/jobs/components/SaveIsland.tsx';
 import { loadJob, loadManifest } from '@/lib/manifest';
+import { jobPostingLd } from '@/lib/jobPostingLd';
 
 export function getStaticPaths() {
   const m = loadManifest();
   const names = Object.fromEntries(m.companies.map((c) => [c.slug, c.name]));
+  const sites = Object.fromEntries(m.companies.map((c) => [c.slug, (c as { careersUrl?: string }).careersUrl]));
   const fnLabels = Object.fromEntries(m.functions.map((f) => [f.id, f.label]));
   return m.newest
     .map((r) => loadJob(r.i))
     .filter((j) => j !== undefined)
-    .map((job) => ({ params: { id: job.id }, props: { job, companyName: names[job.company] ?? job.company, functionLabel: fnLabels[job.function] ?? job.function } }));
+    .map((job) => ({ params: { id: job.id }, props: { job, company: { careersUrl: sites[job.company] }, companyName: names[job.company] ?? job.company, functionLabel: fnLabels[job.function] ?? job.function } }));
 }
-const { job, companyName, functionLabel } = Astro.props;
+const { job, company, companyName, functionLabel } = Astro.props;
 // Keep <title> under ~60 characters so Google shows it in full.
 const full = `${job.title} at ${companyName}`;
 const pageTitle = full.length <= 48 ? full : job.title.length <= 46 ? job.title : `${job.title.slice(0, 44).trimEnd()}…`;
 const plain = (job.descriptionHtml ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-const jsonLd = {
-  '@context': 'https://schema.org/', '@type': 'JobPosting', title: job.title, datePosted: job.postedAt ?? job.firstSeenAt,
-  hiringOrganization: { '@type': 'Organization', name: companyName }, description: job.descriptionHtml ?? job.title,
-  employmentType: { 'full-time': 'FULL_TIME', 'part-time': 'PART_TIME', internship: 'INTERN', contract: 'CONTRACTOR' }[job.employmentType],
-  jobLocation: job.locations.slice(0, 5).map((l) => ({ '@type': 'Place', address: { '@type': 'PostalAddress', addressLocality: l, addressCountry: 'US' } })),
-  ...(job.workplace === 'remote' ? { jobLocationType: 'TELECOMMUTE', applicantLocationRequirements: { '@type': 'Country', name: 'USA' } } : {}),
-  directApply: false, url: job.applyUrl,
-};
+const jsonLd = jobPostingLd(job, { companyName, companySite: company?.careersUrl, pageUrl: `${Astro.site?.origin ?? 'https://upstreamjobs.org'}/jobs/${job.id}/` });
 import { isEnabled as adsOn } from '@/lib/modules';
 import { pick as pickAd } from '@/lib/ads';
 const adChoice = adsOn('ads') ? pickAd('detail') : null;
