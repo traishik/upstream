@@ -1,23 +1,23 @@
 {
-  "startedAt": "2026-12-10T07:35:38.753Z",
-  "finishedAt": "2026-12-10T08:24:11.878Z",
-  "durationSec": 2913,
+  "startedAt": "2026-12-10T13:26:58.483Z",
+  "finishedAt": "2026-12-10T14:15:28.027Z",
+  "durationSec": 2910,
   "skipDeploy": false,
   "totals": {
-    "published": 49933,
-    "previous": 49702,
-    "fetched": 69850,
-    "us": 54753,
-    "added": 671,
-    "removed": 239,
-    "deadLinksCaught": 235,
-    "linksChecked": 2447,
+    "published": 49858,
+    "previous": 49909,
+    "fetched": 69851,
+    "us": 54674,
+    "added": 290,
+    "removed": 104,
+    "deadLinksCaught": 237,
+    "linksChecked": 7841,
     "inconclusiveChecks": 0,
-    "awaitingVerification": 3409,
-    "httpRequests": 5444,
+    "awaitingVerification": 3404,
+    "httpRequests": 9265,
     "files": 275,
-    "indexBytes": 11679161,
-    "manifestBytes": 83970,
+    "indexBytes": 11661841,
+    "manifestBytes": 86677,
     "companiesOk": 68,
     "companiesFailing": 1
   },
@@ -43,25 +43,25 @@
       "fetched": 161,
       "us": 161,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 160,
-      "ms": 25895
+      "ms": 10581
     },
     {
       "slug": "airbnb",
       "name": "Airbnb",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 182,
+      "fetched": 184,
       "us": 85,
       "added": 4,
       "removed": 0,
       "dead": 4,
       "detailsFetched": 0,
       "published": 76,
-      "ms": 1239
+      "ms": 1246
     },
     {
       "slug": "google",
@@ -81,14 +81,14 @@
       "name": "Amazon",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 12595,
-      "us": 12595,
-      "added": 26,
-      "removed": 24,
+      "fetched": 12556,
+      "us": 12556,
+      "added": 10,
+      "removed": 49,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 11791,
-      "ms": 238448
+      "published": 11754,
+      "ms": 240900
     },
     {
       "slug": "amd",
@@ -97,68 +97,68 @@
       "status": "ok",
       "fetched": 643,
       "us": 643,
-      "added": 2,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 610,
-      "ms": 7825
+      "ms": 7871
     },
     {
       "slug": "american-express",
       "name": "American Express",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 149,
-      "us": 148,
-      "added": 2,
-      "removed": 10,
+      "fetched": 148,
+      "us": 147,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 2,
-      "published": 147,
-      "ms": 15274
+      "detailsFetched": 0,
+      "published": 146,
+      "ms": 13630
     },
     {
       "slug": "anduril",
       "name": "Anduril",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2635,
+      "fetched": 2639,
       "us": 2512,
-      "added": 4,
-      "removed": 4,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 2473,
-      "ms": 2899
+      "ms": 2729
     },
     {
       "slug": "anthropic",
       "name": "Anthropic",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 690,
+      "fetched": 692,
       "us": 543,
-      "added": 5,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 542,
-      "ms": 726
+      "ms": 659
     },
     {
       "slug": "apple",
       "name": "Apple",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4753,
-      "us": 4753,
-      "added": 7,
-      "removed": 5,
+      "fetched": 4752,
+      "us": 4752,
+      "added": 1,
+      "removed": 2,
       "dead": 0,
-      "detailsFetched": 18,
-      "published": 3484,
-      "ms": 371892
+      "detailsFetched": 1,
+      "published": 3483,
+      "ms": 242743
     },
     {
       "slug": "applied-materials",
@@ -178,14 +178,14 @@
       "name": "Bank of America",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1929,
-      "us": 659,
-      "added": 1,
-      "removed": 1,
+      "fetched": 1926,
+      "us": 657,
+      "added": 0,
+      "removed": 2,
       "dead": 0,
-      "detailsFetched": 1,
-      "published": 653,
-      "ms": 299583
+      "detailsFetched": 0,
+      "published": 651,
+      "ms": 285041
     },
     {
       "slug": "berkshire-hathaway",
@@ -212,21 +212,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 120,
-      "ms": 272
+      "ms": 280
     },
     {
       "slug": "broadcom",
       "name": "Broadcom",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 543,
+      "fetched": 541,
       "us": 327,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 316,
-      "ms": 28313
+      "ms": 90102
     },
     {
       "slug": "caterpillar",
@@ -236,95 +236,95 @@
       "fetched": 374,
       "us": 374,
       "added": 0,
-      "removed": 18,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 349,
-      "ms": 53798
+      "ms": 66178
     },
     {
       "slug": "chevron",
       "name": "Chevron",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 117,
-      "us": 17,
-      "added": 0,
+      "fetched": 122,
+      "us": 19,
+      "added": 2,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 17,
-      "ms": 19470
+      "detailsFetched": 2,
+      "published": 19,
+      "ms": 32674
     },
     {
       "slug": "cisco",
       "name": "Cisco",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1450,
-      "us": 522,
-      "added": 7,
-      "removed": 2,
+      "fetched": 1446,
+      "us": 517,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 8,
-      "published": 517,
-      "ms": 248373
+      "detailsFetched": 1,
+      "published": 512,
+      "ms": 227691
     },
     {
       "slug": "citigroup",
       "name": "Citigroup",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1459,
-      "us": 1459,
+      "fetched": 1455,
+      "us": 1455,
       "added": 0,
-      "removed": 6,
+      "removed": 4,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 1240,
-      "ms": 228098
+      "published": 1236,
+      "ms": 228766
     },
     {
       "slug": "cloudflare",
       "name": "Cloudflare",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 545,
-      "us": 307,
+      "fetched": 546,
+      "us": 305,
       "added": 0,
-      "removed": 0,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 305,
-      "ms": 1218
+      "published": 303,
+      "ms": 1369
     },
     {
       "slug": "coca-cola",
       "name": "Coca-Cola",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 86,
-      "us": 86,
-      "added": 0,
-      "removed": 3,
+      "fetched": 88,
+      "us": 88,
+      "added": 2,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 78,
-      "ms": 23917
+      "detailsFetched": 2,
+      "published": 80,
+      "ms": 30162
     },
     {
       "slug": "coinbase",
       "name": "Coinbase",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 254,
+      "fetched": 253,
       "us": 196,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 195,
-      "ms": 1081
+      "ms": 1198
     },
     {
       "slug": "costco",
@@ -346,40 +346,40 @@
       "status": "ok",
       "fetched": 188,
       "us": 188,
-      "added": 1,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 1,
+      "detailsFetched": 0,
       "published": 187,
-      "ms": 37705
+      "ms": 38623
     },
     {
       "slug": "databricks",
       "name": "Databricks",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 817,
-      "us": 419,
-      "added": 3,
-      "removed": 1,
+      "fetched": 821,
+      "us": 420,
+      "added": 2,
+      "removed": 0,
       "dead": 1,
       "detailsFetched": 0,
-      "published": 400,
-      "ms": 1207
+      "published": 401,
+      "ms": 1158
     },
     {
       "slug": "datadog",
       "name": "Datadog",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 390,
-      "us": 216,
+      "fetched": 388,
+      "us": 215,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 216,
-      "ms": 377
+      "published": 215,
+      "ms": 380
     },
     {
       "slug": "discord",
@@ -393,7 +393,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 28,
-      "ms": 98
+      "ms": 112
     },
     {
       "slug": "doordash",
@@ -402,12 +402,12 @@
       "status": "ok",
       "fetched": 402,
       "us": 400,
-      "added": 2,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 332,
-      "ms": 2560
+      "ms": 2742
     },
     {
       "slug": "dropbox",
@@ -421,7 +421,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 74,
-      "ms": 927
+      "ms": 973
     },
     {
       "slug": "eli-lilly",
@@ -448,7 +448,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 95,
-      "ms": 1045
+      "ms": 1043
     },
     {
       "slug": "exxon-mobil",
@@ -468,42 +468,42 @@
       "name": "Figma",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 147,
-      "us": 99,
-      "added": 0,
+      "fetched": 148,
+      "us": 100,
+      "added": 1,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 99,
-      "ms": 961
+      "published": 100,
+      "ms": 1900
     },
     {
       "slug": "ge-aerospace",
       "name": "GE Aerospace",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 579,
+      "fetched": 581,
       "us": 44,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 1,
       "published": 43,
-      "ms": 95533
+      "ms": 92746
     },
     {
       "slug": "ge-vernova",
       "name": "GE Vernova",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2118,
+      "fetched": 2126,
       "us": 339,
-      "added": 0,
-      "removed": 5,
+      "added": 2,
+      "removed": 2,
       "dead": 0,
-      "detailsFetched": 64,
+      "detailsFetched": 65,
       "published": 335,
-      "ms": 543754
+      "ms": 569567
     },
     {
       "slug": "goldman-sachs",
@@ -525,12 +525,12 @@
       "status": "ok",
       "fetched": 908,
       "us": 908,
-      "added": 2,
+      "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 2,
+      "detailsFetched": 0,
       "published": 715,
-      "ms": 152597
+      "ms": 143259
     },
     {
       "slug": "ibm",
@@ -557,21 +557,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 91,
-      "ms": 975
+      "ms": 1883
     },
     {
       "slug": "intel",
       "name": "Intel",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 919,
+      "fetched": 921,
       "us": 473,
-      "added": 0,
-      "removed": 2,
+      "added": 2,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 9,
+      "detailsFetched": 11,
       "published": 456,
-      "ms": 170852
+      "ms": 155965
     },
     {
       "slug": "intuit",
@@ -591,42 +591,42 @@
       "name": "Johnson & Johnson",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1517,
-      "us": 416,
-      "added": 0,
-      "removed": 14,
+      "fetched": 1541,
+      "us": 415,
+      "added": 2,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 412,
-      "ms": 234115
+      "detailsFetched": 2,
+      "published": 411,
+      "ms": 245583
     },
     {
       "slug": "jpmorgan-chase",
       "name": "JPMorgan Chase",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4821,
-      "us": 4821,
-      "added": 7,
-      "removed": 6,
-      "dead": 0,
-      "detailsFetched": 7,
-      "published": 4003,
-      "ms": 265544
+      "fetched": 4813,
+      "us": 4812,
+      "added": 9,
+      "removed": 12,
+      "dead": 1,
+      "detailsFetched": 9,
+      "published": 3991,
+      "ms": 269084
     },
     {
       "slug": "kla",
       "name": "KLA",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 515,
-      "us": 514,
+      "fetched": 516,
+      "us": 515,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 1,
-      "published": 505,
-      "ms": 89467
+      "published": 506,
+      "ms": 89836
     },
     {
       "slug": "lam-research",
@@ -661,40 +661,40 @@
       "status": "ok",
       "fetched": 142,
       "us": 76,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 75,
-      "ms": 145
+      "ms": 165
     },
     {
       "slug": "mastercard",
       "name": "Mastercard",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 481,
+      "fetched": 482,
       "us": 110,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 3,
       "published": 108,
-      "ms": 91454
+      "ms": 90063
     },
     {
       "slug": "merck",
       "name": "Merck",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 771,
-      "us": 226,
-      "added": 3,
-      "removed": 13,
+      "fetched": 791,
+      "us": 228,
+      "added": 2,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 4,
-      "published": 224,
-      "ms": 134646
+      "detailsFetched": 5,
+      "published": 226,
+      "ms": 140873
     },
     {
       "slug": "meta",
@@ -740,14 +740,14 @@
       "name": "MongoDB",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 443,
+      "fetched": 441,
       "us": 174,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 174,
-      "ms": 716
+      "ms": 567
     },
     {
       "slug": "morgan-stanley",
@@ -756,12 +756,12 @@
       "status": "ok",
       "fetched": 776,
       "us": 776,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 1,
+      "detailsFetched": 0,
       "published": 753,
-      "ms": 128843
+      "ms": 40720
     },
     {
       "slug": "netflix",
@@ -788,49 +788,49 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 89,
-      "ms": 1020
+      "ms": 1017
     },
     {
       "slug": "nvidia",
       "name": "NVIDIA",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2659,
-      "us": 1439,
-      "added": 3,
-      "removed": 1,
+      "fetched": 2666,
+      "us": 1440,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 3,
-      "published": 1409,
-      "ms": 434056
+      "detailsFetched": 0,
+      "published": 1410,
+      "ms": 143772
     },
     {
       "slug": "openai",
       "name": "OpenAI",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 881,
+      "fetched": 883,
       "us": 671,
-      "added": 4,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 650,
-      "ms": 497
+      "ms": 450
     },
     {
       "slug": "oracle",
       "name": "Oracle",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2298,
-      "us": 2298,
-      "added": 294,
+      "fetched": 2286,
+      "us": 2286,
+      "added": 2,
       "removed": 13,
       "dead": 0,
-      "detailsFetched": 294,
-      "published": 2262,
-      "ms": 436830
+      "detailsFetched": 2,
+      "published": 2250,
+      "ms": 134363
     },
     {
       "slug": "palantir",
@@ -844,35 +844,35 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 244,
-      "ms": 1609
+      "ms": 9609
     },
     {
       "slug": "palo-alto-networks",
       "name": "Palo Alto Networks",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1303,
+      "fetched": 1305,
       "us": 593,
       "added": 0,
-      "removed": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 1,
       "published": 590,
-      "ms": 202775
+      "ms": 206653
     },
     {
       "slug": "paypal",
       "name": "PayPal",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 440,
+      "fetched": 443,
       "us": 294,
-      "added": 5,
+      "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 5,
+      "detailsFetched": 0,
       "published": 292,
-      "ms": 71288
+      "ms": 75598
     },
     {
       "slug": "perplexity",
@@ -886,7 +886,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 123,
-      "ms": 187
+      "ms": 123
     },
     {
       "slug": "philip-morris-international",
@@ -913,35 +913,35 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 95,
-      "ms": 881
+      "ms": 897
     },
     {
       "slug": "plaid",
       "name": "Plaid",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 139,
-      "us": 131,
+      "fetched": 140,
+      "us": 132,
       "added": 1,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 130,
-      "ms": 1004
+      "published": 131,
+      "ms": 970
     },
     {
       "slug": "procter-and-gamble",
       "name": "Procter & Gamble",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 206,
-      "us": 206,
-      "added": 0,
+      "fetched": 208,
+      "us": 208,
+      "added": 2,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 201,
-      "ms": 41734
+      "detailsFetched": 2,
+      "published": 203,
+      "ms": 16426
     },
     {
       "slug": "qualcomm",
@@ -968,7 +968,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 173,
-      "ms": 186
+      "ms": 189
     },
     {
       "slug": "reddit",
@@ -978,25 +978,25 @@
       "fetched": 172,
       "us": 145,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 145,
-      "ms": 1597
+      "ms": 932
     },
     {
       "slug": "rippling",
       "name": "Rippling",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 431,
-      "us": 230,
-      "added": 230,
+      "fetched": 432,
+      "us": 231,
+      "added": 231,
       "removed": 0,
-      "dead": 230,
-      "detailsFetched": 230,
+      "dead": 231,
+      "detailsFetched": 231,
       "published": 0,
-      "ms": 238108
+      "ms": 239698
     },
     {
       "slug": "robinhood",
@@ -1010,7 +1010,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 162,
-      "ms": 1020
+      "ms": 841
     },
     {
       "slug": "roblox",
@@ -1020,39 +1020,39 @@
       "fetched": 258,
       "us": 237,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 236,
-      "ms": 309
+      "ms": 1044
     },
     {
       "slug": "rtx",
       "name": "RTX",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 3636,
-      "us": 2877,
-      "added": 1,
-      "removed": 15,
+      "fetched": 3640,
+      "us": 2882,
+      "added": 8,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 16,
-      "published": 2793,
-      "ms": 632586
+      "detailsFetched": 23,
+      "published": 2798,
+      "ms": 671189
     },
     {
       "slug": "salesforce",
       "name": "Salesforce",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 563,
-      "us": 563,
-      "added": 6,
-      "removed": 3,
+      "fetched": 561,
+      "us": 561,
+      "added": 0,
+      "removed": 2,
       "dead": 0,
-      "detailsFetched": 6,
-      "published": 555,
-      "ms": 36264
+      "detailsFetched": 0,
+      "published": 553,
+      "ms": 30500
     },
     {
       "slug": "scale-ai",
@@ -1066,7 +1066,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 127,
-      "ms": 178
+      "ms": 184
     },
     {
       "slug": "servicenow",
@@ -1089,11 +1089,11 @@
       "fetched": 195,
       "us": 127,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 125,
-      "ms": 28026
+      "ms": 27751
     },
     {
       "slug": "snowflake",
@@ -1103,11 +1103,11 @@
       "fetched": 410,
       "us": 238,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 237,
-      "ms": 1249
+      "ms": 1196
     },
     {
       "slug": "spacex",
@@ -1116,26 +1116,26 @@
       "status": "ok",
       "fetched": 3437,
       "us": 3437,
-      "added": 34,
-      "removed": 17,
+      "added": 1,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
       "published": 3375,
-      "ms": 2885
+      "ms": 14781
     },
     {
       "slug": "stripe",
       "name": "Stripe",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 739,
-      "us": 358,
-      "added": 4,
-      "removed": 8,
+      "fetched": 736,
+      "us": 357,
+      "added": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 358,
-      "ms": 658
+      "published": 357,
+      "ms": 820
     },
     {
       "slug": "tesla",
@@ -1155,28 +1155,28 @@
       "name": "Texas Instruments",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 485,
-      "us": 484,
+      "fetched": 483,
+      "us": 482,
       "added": 0,
-      "removed": 0,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 482,
-      "ms": 35934
+      "published": 480,
+      "ms": 36148
     },
     {
       "slug": "tiktok",
       "name": "TikTok",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 3484,
-      "us": 1604,
-      "added": 2,
+      "fetched": 3485,
+      "us": 1603,
+      "added": 1,
       "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
       "published": 1593,
-      "ms": 40085
+      "ms": 38140
     },
     {
       "slug": "uber",
@@ -1212,11 +1212,11 @@
       "fetched": 324,
       "us": 324,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 321,
-      "ms": 49979
+      "ms": 60024
     },
     {
       "slug": "walmart",
@@ -1236,28 +1236,28 @@
       "name": "Wells Fargo",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1273,
-      "us": 1273,
-      "added": 8,
-      "removed": 52,
+      "fetched": 1262,
+      "us": 1262,
+      "added": 5,
+      "removed": 5,
       "dead": 0,
-      "detailsFetched": 8,
-      "published": 568,
-      "ms": 222405
+      "detailsFetched": 5,
+      "published": 562,
+      "ms": 215780
     },
     {
       "slug": "workday",
       "name": "Workday",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 178,
-      "us": 176,
+      "fetched": 177,
+      "us": 175,
       "added": 0,
-      "removed": 3,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 2,
-      "published": 175,
-      "ms": 41903
+      "published": 174,
+      "ms": 41829
     },
     {
       "slug": "xai",
@@ -1272,21 +1272,21 @@
       "detailsFetched": 0,
       "published": 0,
       "error": "HTTP 404 for https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true&pay_transparency=true",
-      "ms": 626
+      "ms": 119
     },
     {
       "slug": "zoom",
       "name": "Zoom",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 26,
-      "us": 26,
+      "fetched": 23,
+      "us": 23,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 25,
-      "ms": 16180
+      "published": 22,
+      "ms": 14748
     }
   ],
   "unclassified": [
@@ -1493,178 +1493,6 @@
     {
       "company": "amd",
       "title": "Sr. Fellow -- Memory PHY Architect"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director - State of Florida"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director - Higher Education"
-    },
-    {
-      "company": "broadcom",
-      "title": "Wafer Fab Material Handler"
-    },
-    {
-      "company": "broadcom",
-      "title": "Senior Manager, Field Kubernetes Engineering (EMEA)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Federal Civilian Strategic Account Director"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director – SLED (State, Local, and Education)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 3"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Head of Risk and Insurance"
-    },
-    {
-      "company": "broadcom",
-      "title": "Product Line Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director – SLED (Bay Area)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director – State of California (Sacramento)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Global Solution Architect - ValueOps - Remote"
-    },
-    {
-      "company": "broadcom",
-      "title": "Sr. Facility Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "DA Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "DA-DFT Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Global Commercial Partner Practice Development & Activation Lead"
-    },
-    {
-      "company": "broadcom",
-      "title": "EHS/Ergonomics Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Material Handler"
-    },
-    {
-      "company": "broadcom",
-      "title": "DFT Team Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Ethernet NIC System Architecture"
-    },
-    {
-      "company": "broadcom",
-      "title": "PCIe Switch Architect"
-    },
-    {
-      "company": "broadcom",
-      "title": "Agile Leader"
-    },
-    {
-      "company": "broadcom",
-      "title": "Sr. Facility Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Global Solution Architect - Automation - Remote"
-    },
-    {
-      "company": "broadcom",
-      "title": "Agile Leader"
-    },
-    {
-      "company": "broadcom",
-      "title": "MSD Support Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Principal Die-to-Die Interconnect Modeling Architect"
-    },
-    {
-      "company": "broadcom",
-      "title": "Technical Trainer / Certified Instructor (VCI) – VMware Cloud Foundation (VCF)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Technical Lead / EPM"
-    },
-    {
-      "company": "broadcom",
-      "title": "Sr Mainframe Technical Consultant"
-    },
-    {
-      "company": "broadcom",
-      "title": "Administrative Support"
-    },
-    {
-      "company": "broadcom",
-      "title": "Consultant - Datacom"
-    },
-    {
-      "company": "broadcom",
-      "title": "DSP System Architect"
-    },
-    {
-      "company": "broadcom",
-      "title": "Director of Advanced Technology"
     },
     {
       "company": "visa",
@@ -1915,6 +1743,626 @@
       "title": "Manager, Global Corporate Development"
     },
     {
+      "company": "broadcom",
+      "title": "Account Director - State of Florida"
+    },
+    {
+      "company": "broadcom",
+      "title": "Account Director - Higher Education"
+    },
+    {
+      "company": "broadcom",
+      "title": "Wafer Fab Material Handler"
+    },
+    {
+      "company": "broadcom",
+      "title": "Senior Manager, Field Kubernetes Engineering (EMEA)"
+    },
+    {
+      "company": "broadcom",
+      "title": "Federal Civilian Strategic Account Director"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
+    },
+    {
+      "company": "broadcom",
+      "title": "Account Director – SLED (State, Local, and Education)"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 3"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
+    },
+    {
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
+    },
+    {
+      "company": "broadcom",
+      "title": "Head of Risk and Insurance"
+    },
+    {
+      "company": "broadcom",
+      "title": "Product Line Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "Account Director – SLED (Bay Area)"
+    },
+    {
+      "company": "broadcom",
+      "title": "Account Director – State of California (Sacramento)"
+    },
+    {
+      "company": "broadcom",
+      "title": "Global Solution Architect - ValueOps - Remote"
+    },
+    {
+      "company": "broadcom",
+      "title": "Sr. Facility Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "DA Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "DA-DFT Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "Global Commercial Partner Practice Development & Activation Lead"
+    },
+    {
+      "company": "broadcom",
+      "title": "EHS/Ergonomics Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "Material Handler"
+    },
+    {
+      "company": "broadcom",
+      "title": "DFT Team Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "Ethernet NIC System Architecture"
+    },
+    {
+      "company": "broadcom",
+      "title": "PCIe Switch Architect"
+    },
+    {
+      "company": "broadcom",
+      "title": "Agile Leader"
+    },
+    {
+      "company": "broadcom",
+      "title": "Sr. Facility Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "Global Solution Architect - Automation - Remote"
+    },
+    {
+      "company": "broadcom",
+      "title": "Agile Leader"
+    },
+    {
+      "company": "broadcom",
+      "title": "MSD Support Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "Principal Die-to-Die Interconnect Modeling Architect"
+    },
+    {
+      "company": "broadcom",
+      "title": "Technical Trainer / Certified Instructor (VCI) – VMware Cloud Foundation (VCF)"
+    },
+    {
+      "company": "broadcom",
+      "title": "Technical Lead / EPM"
+    },
+    {
+      "company": "broadcom",
+      "title": "Sr Mainframe Technical Consultant"
+    },
+    {
+      "company": "broadcom",
+      "title": "Administrative Support"
+    },
+    {
+      "company": "broadcom",
+      "title": "Consultant - Datacom"
+    },
+    {
+      "company": "broadcom",
+      "title": "DSP System Architect"
+    },
+    {
+      "company": "broadcom",
+      "title": "Director of Advanced Technology"
+    },
+    {
+      "company": "nvidia",
+      "title": "GPU System Performance Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Product Architect - Data Center & Networking"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Systems Architect - Datacenter"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior HPC Architect, Storage Management at Scale"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Customer Solution Architect, Application Engineering"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Director, ATE Test Development"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Manager, Network Automation and Intelligence Platforms"
+    },
+    {
+      "company": "nvidia",
+      "title": "GPU Power Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Manager, Cloud Services Platform"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Power and Thermal Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Architecture Technical Manager - NVLink Fusion"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior System and Scheduling Architect – GPU"
+    },
+    {
+      "company": "nvidia",
+      "title": "Power Architect - New College Grad 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Principal Architect, Accelerated Computing"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Architect - Data Processing Systems, Analytics and Data Intelligence"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Architect, Model Performance and Post-Training"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Scale-Up Network System Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "GPU PCIe and Boot Architect - New College Grad 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Manager, Kubernetes Runtime Engineering"
+    },
+    {
+      "company": "nvidia",
+      "title": "Director, FSI Predictive Technology"
+    },
+    {
+      "company": "nvidia",
+      "title": "Principal OEM Execution Lead, Autonomous Driving Solutions"
+    },
+    {
+      "company": "nvidia",
+      "title": "GPU System and Scheduling Architect – New College Grad 2026"
+    },
+    {
+      "company": "nvidia",
+      "title": "System Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Networking Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Manager, Failure Analysis"
+    },
+    {
+      "company": "nvidia",
+      "title": "System Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Datacenter Product Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Principal System Power Management and Performance Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Manager, Storage Engineering"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Architect, NVLink"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Map Data Validation Lead - Autonomous Vehicles"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Memory System Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Architect, Camera ISP"
+    },
+    {
+      "company": "nvidia",
+      "title": "Data Center Power Test Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Systems Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "High-Speed Interconnect Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior GPU Memory Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Manager, Molecular Simulation Engineering"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Accelerated Computing Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Product Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior GPU System Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior System Simulation Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Manager, Customer Enablement Engineering - Networking"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior GPU System Architect, Context Management and Register Architecture"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Accelerated Computing Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Manager, Compiler Engineering"
+    },
+    {
+      "company": "nvidia",
+      "title": "Platform Performance Architect, GeForce Now"
+    },
+    {
+      "company": "nvidia",
+      "title": "Director, Perception - Autonomous Vehicles"
+    },
+    {
+      "company": "nvidia",
+      "title": "Principal GPU Memory Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior GPU Functional Modeling Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Principal Power and Performance Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Performance Architect - Heterogeneous Workload Optimization"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior I/O Subsystem Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "EDA Methodology Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior GPU PCIe and Boot Architect"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Manager, Robotics Quality Assurance"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Validation Architect, NVLink"
+    },
+    {
+      "company": "nvidia",
+      "title": "Director, Autonomous Vehicles Platform"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Applied Power Architect - GPU"
+    },
+    {
+      "company": "nvidia",
+      "title": "GSI Client Manager"
+    },
+    {
+      "company": "nvidia",
+      "title": "Director, Forward Deployed Engineering - Open Models"
+    },
+    {
+      "company": "nvidia",
+      "title": "Technical Lead, GenAI - Autonomous Vehicles"
+    },
+    {
+      "company": "nvidia",
+      "title": "Industry Development Specialist, NCP"
+    },
+    {
+      "company": "nvidia",
+      "title": "Industry Development Specialist, Higher Education and Local Government"
+    },
+    {
+      "company": "nvidia",
+      "title": "Industry Development Specialist, Higher Education"
+    },
+    {
+      "company": "nvidia",
+      "title": "Director, LPS Development"
+    },
+    {
+      "company": "nvidia",
+      "title": "Tech Engagement Lead - Model Builder"
+    },
+    {
+      "company": "nvidia",
+      "title": "Research Intern, MONAI-Physio — Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "NVIDIA 2027 Summer Internships: Ph.D. Engineering"
+    },
+    {
+      "company": "nvidia",
+      "title": "PhD Research Intern, User Simulation and Advanced Synthetic Data Generation - Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Research and Engineering Intern, Agentic Systems Intelligence – Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Math Libraries Intern, cuEST - Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Sparse Linear Algebra Libraries Intern - Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "PhD Research Intern, Robotic Perception and Learning - 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Research Intern, Spatial Intelligence - Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Research Intern, World Models and Synthetic Data for Autonomous Driving - Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "VLSI Timing Methodology Intern - Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Systems Research Intern, Observability – Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "NVIDIA 2027 Internships: Autonomous Vehicles and Robotics"
+    },
+    {
+      "company": "nvidia",
+      "title": "NVIDIA 2027 Internships: Computer Architecture"
+    },
+    {
+      "company": "nvidia",
+      "title": "Corporate Development MBA Intern - Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Performance Engineering Intern, Platform Performance and Power - Spring 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "PhD Research Intern, Robotics - Summer 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "PhD Research Intern, Learning Embodied Skills from Human Data - 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "PhD Research Intern, Networking - 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "PhD Research Intern, Programming Systems - 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "PhD Research Intern, Architecture – 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "PhD Research Intern, Generalist Embodied Agents Research - 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "PhD Research Intern, Circuits - 2027"
+    },
+    {
+      "company": "nvidia",
+      "title": "Manager, Product Development Engineering - HBM"
+    },
+    {
+      "company": "nvidia",
+      "title": "Director, System Level Testing - Product Development Engineering"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Director, Board Product Development Engineering"
+    },
+    {
+      "company": "nvidia",
+      "title": "Material Handler"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Manager, Product Reliability"
+    },
+    {
+      "company": "nvidia",
+      "title": "OEM Field Enablement Manager, HPE and HPI"
+    },
+    {
+      "company": "nvidia",
+      "title": "Engineering Build Manager"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Manager, Travel Operation"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Technical Training Lead - NCI Program"
+    },
+    {
+      "company": "nvidia",
+      "title": "Engineering Build Manager"
+    },
+    {
+      "company": "nvidia",
+      "title": "Director, NVIDIA LaunchPad"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Manager, Training Data"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Automotive Sensor Ecosystem Manager"
+    },
+    {
+      "company": "nvidia",
+      "title": "Executive Briefing Center Demo Presenter"
+    },
+    {
+      "company": "nvidia",
+      "title": "Senior Workflow Specialist - Isaac Robotics"
+    },
+    {
+      "company": "nvidia",
+      "title": "Business Controls Specialist"
+    },
+    {
+      "company": "nvidia",
+      "title": "Director, Global Process Owner Invoice to Pay"
+    },
+    {
+      "company": "nvidia",
+      "title": "Global Virtual Card Payment Administrator"
+    },
+    {
+      "company": "nvidia",
+      "title": "Manager, Fixed Asset Tracking and Recovery"
+    },
+    {
+      "company": "nvidia",
+      "title": "High-Performance Storage Architect, NVIS"
+    },
+    {
+      "company": "nvidia",
+      "title": "Corporate Development Manager"
+    },
+    {
+      "company": "nvidia",
+      "title": "Executive Administrative Assistant"
+    },
+    {
       "company": "intel",
       "title": "Memory IP Architect"
     },
@@ -2023,872 +2471,424 @@
       "title": "Lead Humanoid Robotics System Architect"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II, Quick"
+      "company": "oracle",
+      "title": "Adoption Manager (AM3)"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, Amazon Leo, Amazon Leo Direct to Device"
+      "company": "oracle",
+      "title": "Adoption Manager (AM2)"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, Selling Partner Experience"
+      "company": "oracle",
+      "title": "Tooling Manager, Data Center Site Deployment"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, PXT - Ads, IMDb & Grand Challenge"
+      "company": "oracle",
+      "title": "VP, Military Affairs"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, Global DC Launch"
+      "company": "oracle",
+      "title": "Associate Consultant - Core"
     },
     {
-      "company": "amazon",
-      "title": "Applied Science Manager, Fauna"
+      "company": "oracle",
+      "title": "Research Consultant"
     },
     {
-      "company": "amazon",
-      "title": "Senior Applied Science Manager, FBA Science & Analytics"
+      "company": "oracle",
+      "title": "Junior Federal Enterprise Architect - VA"
     },
     {
-      "company": "amazon",
-      "title": "Manager III, Applied Science, Alexa Sensitive Content Intelligence (ASCI)"
+      "company": "oracle",
+      "title": "Materials Manager"
     },
     {
-      "company": "amazon",
-      "title": "Incident Manager"
+      "company": "oracle",
+      "title": "Oracle Netsuite Solution Consultant, SCAI Solution Specialist"
     },
     {
-      "company": "amazon",
-      "title": "Sr GTM Specialist - Hybrid Edge Portfolio (North America), WWSO Hybrid Edge"
+      "company": "oracle",
+      "title": "Corporate Affairs Specialist"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II, Amazon Exp & Upskilling"
+      "company": "oracle",
+      "title": "Lead Principal Data Center Cost Manager"
     },
     {
-      "company": "amazon",
-      "title": "Principal Programmatic Development Manager, Amazon Digital Advertisement"
+      "company": "oracle",
+      "title": "Consulting Project Senior Consultant"
     },
     {
-      "company": "amazon",
-      "title": "Senior Programmatic Development Manager, Amazon Digital Advertisement"
+      "company": "oracle",
+      "title": "Senior Director Special Programs"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II, Prime Video Experience Technology"
+      "company": "oracle",
+      "title": "Staff Consultant - Long-Term Care Centers"
     },
     {
-      "company": "amazon",
-      "title": "Senior Economist, Amazon Selection Catalog Systems"
+      "company": "oracle",
+      "title": "Product Enablement Director"
     },
     {
-      "company": "amazon",
-      "title": "Senior Economist, Pricing Science"
+      "company": "oracle",
+      "title": "Enterprise Architect - Network and Connectivity"
     },
     {
-      "company": "amazon",
-      "title": "Applied Science Manager"
+      "company": "oracle",
+      "title": "Oracle NetSuite Senior Solution Consultant Products Industry"
     },
     {
-      "company": "amazon",
-      "title": "Research Science Manager, Battery Cell Modeling and Simulation"
+      "company": "oracle",
+      "title": "Senior Administrative Assistant – Executive Assistant"
     },
     {
-      "company": "amazon",
-      "title": "Growth Execution Lead, Amazon Leo"
+      "company": "oracle",
+      "title": "ACH Payments Processing Specialist"
     },
     {
-      "company": "amazon",
-      "title": "Risk Specialist I, AWS Payments & Fraud Prevention (P&FP)"
+      "company": "oracle",
+      "title": "OCI Undergrad Technical Intern - Return Internship, Summer 2027"
     },
     {
-      "company": "amazon",
-      "title": "Risk Specialist I, AWS Payments & Fraud Prevention (P&FP)"
+      "company": "oracle",
+      "title": "Oracle NetSuite Senior Solution Consultant Business Services Industry"
     },
     {
-      "company": "amazon",
-      "title": "Risk Specialist I, AWS Payments & Fraud Prevention (P&FP)"
+      "company": "oracle",
+      "title": "Consulting Project Technical Director"
     },
     {
-      "company": "amazon",
-      "title": "Risk Specialist I, AWS Payments & Fraud Prevention (P&FP)"
+      "company": "oracle",
+      "title": "Manager, Data Center Low Voltage"
     },
     {
-      "company": "amazon",
-      "title": "2027 Applied Science Internship - Robotics - United States"
+      "company": "oracle",
+      "title": "Data Center Electrical Architect"
     },
     {
-      "company": "amazon",
-      "title": "Sr. GTM BD Specialist, AWS WWSO CDS"
+      "company": "oracle",
+      "title": "Techno-Functional Consultant - Telecommunication Industry | Bellevue, WA (HYBRID)"
     },
     {
-      "company": "amazon",
-      "title": "GTM Lead — Pipeline Generation, Studio GTM & BD"
+      "company": "oracle",
+      "title": "Oracle NetSuite Senior Solution Consultant-Life Science Industry"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II , Prime Video Content & Partner Lifecycle"
+      "company": "oracle",
+      "title": "MySQL Architect, Community & Ecosystem"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II, Devices & Services"
+      "company": "oracle",
+      "title": "Principal Cost Project Controls Lead (Nashville, TN)"
     },
     {
-      "company": "amazon",
-      "title": "Principal Tech BD, ISV - AWS, Connect, AWS"
+      "company": "oracle",
+      "title": "Manager, Data Center Support Services"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, Amazon Leo Global B2B"
+      "company": "oracle",
+      "title": "Director, Network Development"
     },
     {
-      "company": "amazon",
-      "title": "Director, Applied Science, Prime Video Personalization & Discovery"
+      "company": "oracle",
+      "title": "NetSuite ACS - Technical Lead"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant , WHS"
+      "company": "oracle",
+      "title": "Multimedia Producer 2"
     },
     {
-      "company": "amazon",
-      "title": "Principal Partner Development Specialist, AWS Private Equity, Industry & Solutions (I&S)"
+      "company": "oracle",
+      "title": "Multimedia Producer 2"
     },
     {
-      "company": "amazon",
-      "title": "Principal WW Storage Specialist , WW Storage Specialists"
+      "company": "oracle",
+      "title": "Lead Management Specialist 4"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, Selling Partner Support Experience"
+      "company": "oracle",
+      "title": "Oracle NetSuite Senior Solution Consultant Consumer Services Industry"
     },
     {
-      "company": "amazon",
-      "title": "GTM Senior Advisor"
+      "company": "oracle",
+      "title": "OIC Architect"
     },
     {
-      "company": "amazon",
-      "title": "T2K Strategic Growth Lead, Win Room"
+      "company": "oracle",
+      "title": "Oracle NetSuite Director, Solution Consulting"
     },
     {
-      "company": "amazon",
-      "title": "Economist II - Causal Inference, PXT - Central Science"
+      "company": "oracle",
+      "title": "Principal Consultant – Restaurant Hospitality Practice"
     },
     {
-      "company": "amazon",
-      "title": "Applied Science Manager, FAIM (Full Funnel Agentic Intelligence and Models)"
+      "company": "oracle",
+      "title": "Data Center - Project Controls Scheduler"
     },
     {
-      "company": "amazon",
-      "title": "Sr Manager, Applied Science, Search"
+      "company": "oracle",
+      "title": "Techno-Functional Consultant – Oracle Global Order Promising (GOP)"
     },
     {
-      "company": "amazon",
-      "title": "Quality Assurance Manager, Special Projects"
+      "company": "oracle",
+      "title": "Senior Manager, Federal Learning"
     },
     {
-      "company": "amazon",
-      "title": "Sr Tech Business Manager, Amazon Leo - Aviation"
+      "company": "oracle",
+      "title": "Client Success Specialist"
     },
     {
-      "company": "amazon",
-      "title": "Senior Sports BD Manager, Prime Video Live Sports"
+      "company": "oracle",
+      "title": "Client Success Specialist"
     },
     {
-      "company": "amazon",
-      "title": "Economist, Ads Econ"
+      "company": "oracle",
+      "title": "Revenue Cycle Charge Services Consulting Solution Lead"
     },
     {
-      "company": "amazon",
-      "title": "Digital Innovation Specialist, AWSI Digital Innovation & Prototyping"
+      "company": "oracle",
+      "title": "Revenue Cycle Patient Access Consulting Solution Lead"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II, Devices & Services"
+      "company": "oracle",
+      "title": "Site Sustainment Executive"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, Alexa Partners and Enterprise"
+      "company": "oracle",
+      "title": "Senior Consultant Care Management"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II, Demand Science Optimization"
+      "company": "oracle",
+      "title": "Senior Associate Adoption Consultant - 100% Travel"
     },
     {
-      "company": "amazon",
-      "title": "Sr. Partner Success Manager, eero"
+      "company": "oracle",
+      "title": "Adoption Consultant (IC2) 100% Travel"
     },
     {
-      "company": "amazon",
-      "title": "Principal, Corporate Development"
+      "company": "oracle",
+      "title": "OCI Cloud Architect"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II, AWS Field Experiences"
+      "company": "oracle",
+      "title": "Performance Improvement Consultant"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, Annapurna Labs"
+      "company": "oracle",
+      "title": "Senior Manager, Learning Services"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II, Alexa Experiences & Services, Alexa"
+      "company": "oracle",
+      "title": "Oracle NetSuite Senior Solution Consultant Products Industry"
     },
     {
-      "company": "amazon",
-      "title": "Director - Applied Science, Amazon Connect"
+      "company": "oracle",
+      "title": "Cleared Sr. Oracle DBA"
     },
     {
-      "company": "amazon",
-      "title": "Economist II, Featured Merchant Algorithm"
+      "company": "oracle",
+      "title": "Oracle NetSuite Senior Solution Consultant Products Industry"
     },
     {
-      "company": "amazon",
-      "title": "PhD Economics Intern – Structural IO, Summer 2027"
+      "company": "oracle",
+      "title": "Senior Manager, Client Engagement Management"
     },
     {
-      "company": "amazon",
-      "title": "PhD Economics Intern – Reduced Form Causal Inference, Summer 2027"
+      "company": "oracle",
+      "title": "Oracle Heath Director, Engagement Executive"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant II, AWS Identity and Cloud Governance"
+      "company": "oracle",
+      "title": "Senior Manager, Data Center Power Generation (on-site Nashville, TN)"
     },
     {
-      "company": "amazon",
-      "title": "Applied Science Manager, Seller Partner Trust and Store Integrity Science - Global Risk Intelligence and Prevention"
+      "company": "oracle",
+      "title": "Principal Consultant - FirstNet"
     },
     {
-      "company": "amazon",
-      "title": "Manager, Research Science, Special Projects"
+      "company": "oracle",
+      "title": "Consulting Senior Practice Director"
     },
     {
-      "company": "amazon",
-      "title": "Studio BD and GTM Lead, Studio Organization"
+      "company": "oracle",
+      "title": "Principal Consultant"
     },
     {
-      "company": "amazon",
-      "title": "Sr. Partner Consultant, Strategic Partner Collaboration & Governance, SPCG"
+      "company": "oracle",
+      "title": "Consulting Project Technical Director"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, Business - Products and Technology"
+      "company": "oracle",
+      "title": "Consulting Technical Manager"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant"
+      "company": "oracle",
+      "title": "Consulting Technical Director Data Migration"
     },
     {
-      "company": "amazon",
-      "title": "Executive Assistant, Amazon Leo for Government"
+      "company": "oracle",
+      "title": "Consulting Solution Director"
     },
     {
-      "company": "amazon",
-      "title": "Sr. Technical Enablement Lead, eero"
+      "company": "oracle",
+      "title": "Senior Director, Network Development"
     },
     {
-      "company": "amazon",
-      "title": "Strategic Deal Consultant, AWS Growth Initiatives"
+      "company": "oracle",
+      "title": "Senior Associate Adoption Consultant"
     },
     {
-      "company": "amazon",
-      "title": "Applied Science Manager, GameLift"
+      "company": "oracle",
+      "title": "Senior Associate Adoption Consultant"
     },
     {
-      "company": "amazon",
-      "title": "WW Sr. BD, MSP Program, Worldwide Managed Services Provider Program"
+      "company": "oracle",
+      "title": "Senior Associate Adoption Consultant"
     },
     {
-      "company": "amazon",
-      "title": "Global Co-Sell Initiative Mgr, Partner Programs"
+      "company": "oracle",
+      "title": "Senior Associate Adoption Consultant"
     },
     {
-      "company": "amazon",
-      "title": "Applied Science Manager, Translation Services"
+      "company": "oracle",
+      "title": "Senior Associate Adoption Consultant"
     },
     {
-      "company": "amazon",
-      "title": "Investigation Specialist II , Global Product Verification (GPV)"
+      "company": "oracle",
+      "title": "Senior Associate Adoption Consultant"
     },
     {
-      "company": "amazon",
-      "title": "Sr. Worldwide Specialist - Amazon Bedrock, Amazon Bedrock"
+      "company": "oracle",
+      "title": "Senior Manager, Risk & Resiliency"
     },
     {
-      "company": "amazon",
-      "title": "Principal Economist, Stores Economics and Science"
+      "company": "oracle",
+      "title": "Principal Data Center Support Services"
     },
     {
-      "company": "amazon",
-      "title": "Senior Economist, International Seller Services"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant, Prime Video & Amazon MGM Studios"
-    },
-    {
-      "company": "amazon",
-      "title": "Amazon Corporate Strategist, imPACT360"
-    },
-    {
-      "company": "amazon",
-      "title": "Applied Science Manager, CBA"
-    },
-    {
-      "company": "amazon",
-      "title": "Applied Science Manager, Prime Video Personalization & Discovery"
-    },
-    {
-      "company": "amazon",
-      "title": "Senior Economist"
-    },
-    {
-      "company": "amazon",
-      "title": "Senior Economist"
-    },
-    {
-      "company": "amazon",
-      "title": "Economist II"
-    },
-    {
-      "company": "amazon",
-      "title": "Economist II"
-    },
-    {
-      "company": "amazon",
-      "title": "Economist II"
-    },
-    {
-      "company": "amazon",
-      "title": "Economist I - RFCA"
-    },
-    {
-      "company": "amazon",
-      "title": "Economist I"
-    },
-    {
-      "company": "amazon",
-      "title": "Edge Services GTM Specialist, Edge Services GTMS"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant II, Fire TV"
-    },
-    {
-      "company": "amazon",
-      "title": "HPC-EDA Technical GTM Specialist, WWSO HPC Team"
-    },
-    {
-      "company": "amazon",
-      "title": "Sr. GenAI Specialist, HCLS, AWS Specialist & Partner - Industries"
-    },
-    {
-      "company": "amazon",
-      "title": "DCEO Cluster Manager"
-    },
-    {
-      "company": "amazon",
-      "title": "Associate Engagement Manager Intern, AWS Professional Services"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant, Forward Deployed Engineering"
-    },
-    {
-      "company": "amazon",
-      "title": "Sr. Tech BDM, US Fed HPC/Adv Comp"
-    },
-    {
-      "company": "amazon",
-      "title": "Applied Science Manager, Amazon Robotics"
-    },
-    {
-      "company": "amazon",
-      "title": "Manager, Supplier Food Safety and Quality Assurance"
-    },
-    {
-      "company": "amazon",
-      "title": "Senior GTM Specialist, MigMod - Media & Entertainment"
-    },
-    {
-      "company": "amazon",
-      "title": "Senior Tech Bus Dev Manager, APM Video"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant, Annapurna Labs, Inc"
-    },
-    {
-      "company": "amazon",
-      "title": "Sr. Partner Development Manager - Strategic, WW - ISV, Partner Development - Strategic Infrastructure ISVs"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant, Music Product & Tech"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant II, Amazon Key & Ring SMB"
-    },
-    {
-      "company": "amazon",
-      "title": "2027 Quantum Science Internship - Masters, Quantum Technologies team"
-    },
-    {
-      "company": "amazon",
-      "title": "Sr. GTM Specialist, Agentic Infra, Startup, WWSO SUP NAMER GTM"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant II, Alexa Connections, Alexa Connections"
-    },
-    {
-      "company": "amazon",
-      "title": "Sr. Licensing Manager, Amazon MGM Studios- Consumer Products"
-    },
-    {
-      "company": "amazon",
-      "title": "Senior Executive Assistant, Amazon & MGM Studios, Amazon & MGM Studios"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant, Alexa Devices"
-    },
-    {
-      "company": "amazon",
-      "title": "2027 Quantum Science Internship - PhD, Quantum Technologies team"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant, Prime Video & Amazon MGM Studios"
-    },
-    {
-      "company": "amazon",
-      "title": "Applied Science Manager, Alexa for Shopping (Rufus)"
-    },
-    {
-      "company": "amazon",
-      "title": "Member of Technical Staff, Artificial General Intelligence"
-    },
-    {
-      "company": "amazon",
-      "title": "Applied Science Manager III, Device Connectivity"
-    },
-    {
-      "company": "amazon",
-      "title": "Sr. Partner Success Manager, Strategic Accounts, eero"
-    },
-    {
-      "company": "amazon",
-      "title": "Sr. Economist, Advertising Incrementality Measurement"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant, APM, Amazon Publisher Monetization, Amazon Ads"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant II, Corporate Development"
-    },
-    {
-      "company": "amazon",
-      "title": "Principal Startup Investor Manager (VC), AWS Worldwide Startups"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant III, People eXperience & Technology"
-    },
-    {
-      "company": "amazon",
-      "title": "AWS Executive Assistant, US Enterprise"
-    },
-    {
-      "company": "amazon",
-      "title": "Sr. FSI Assurance Specialist"
-    },
-    {
-      "company": "amazon",
-      "title": "Applied Science Manager"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant, AGI , AGI"
-    },
-    {
-      "company": "amazon",
-      "title": "Executive Assistant, AWS Transform"
-    },
-    {
-      "company": "amazon",
-      "title": "Community Engagement Manager, AWS InCommunities"
-    },
-    {
-      "company": "amazon",
-      "title": "Community Engagement Manager, AWS InCommunities"
-    },
-    {
-      "company": "amazon",
-      "title": "Technical Training Specialist, AMER-West Amazon Commissioning Team"
-    },
-    {
-      "company": "amazon",
-      "title": "Technical Training Specialist, AMER-West Amazon Commissioning Team"
-    },
-    {
-      "company": "amazon",
-      "title": "Technical Training Specialist, AMER-West Amazon Commissioning Team"
-    },
-    {
-      "company": "amazon",
-      "title": "Bilingual AHS Specialist - Spanish"
-    },
-    {
-      "company": "amazon",
-      "title": "Data Center Technical Trainer (DCEO Trainer-CLT), Data Center Communities (DCC)"
-    },
-    {
-      "company": "amazon",
-      "title": "Technical Trainer, eero CS"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager, Dermatology – Oklahoma City, OK – Patient Engagement & Customer Solutions (PECS)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior Site Manager / Oncology"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Site Manager / Oncology"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Site Manager / Oncology"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Associate Site Manager Early Development"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Associate Director, Northeast Region – Field Reimbursement, Patient Engagement & Customer Solution (PECS)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Sr. Site Manager Early Development"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior Site Manager / Oncology (2 openings)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Key Account Specialist, Gastroenterology - (Lower Manhattan, NY) – Johnson & Johnson Innovative Medicine"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Key Account Specialist, Rheumatology - (San Francisco, CA) - Johnson & Johnson Innovative Medicine"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Product Director, Professional Promotion (Non-Personal Promotion), Head & Neck Cancer"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Key Account Specialist, Dermatology (Seattle WA & Portland OR) – Johnson & Johnson Innovative Medicine"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Product Director, Professional Promotion, Head & Neck Cancer"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Technology Director, ERP Deliver"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Manager Quality Assurance"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Manager, Surgical Vision Equipment"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior Manager, Global Deliver Analytics & Decision Intelligence"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Manager, Strategic Insights - MedTech"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Executive Area Business Specialist, Solid Tumor, GU – Minneapolis - Johnson & Johnson Innovative Medicine"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Commercial Learning Portfolio Partner, Immunology"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Sr Anlst Reg Aff"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior District Manager, Hematology"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Sr. Administrative Assistant"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior Manager, Platform Monitoring & Reliability"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "District Manager, Oncology Solid Tumor GU"
-    },
-    {
-      "company": "johnson-and-johnson",
+      "company": "oracle",
       "title": "Senior Administrative Assistant"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Capital Equipment Specialist (Seattle, WA) – Johnson & Johnson MedTech, Vision Surgical"
+      "company": "oracle",
+      "title": "Senior Principal Consultant"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Senior Manager, Digital Protocol Standards Lead"
+      "company": "oracle",
+      "title": "Manager, Data Center Support Services"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Manager, CTM Solutions"
+      "company": "oracle",
+      "title": "Senior Administrative Assistant"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Key Account Specialist, Gastroenterology (Boston North/South, MA) – Johnson & Johnson Innovative Medicine"
+      "company": "oracle",
+      "title": "Senior Director, Strategic Client Programs"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Product Director, Professional Promotion, DARZALEX"
+      "company": "oracle",
+      "title": "Control Plane Transactional Datastore Architect"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager, Neuroscience – (Houston, TX) – Patient Engagement & Customer Solutions (PECS)"
+      "company": "oracle",
+      "title": "Oracle NetSuite Principal Solution Consultant Consumer Services Industry"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager, Neuroscience – (Manchester, NH) – Patient Engagement & Customer Solutions (PECS)"
+      "company": "oracle",
+      "title": "Data Center Architect, Controls"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager, Dermatology (Evansville, IN) - Johnson & Johnson HCS, Inc."
+      "company": "oracle",
+      "title": "Senior Integrated Technologies Owner"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Senior Quality Specialist"
+      "company": "oracle",
+      "title": "Data Center Architect, Electrical"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Global Commercial Quality Manager"
+      "company": "oracle",
+      "title": "Director, Network Services Engineering"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Associate Area Manager or Area Manager (Cincinnati, OH) - Johnson & Johnson MedTech, Heart Recovery"
+      "company": "oracle",
+      "title": "Manager, Data Center Support Services"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Senior Director, Compound Development Team Leader - Oncology Solid Tumors"
+      "company": "oracle",
+      "title": "Principal Consultant- Integrated Technologies"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager, Dermatology (Birmingham, AL) - Johnson & Johnson HCS, Inc."
+      "company": "oracle",
+      "title": "Federal Project Consultant"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Learning Excellence Organization Portfolio Partner – Customer Engagement"
+      "company": "oracle",
+      "title": "Enterprise Architect- Data Infrastructure ETL"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "District Manager, Immunology Gastroenterology (Virginia) - Johnson & Johnson Innovative Medicine"
+      "company": "oracle",
+      "title": "Project Senior Consultant"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Manager, Change Management – Technology"
+      "company": "oracle",
+      "title": "Principal Architect"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Plant Leader DPS Raynham & Bridgewater"
+      "company": "oracle",
+      "title": "Senior Administrative Assistant"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Senior Director, Regional Execution and Launch Readiness"
+      "company": "oracle",
+      "title": "Manager, Data Center Support Services"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Site Engineering Lead, Wilson"
+      "company": "oracle",
+      "title": "Principal Consultant"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Global IM GTS Process Owner"
+      "company": "oracle",
+      "title": "Private Equity Practice Lead"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Rare Disease Acct Manager, Immunology Autoantibody Diseases - ATL North, GA"
+      "company": "oracle",
+      "title": "Private Equity Practice Lead"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Captain, Airplane"
+      "company": "oracle",
+      "title": "Manager, Network Development"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Director, Drug Product"
+      "company": "oracle",
+      "title": "Director, Central Programs"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Senior Manager, GSM, Value Creation | Jacksonville, FL or Irvine, CA"
+      "company": "oracle",
+      "title": "Oracle NetSuite Senior Solution Consultant Products Industry"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Key Account Specialist, Gastroenterology (Ann Arbor/Detroit, MI) – Johnson & Johnson Innovative Medicine"
+      "company": "oracle",
+      "title": "Digital Journey Leader"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "District Manager, Immunology (Gastroenterology) - Chicago, Illinois - Johnson and Johnson, Innovative Medicine"
+      "company": "oracle",
+      "title": "Senior Manager, Network Development Engineering"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Principal Engineering Solution Architect"
+      "company": "oracle",
+      "title": "Principal / Master Principal Cloud Architect- Oracle Government, Defense & Intelligence"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Director, Data Mgmt & Cent Mon. Methods"
+      "company": "oracle",
+      "title": "Tooling Manager, Data Center Site Deployment"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Director Operational Readiness, Drug Product"
+      "company": "oracle",
+      "title": "Customer Acquisition Manager – Growth & Enablement"
     },
     {
-      "company": "johnson-and-johnson",
-      "title": "Vice President, Learning Excellence"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior Director, Global Strategic Analytics"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Associate Director, Oncology Translational Research, Hematology"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Director, Omics Enabling Platforms"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Executive Oncology ABS Solid Tumor, GU - Pennsylvania- Johnson & Johnson Innovative Medicine"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Site Digital Lead"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Director, Global Prostate Portfolio Commercial Lead"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Global Development - Product Engineering Lead"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior Oncology District Manager, Lung and Head & Neck"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Data Governance and Stewardship Lead - JJMT Electrophysiology"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager - Neuroscience, (Raleigh, NC) - Patient Engagement and Customer Solutions (PECS)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "VP, Therapeutic Area Safety Head, Neuroscience & Cardiopulmonary"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Associate Director, Global Real-World Evidence, Immunology"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Manager, NPI Engineering - Circulatory Restoration"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Technical Fellow"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Director, Real World Value and Evidence - Hematology-Oncology"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior District Manager, Autoantibody (Southern CA)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior Manager, MedTech SCT Surgery Plan Leader"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior District Manager, Lung Head & Neck, Rocky Mountain region"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager, Neuroscience – (Denver, CO) – Patient Engagement & Customer Solutions (PECS)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Regional Business Manager (South Central) - JJMT Neurovascular"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Field Director – Lymphoid & Myeloid Malignancies (LMM) - Eastern US"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager, Neuroscience – (Oklahoma City, OK) – Patient Engagement & Customer Solutions (PECS)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager, Neuroscience – (Salt Lake City, UT) – Patient Engagement & Customer Solutions (PECS)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Manager, Contracts - OTTAVA"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Capital Equipment Specialist - Chicago, IL – Johnson & Johnson MedTech - Vision Surgical"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Senior Manager, Data Transformation - Neuroscience"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "Field Reimbursement Manager, Neuroscience – (Kansas City, MO) – Patient Engagement & Customer Solutions (PECS)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "TM (Seattle, WA)"
-    },
-    {
-      "company": "johnson-and-johnson",
-      "title": "TM (Los Angeles)"
+      "company": "oracle",
+      "title": "Consulting Project Principal Consultant"
     }
   ]
 }
