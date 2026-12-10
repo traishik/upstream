@@ -2,7 +2,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { projectRoot } from './root';
-import type { JobRecord, Manifest, Row } from './jobs';
+import { rowListedAt, type JobRecord, type Manifest, type Row } from './jobs';
 
 const DATA = join(projectRoot(), 'public', 'data');
 
@@ -16,10 +16,44 @@ export function loadManifest(): Manifest {
   return existsSync(p) ? (JSON.parse(readFileSync(p, 'utf8')) as Manifest) : emptyManifest;
 }
 
+let rowsCache: Row[] | null = null;
 export function loadAllRows(): Row[] {
   const dir = join(DATA, 'idx');
   if (!existsSync(dir)) return [];
-  return readdirSync(dir).filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')) as Row[]);
+  return (rowsCache ??= readdirSync(dir).filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(readFileSync(join(dir, f), 'utf8')) as Row[]));
+}
+
+/**
+ * How many roles get their own pre-built, indexable page at /jobs/<id>/ (newest first).
+ * Cloudflare Pages allows 20,000 files per deploy on the free plan; the rest of the site uses ~500,
+ * so this leaves room to grow. Older roles still open via /jobs/<id>/ → /jobs/view/?id= (functions/jobs).
+ */
+export const PREBUILT_JOBS = 15_000;
+
+let prebuiltCache: string[] | null = null;
+/** Ids that get a pre-built page: the home page's newest roles first, then the freshest of the rest. */
+export function prebuiltIds(m: Manifest = loadManifest()): string[] {
+  if (prebuiltCache) return prebuiltCache;
+  const ids = new Set(m.newest.map((r) => r.i));
+  for (const r of [...loadAllRows()].sort((a, b) => rowListedAt(b) - rowListedAt(a))) {
+    if (ids.size >= PREBUILT_JOBS) break;
+    ids.add(r.i);
+  }
+  return (prebuiltCache = [...ids]);
+}
+
+/** Loads many job records one description shard at a time, so the ~500 MB of shards never sit in memory together. */
+export function loadJobs(ids: string[]): JobRecord[] {
+  const byShard = new Map<string, string[]>();
+  for (const id of ids) (byShard.get(id.slice(0, 2)) ?? byShard.set(id.slice(0, 2), []).get(id.slice(0, 2))!).push(id);
+  const found = new Map<string, JobRecord>();
+  for (const [k, list] of byShard) {
+    const p = join(DATA, 'desc', `${k}.json`);
+    if (!existsSync(p)) continue;
+    const shard = JSON.parse(readFileSync(p, 'utf8')) as Record<string, JobRecord>;
+    for (const id of list) if (shard[id]) found.set(id, shard[id]);
+  }
+  return ids.flatMap((id) => found.get(id) ?? []);
 }
 
 const shardCache = new Map<string, Record<string, JobRecord>>();
@@ -37,7 +71,5 @@ export function loadRunReport(): any | null {
   return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : null;
 }
 
-/** Ids of the newest roles that really get a pre-rendered /jobs/<id>/ page (those with a stored record). */
-export function prerenderedIds(m: Manifest = loadManifest()): string[] {
-  return m.newest.filter((r) => loadJob(r.i) !== undefined).map((r) => r.i);
-}
+/** Ids that get a pre-rendered /jobs/<id>/ page (see PREBUILT_JOBS). */
+export const prerenderedIds = prebuiltIds;

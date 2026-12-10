@@ -101,7 +101,7 @@ const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'k
     <footer class="border-t border-hairline">
       <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-8">
         <div class="flex flex-col gap-2">
-          <p>{site.name}. Built by a job seeker, for job seekers.</p>
+          <p>{site.name}. Built by a job seeker, for job seekers: {isEnabled('about') ? <a class="hover:text-ink underline-offset-2 hover:underline" href="/about/">{site.owner}</a> : site.owner}.</p>
           <p class="meta !text-[0.625rem]">Data refreshed {refreshed}</p>
         </div>
         <ul class="flex flex-wrap gap-x-6 gap-y-2">

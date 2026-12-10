@@ -66,7 +66,8 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
 
   const names = useMemo(() => Object.fromEntries(companies.map((c) => [c.slug, c.name])), [companies]);
   const tiers = useMemo(() => Object.fromEntries(companies.map((c) => [c.slug, c.tier])), [companies]);
-  const prerendered = useMemo(() => new Set(prerenderedIds ?? newest.map((r) => r.i)), [prerenderedIds, newest]);
+  // Without a list, every row links to /jobs/<id>/: pre-built pages load directly, older roles redirect to /jobs/view/ (functions/jobs).
+  const prerendered = useMemo(() => (prerenderedIds ? new Set(prerenderedIds) : undefined), [prerenderedIds]);
 
   // URL → state on mount; remember the previous visit for the "new since last visit" highlight.
   useEffect(() => {

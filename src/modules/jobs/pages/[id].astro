@@ -1,9 +1,9 @@
 ---
-// Pre-rendered pages for the newest roles (SEO). Every other role renders at /jobs/view/?id=…
+// Pre-rendered pages for the newest PREBUILT_JOBS roles (SEO). Older roles redirect to /jobs/view/?id=… (functions/jobs).
 import Base from '@/layouts/Base.astro';
 import JobDetail from '@/modules/jobs/components/JobDetail.tsx';
 import SaveIsland from '@/modules/jobs/components/SaveIsland.tsx';
-import { loadJob, loadManifest } from '@/lib/manifest';
+import { loadJobs, loadManifest, prebuiltIds } from '@/lib/manifest';
 import { jobPostingLd } from '@/lib/jobPostingLd';
 
 export function getStaticPaths() {
@@ -11,9 +11,7 @@ export function getStaticPaths() {
   const names = Object.fromEntries(m.companies.map((c) => [c.slug, c.name]));
   const sites = Object.fromEntries(m.companies.map((c) => [c.slug, (c as { careersUrl?: string }).careersUrl]));
   const fnLabels = Object.fromEntries(m.functions.map((f) => [f.id, f.label]));
-  return m.newest
-    .map((r) => loadJob(r.i))
-    .filter((j) => j !== undefined)
+  return loadJobs(prebuiltIds(m))
     .map((job) => ({ params: { id: job.id }, props: { job, company: { careersUrl: sites[job.company] }, companyName: names[job.company] ?? job.company, functionLabel: fnLabels[job.function] ?? job.function } }));
 }
 const { job, company, companyName, functionLabel } = Astro.props;

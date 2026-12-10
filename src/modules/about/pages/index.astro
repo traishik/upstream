@@ -2,8 +2,18 @@
 import Base from '@/layouts/Base.astro';
 import { Content } from '@content/about.md';
 import { site } from '@site';
+// Person + ProfilePage data help Google connect searches for the owner's name with this page.
+const person = {
+  '@context': 'https://schema.org', '@type': 'ProfilePage', url: `${site.url}/about/`,
+  mainEntity: {
+    '@type': 'Person', name: site.owner, url: `${site.url}/about/`, image: `${site.url}/about/portrait.jpg`,
+    jobTitle: 'Program Manager', sameAs: ['https://www.linkedin.com/in/traishikakuli/'],
+    alumniOf: { '@type': 'CollegeOrUniversity', name: 'William & Mary, Mason School of Business' },
+  },
+};
 ---
-<Base title="About" description={`Why ${site.name} exists, and who built it.`}>
+<Base title={`${site.owner}, founder`} description={`${site.owner} built ${site.name}, a free job board of roles verified straight from company careers pages. The story, background and how the site works.`}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(person)} />
   <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
     <div class="grid gap-12 md:grid-cols-[280px_1fr]">
       <div>
