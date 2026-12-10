@@ -3,14 +3,15 @@ import Base from '@/layouts/Base.astro';
 import Account from '@/modules/account/components/Account.tsx';
 import { loadAllRows, loadManifest } from '@/lib/manifest';
 import { LEVEL_SHORT, WORKPLACE, cityOf } from '@/lib/jobs';
+type Opt = [string, string];
 const m = loadManifest();
-const functions = m.functions.filter((f) => f.count).map((f) => [f.id, f.label]);
-const levels = m.levels.filter((l) => l.count).map((l) => [l.id, LEVEL_SHORT[l.id] ?? l.label]);
-const workplace = Object.entries(WORKPLACE);
-const companies = m.companies.filter((c) => c.mode === 'fetch' && c.count).map((c) => [c.slug, c.name]);
+const functions = m.functions.filter((f) => f.count).map((f): Opt => [f.id, f.label]);
+const levels = m.levels.filter((l) => l.count).map((l): Opt => [l.id, LEVEL_SHORT[l.id] ?? l.label]);
+const workplace = Object.entries(WORKPLACE) as Opt[];
+const companies = m.companies.filter((c) => c.mode === 'fetch' && c.count).map((c): Opt => [c.slug, c.name]);
 const n = new Map<string, number>();
 for (const r of loadAllRows()) for (const c of new Set(r.loc.map(cityOf))) if (c) n.set(c, (n.get(c) ?? 0) + 1);
-const locations = [['Remote', 'Remote'], ...[...n].filter(([c]) => c !== 'Remote').sort((a, b) => b[1] - a[1]).slice(0, 300).map(([c]) => [c, c])];
+const locations: Opt[] = [['Remote', 'Remote'], ...[...n].filter(([c]) => c !== 'Remote').sort((a, b) => b[1] - a[1]).slice(0, 300).map(([c]): Opt => [c, c])];
 ---
 <Base title="Account" noindex>
   <section class="mx-auto max-w-4xl px-4 pb-24 pt-16 sm:px-8">
