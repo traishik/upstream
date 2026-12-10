@@ -106,7 +106,8 @@ companies:
   - { name: Scale AI, slug: scale-ai, tier: C, careersUrl: "https://scale.com/careers", mode: fetch, source: greenhouse, board: scaleai, proof: pending, enabled: true }
   - { name: Ramp, slug: ramp, tier: C, careersUrl: "https://ramp.com/careers", mode: fetch, source: ashby, board: ramp, proofUrl: "https://ramp.com/careers", proof: confirmed, enabled: true }
   - { name: Rippling, slug: rippling, tier: C, careersUrl: "https://www.rippling.com/careers", mode: fetch, source: rippling, board: rippling, proof: pending, enabled: true }
-  - { name: xAI, slug: xai, tier: C, careersUrl: "https://x.ai/careers", mode: fetch, source: greenhouse, board: xai, proof: pending, enabled: true }
+  # xAI: Greenhouse board gone (404 since Dec 2026); x.ai/careers now redirects to SpaceX, whose board already lists these roles.
+  - { name: xAI, slug: xai, tier: C, careersUrl: "https://x.ai/careers", mode: fetch, source: greenhouse, board: xai, proof: pending, enabled: false }
   - { name: Perplexity, slug: perplexity, tier: C, careersUrl: "https://www.perplexity.ai/hub/careers", mode: fetch, source: ashby, board: perplexity, proof: pending, enabled: true }
   - { name: Plaid, slug: plaid, tier: C, careersUrl: "https://plaid.com/careers/", mode: fetch, source: ashby, board: plaid, proof: pending, enabled: true }
   - { name: Notion, slug: notion, tier: C, careersUrl: "https://www.notion.com/careers", mode: fetch, source: ashby, board: notion, proofUrl: "https://www.notion.com/careers", proof: confirmed, enabled: true }
