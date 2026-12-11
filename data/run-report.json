@@ -1,41 +1,40 @@
 {
-  "startedAt": "2026-12-11T07:29:37.047Z",
-  "finishedAt": "2026-12-11T09:14:36.383Z",
-  "durationSec": 6299,
+  "startedAt": "2026-12-11T13:14:12.954Z",
+  "finishedAt": "2026-12-11T15:11:15.502Z",
+  "durationSec": 7023,
   "skipDeploy": false,
   "totals": {
-    "published": 57056,
-    "previous": 57067,
-    "fetched": 59910,
-    "us": 49344,
-    "added": 319,
-    "removed": 131,
-    "deadLinksCaught": 248,
-    "linksChecked": 5219,
-    "inconclusiveChecks": 10,
-    "awaitingVerification": 3548,
-    "httpRequests": 8588,
+    "published": 56549,
+    "previous": 57056,
+    "fetched": 67703,
+    "us": 54470,
+    "added": 291,
+    "removed": 340,
+    "deadLinksCaught": 251,
+    "linksChecked": 4134,
+    "inconclusiveChecks": 1,
+    "awaitingVerification": 3532,
+    "httpRequests": 7876,
     "files": 275,
-    "indexBytes": 13372862,
-    "manifestBytes": 90138,
-    "companiesOk": 93,
-    "companiesFailing": 18
+    "indexBytes": 13256413,
+    "manifestBytes": 90623,
+    "companiesOk": 98,
+    "companiesFailing": 13
   },
   "companies": [
     {
       "slug": "abbott",
       "name": "Abbott",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 0,
-      "us": 0,
+      "status": "ok",
+      "fetched": 1007,
+      "us": 1007,
       "added": 0,
-      "removed": 0,
+      "removed": 15,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 964,
-      "error": "HTTP 429 for https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs",
-      "ms": 758210
+      "detailsFetched": 400,
+      "published": 950,
+      "ms": 2482621
     },
     {
       "slug": "abbvie",
@@ -62,22 +61,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 34,
-      "ms": 962
+      "ms": 1085
     },
     {
       "slug": "adobe",
       "name": "Adobe",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 0,
-      "us": 0,
+      "status": "ok",
+      "fetched": 168,
+      "us": 168,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 167,
-      "error": "HTTP 429 for https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-      "ms": 275540
+      "ms": 214576
     },
     {
       "slug": "affirm",
@@ -87,25 +85,25 @@
       "fetched": 219,
       "us": 153,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 151,
-      "ms": 1036
+      "ms": 2014
     },
     {
       "slug": "airbnb",
       "name": "Airbnb",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 179,
+      "fetched": 177,
       "us": 85,
-      "added": 4,
+      "added": 3,
       "removed": 0,
       "dead": 3,
       "detailsFetched": 0,
       "published": 77,
-      "ms": 1202
+      "ms": 1226
     },
     {
       "slug": "airtable",
@@ -119,7 +117,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 7,
-      "ms": 989
+      "ms": 1961
     },
     {
       "slug": "akuna-capital",
@@ -133,7 +131,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 21,
-      "ms": 973
+      "ms": 999
     },
     {
       "slug": "google",
@@ -153,14 +151,14 @@
       "name": "Amazon",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 12766,
-      "us": 12766,
-      "added": 2,
-      "removed": 2,
+      "fetched": 12733,
+      "us": 12733,
+      "added": 14,
+      "removed": 47,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 11968,
-      "ms": 238254
+      "published": 11939,
+      "ms": 239429
     },
     {
       "slug": "amd",
@@ -170,39 +168,39 @@
       "fetched": 639,
       "us": 639,
       "added": 0,
-      "removed": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 607,
-      "ms": 8480
+      "ms": 7902
     },
     {
       "slug": "american-express",
       "name": "American Express",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 159,
-      "us": 158,
-      "added": 0,
-      "removed": 8,
+      "fetched": 160,
+      "us": 159,
+      "added": 1,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 157,
-      "ms": 13928
+      "detailsFetched": 1,
+      "published": 158,
+      "ms": 15627
     },
     {
       "slug": "amplitude",
       "name": "Amplitude",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 53,
+      "fetched": 52,
       "us": 42,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 42,
-      "ms": 157
+      "ms": 124
     },
     {
       "slug": "anduril",
@@ -211,40 +209,40 @@
       "status": "ok",
       "fetched": 2642,
       "us": 2516,
-      "added": 0,
-      "removed": 0,
+      "added": 2,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
       "published": 2477,
-      "ms": 2919
+      "ms": 2664
     },
     {
       "slug": "anthropic",
       "name": "Anthropic",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 706,
+      "fetched": 705,
       "us": 549,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 548,
-      "ms": 843
+      "ms": 712
     },
     {
       "slug": "apple",
       "name": "Apple",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4784,
-      "us": 4784,
-      "added": 3,
-      "removed": 0,
-      "dead": 0,
-      "detailsFetched": 3,
-      "published": 3497,
-      "ms": 250958
+      "fetched": 4783,
+      "us": 4783,
+      "added": 0,
+      "removed": 1,
+      "dead": 1,
+      "detailsFetched": 0,
+      "published": 3495,
+      "ms": 241902
     },
     {
       "slug": "applied-materials",
@@ -264,14 +262,14 @@
       "name": "Asana",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 113,
+      "fetched": 114,
       "us": 44,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 44,
-      "ms": 1029
+      "ms": 1409
     },
     {
       "slug": "bank-of-america",
@@ -284,9 +282,9 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 651,
+      "published": 611,
       "error": "HTTP 429 for https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs",
-      "ms": 641951
+      "ms": 1502241
     },
     {
       "slug": "berkshire-hathaway",
@@ -313,7 +311,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 121,
-      "ms": 275
+      "ms": 340
     },
     {
       "slug": "brex",
@@ -327,49 +325,50 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 271,
-      "ms": 808
+      "ms": 2078
     },
     {
       "slug": "bristol-myers-squibb",
       "name": "Bristol Myers Squibb",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 684,
-      "us": 386,
-      "added": 4,
-      "removed": 0,
+      "fetched": 687,
+      "us": 383,
+      "added": 0,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 4,
-      "published": 367,
-      "ms": 261455
+      "detailsFetched": 0,
+      "published": 365,
+      "ms": 679034
     },
     {
       "slug": "broadcom",
       "name": "Broadcom",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 544,
-      "us": 328,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 316,
-      "ms": 285341
+      "published": 314,
+      "error": "HTTP 429 for https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+      "ms": 380903
     },
     {
       "slug": "capital-one",
       "name": "Capital One",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2077,
-      "us": 844,
-      "added": 0,
-      "removed": 0,
+      "fetched": 2070,
+      "us": 842,
+      "added": 1,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 400,
-      "published": 838,
-      "ms": 546964
+      "detailsFetched": 45,
+      "published": 836,
+      "ms": 175920
     },
     {
       "slug": "caterpillar",
@@ -382,23 +381,23 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 376,
+      "published": 328,
       "error": "HTTP 429 for https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs",
-      "ms": 497581
+      "ms": 460339
     },
     {
       "slug": "chevron",
       "name": "Chevron",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 125,
+      "fetched": 126,
       "us": 20,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 20,
-      "ms": 380838
+      "ms": 600931
     },
     {
       "slug": "chime",
@@ -412,51 +411,50 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 74,
-      "ms": 854
+      "ms": 2046
     },
     {
       "slug": "cisco",
       "name": "Cisco",
       "mode": "fetch",
       "status": "grace",
-      "fetched": 0,
+      "fetched": 1426,
       "us": 0,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 517,
-      "error": "HTTP 429 for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
-      "ms": 274265
+      "published": 475,
+      "error": "HTTP 429 for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/New-York-New-York-US/AI-Security-Engineer--Remote-_2032659",
+      "ms": 319866
     },
     {
       "slug": "citigroup",
       "name": "Citigroup",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 0,
-      "us": 0,
+      "status": "ok",
+      "fetched": 1445,
+      "us": 1445,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 1225,
-      "error": "HTTP 429 for https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
-      "ms": 406123
+      "published": 1224,
+      "ms": 874481
     },
     {
       "slug": "cloudflare",
       "name": "Cloudflare",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 551,
+      "fetched": 553,
       "us": 302,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 300,
-      "ms": 1270
+      "ms": 559
     },
     {
       "slug": "coca-cola",
@@ -466,25 +464,25 @@
       "fetched": 87,
       "us": 87,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 79,
-      "ms": 282379
+      "ms": 131549
     },
     {
       "slug": "coinbase",
       "name": "Coinbase",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 251,
-      "us": 195,
+      "fetched": 249,
+      "us": 194,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 194,
-      "ms": 1084
+      "published": 193,
+      "ms": 1081
     },
     {
       "slug": "costco",
@@ -504,42 +502,42 @@
       "name": "CrowdStrike",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 189,
-      "us": 189,
-      "added": 1,
+      "fetched": 195,
+      "us": 195,
+      "added": 6,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 1,
-      "published": 188,
-      "ms": 616088
+      "detailsFetched": 6,
+      "published": 194,
+      "ms": 135501
     },
     {
       "slug": "databricks",
       "name": "Databricks",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 814,
-      "us": 415,
-      "added": 1,
-      "removed": 5,
+      "fetched": 809,
+      "us": 416,
+      "added": 2,
+      "removed": 0,
       "dead": 1,
       "detailsFetched": 0,
-      "published": 396,
-      "ms": 1129
+      "published": 397,
+      "ms": 1238
     },
     {
       "slug": "datadog",
       "name": "Datadog",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 385,
+      "fetched": 396,
       "us": 212,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 211,
-      "ms": 460
+      "ms": 1852
     },
     {
       "slug": "decagon",
@@ -553,7 +551,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 74,
-      "ms": 73
+      "ms": 93
     },
     {
       "slug": "discord",
@@ -567,21 +565,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 29,
-      "ms": 103
+      "ms": 97
     },
     {
       "slug": "doordash",
       "name": "DoorDash",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 409,
-      "us": 407,
-      "added": 4,
+      "fetched": 410,
+      "us": 408,
+      "added": 1,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 337,
-      "ms": 757
+      "published": 338,
+      "ms": 3230
     },
     {
       "slug": "dropbox",
@@ -592,10 +590,10 @@
       "us": 74,
       "added": 0,
       "removed": 0,
-      "dead": 0,
+      "dead": 1,
       "detailsFetched": 0,
-      "published": 74,
-      "ms": 937
+      "published": 73,
+      "ms": 881
     },
     {
       "slug": "duolingo",
@@ -609,21 +607,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 52,
-      "ms": 1027
+      "ms": 1005
     },
     {
       "slug": "ebay",
       "name": "eBay",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 84,
-      "us": 84,
-      "added": 0,
+      "fetched": 85,
+      "us": 85,
+      "added": 1,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 82,
-      "ms": 206229
+      "detailsFetched": 1,
+      "published": 83,
+      "ms": 279062
     },
     {
       "slug": "elastic",
@@ -637,7 +635,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 130,
-      "ms": 1122
+      "ms": 2076
     },
     {
       "slug": "eli-lilly",
@@ -660,25 +658,25 @@
       "fetched": 106,
       "us": 92,
       "added": 0,
-      "removed": 3,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 92,
-      "ms": 1044
+      "ms": 1038
     },
     {
       "slug": "expedia",
       "name": "Expedia Group",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 130,
+      "fetched": 128,
       "us": 66,
       "added": 0,
-      "removed": 4,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 66,
-      "ms": 7257
+      "ms": 7293
     },
     {
       "slug": "exxon-mobil",
@@ -705,7 +703,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 65,
-      "ms": 1040
+      "ms": 2022
     },
     {
       "slug": "figma",
@@ -719,35 +717,35 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 101,
-      "ms": 970
+      "ms": 955
     },
     {
       "slug": "flatiron-health",
       "name": "Flatiron Health",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 28,
+      "fetched": 27,
       "us": 11,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 11,
-      "ms": 961
+      "ms": 1998
     },
     {
       "slug": "flexport",
       "name": "Flexport",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 225,
+      "fetched": 226,
       "us": 109,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 102,
-      "ms": 1169
+      "ms": 2084
     },
     {
       "slug": "ge-aerospace",
@@ -760,9 +758,9 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 43,
+      "published": 41,
       "error": "HTTP 429 for https://geaerospace.wd5.myworkdayjobs.com/wday/cxs/geaerospace/GE_ExternalSite/jobs",
-      "ms": 950417
+      "ms": 344102
     },
     {
       "slug": "ge-vernova",
@@ -775,24 +773,23 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 354,
+      "published": 332,
       "error": "HTTP 429 for https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs",
-      "ms": 327087
+      "ms": 1128774
     },
     {
       "slug": "general-motors",
       "name": "General Motors",
       "mode": "fetch",
-      "status": "grace",
+      "status": "ok",
       "fetched": 476,
-      "us": 0,
+      "us": 476,
       "added": 0,
-      "removed": 0,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 472,
-      "error": "HTTP 429 for https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/job/Saginaw-Michigan-United-States-of-America/Pattern-Maker-Journeyperson_JR-202618094",
-      "ms": 918787
+      "detailsFetched": 79,
+      "published": 469,
+      "ms": 1078260
     },
     {
       "slug": "goldman-sachs",
@@ -819,36 +816,36 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 82,
-      "ms": 1015
+      "ms": 1007
     },
     {
       "slug": "home-depot",
       "name": "Home Depot",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 0,
-      "us": 0,
+      "status": "ok",
+      "fetched": 917,
+      "us": 917,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 721,
-      "error": "HTTP 429 for https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepot/jobs",
-      "ms": 672316
+      "ms": 473538
     },
     {
       "slug": "hp",
       "name": "HP",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 380,
-      "us": 372,
+      "status": "grace",
+      "fetched": 381,
+      "us": 0,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 8,
+      "detailsFetched": 0,
       "published": 367,
-      "ms": 262469
+      "error": "HTTP 429 for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/job/Singapore-South-West-Singapore/Responsible-Sourcing-Project-Manager_3170313",
+      "ms": 404059
     },
     {
       "slug": "ibm",
@@ -875,7 +872,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 93,
-      "ms": 954
+      "ms": 975
     },
     {
       "slug": "intel",
@@ -888,9 +885,9 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 459,
+      "published": 449,
       "error": "HTTP 429 for https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-      "ms": 669932
+      "ms": 376358
     },
     {
       "slug": "intuit",
@@ -910,43 +907,42 @@
       "name": "Jane Street",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 221,
+      "fetched": 220,
       "us": 86,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 86,
-      "ms": 995
+      "ms": 1000
     },
     {
       "slug": "johnson-and-johnson",
       "name": "Johnson & Johnson",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 0,
-      "us": 0,
-      "added": 0,
-      "removed": 0,
+      "status": "ok",
+      "fetched": 1538,
+      "us": 410,
+      "added": 8,
+      "removed": 27,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 425,
-      "error": "HTTP 429 for https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs",
-      "ms": 923355
+      "detailsFetched": 8,
+      "published": 407,
+      "ms": 995583
     },
     {
       "slug": "jpmorgan-chase",
       "name": "JPMorgan Chase",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4740,
-      "us": 4740,
-      "added": 36,
-      "removed": 13,
-      "dead": 0,
-      "detailsFetched": 36,
-      "published": 3943,
-      "ms": 291373
+      "fetched": 4732,
+      "us": 4732,
+      "added": 3,
+      "removed": 11,
+      "dead": 1,
+      "detailsFetched": 3,
+      "published": 3937,
+      "ms": 254709
     },
     {
       "slug": "kla",
@@ -960,7 +956,7 @@
       "dead": 0,
       "detailsFetched": 1,
       "published": 509,
-      "ms": 454379
+      "ms": 693620
     },
     {
       "slug": "lam-research",
@@ -993,14 +989,14 @@
       "name": "Lucid Motors",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 559,
-      "us": 403,
-      "added": 2,
-      "removed": 0,
+      "fetched": 564,
+      "us": 400,
+      "added": 0,
+      "removed": 3,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 395,
-      "ms": 3431
+      "published": 392,
+      "ms": 1082
     },
     {
       "slug": "lyft",
@@ -1014,7 +1010,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 76,
-      "ms": 387
+      "ms": 145
     },
     {
       "slug": "marvell",
@@ -1028,36 +1024,35 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 228,
-      "ms": 558939
+      "ms": 47703
     },
     {
       "slug": "mastercard",
       "name": "Mastercard",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 484,
+      "fetched": 485,
       "us": 114,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 3,
       "published": 112,
-      "ms": 874796
+      "ms": 173535
     },
     {
       "slug": "merck",
       "name": "Merck",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 0,
-      "us": 0,
+      "status": "ok",
+      "fetched": 786,
+      "us": 239,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 238,
-      "error": "HTTP 429 for https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs",
-      "ms": 932313
+      "detailsFetched": 5,
+      "published": 237,
+      "ms": 342453
     },
     {
       "slug": "meta",
@@ -1103,14 +1098,14 @@
       "name": "MongoDB",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 442,
+      "fetched": 446,
       "us": 173,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 173,
-      "ms": 1979
+      "ms": 2723
     },
     {
       "slug": "morgan-stanley",
@@ -1123,9 +1118,9 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 752,
+      "published": 738,
       "error": "HTTP 429 for https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
-      "ms": 475923
+      "ms": 295966
     },
     {
       "slug": "netflix",
@@ -1152,7 +1147,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 25,
-      "ms": 845
+      "ms": 1898
     },
     {
       "slug": "notion",
@@ -1166,7 +1161,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 90,
-      "ms": 1650
+      "ms": 1019
     },
     {
       "slug": "nuro",
@@ -1180,7 +1175,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 86,
-      "ms": 1097
+      "ms": 2011
     },
     {
       "slug": "nvidia",
@@ -1193,51 +1188,51 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 1407,
+      "published": 1377,
       "error": "HTTP 429 for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-      "ms": 472503
+      "ms": 329955
     },
     {
       "slug": "okta",
       "name": "Okta",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 343,
-      "us": 133,
+      "fetched": 339,
+      "us": 132,
       "added": 8,
-      "removed": 0,
+      "removed": 1,
       "dead": 8,
       "detailsFetched": 0,
-      "published": 124,
-      "ms": 1138
+      "published": 123,
+      "ms": 1482
     },
     {
       "slug": "openai",
       "name": "OpenAI",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 901,
-      "us": 684,
+      "fetched": 904,
+      "us": 682,
       "added": 0,
-      "removed": 0,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 663,
-      "ms": 530
+      "published": 661,
+      "ms": 582
     },
     {
       "slug": "oracle",
       "name": "Oracle",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2329,
-      "us": 2329,
-      "added": 13,
-      "removed": 2,
+      "fetched": 2364,
+      "us": 2364,
+      "added": 3,
+      "removed": 188,
       "dead": 0,
-      "detailsFetched": 13,
-      "published": 2289,
-      "ms": 159027
+      "detailsFetched": 3,
+      "published": 2110,
+      "ms": 157000
     },
     {
       "slug": "palantir",
@@ -1251,21 +1246,22 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 244,
-      "ms": 2920
+      "ms": 16004
     },
     {
       "slug": "palo-alto-networks",
       "name": "Palo Alto Networks",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 1306,
-      "us": 596,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
       "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 1,
-      "published": 593,
-      "ms": 805619
+      "detailsFetched": 0,
+      "published": 592,
+      "error": "HTTP 429 for https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/PANWExternalCareers/jobs",
+      "ms": 425046
     },
     {
       "slug": "paypal",
@@ -1278,9 +1274,9 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 292,
+      "published": 284,
       "error": "HTTP 429 for https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
-      "ms": 352583
+      "ms": 381854
     },
     {
       "slug": "peloton",
@@ -1294,7 +1290,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 41,
-      "ms": 731
+      "ms": 823
     },
     {
       "slug": "perplexity",
@@ -1308,7 +1304,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 123,
-      "ms": 118
+      "ms": 923
     },
     {
       "slug": "philip-morris-international",
@@ -1335,7 +1331,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 95,
-      "ms": 894
+      "ms": 837
     },
     {
       "slug": "plaid",
@@ -1349,7 +1345,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 134,
-      "ms": 995
+      "ms": 992
     },
     {
       "slug": "point72",
@@ -1363,7 +1359,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 99,
-      "ms": 916
+      "ms": 1860
     },
     {
       "slug": "procter-and-gamble",
@@ -1377,7 +1373,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 204,
-      "ms": 205137
+      "ms": 545738
     },
     {
       "slug": "pwc",
@@ -1417,7 +1413,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 169,
-      "ms": 177
+      "ms": 206
     },
     {
       "slug": "reddit",
@@ -1431,7 +1427,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 149,
-      "ms": 202
+      "ms": 196
     },
     {
       "slug": "riot-games",
@@ -1445,7 +1441,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 80,
-      "ms": 1014
+      "ms": 1896
     },
     {
       "slug": "ripple",
@@ -1459,14 +1455,14 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 62,
-      "ms": 879
+      "ms": 2045
     },
     {
       "slug": "rippling",
       "name": "Rippling",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 437,
+      "fetched": 435,
       "us": 236,
       "added": 236,
       "removed": 0,
@@ -1487,7 +1483,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 165,
-      "ms": 995
+      "ms": 1034
     },
     {
       "slug": "roblox",
@@ -1501,22 +1497,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 233,
-      "ms": 1012
+      "ms": 1006
     },
     {
       "slug": "rtx",
       "name": "RTX",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 0,
-      "us": 0,
-      "added": 0,
-      "removed": 0,
+      "status": "ok",
+      "fetched": 3584,
+      "us": 2830,
+      "added": 1,
+      "removed": 20,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 2759,
-      "error": "HTTP 429 for https://globalhr.wd5.myworkdayjobs.com/wday/cxs/globalhr/REC_RTX_Ext_Gateway/jobs",
-      "ms": 479382
+      "detailsFetched": 18,
+      "published": 2739,
+      "ms": 1212632
     },
     {
       "slug": "rubrik",
@@ -1530,21 +1525,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 93,
-      "ms": 948
+      "ms": 2596
     },
     {
       "slug": "salesforce",
       "name": "Salesforce",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 563,
-      "us": 563,
+      "fetched": 561,
+      "us": 561,
       "added": 0,
-      "removed": 1,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 555,
-      "ms": 30491
+      "published": 553,
+      "ms": 30517
     },
     {
       "slug": "scale-ai",
@@ -1558,7 +1553,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 127,
-      "ms": 173
+      "ms": 2389
     },
     {
       "slug": "servicenow",
@@ -1585,7 +1580,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 118,
-      "ms": 1037
+      "ms": 1103
     },
     {
       "slug": "snap",
@@ -1599,21 +1594,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 123,
-      "ms": 72732
+      "ms": 41217
     },
     {
       "slug": "snowflake",
       "name": "Snowflake",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 408,
+      "fetched": 410,
       "us": 236,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 235,
-      "ms": 1261
+      "ms": 1233
     },
     {
       "slug": "sofi",
@@ -1627,7 +1622,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 50,
-      "ms": 340
+      "ms": 136
     },
     {
       "slug": "spacex",
@@ -1641,7 +1636,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 3406,
-      "ms": 13738
+      "ms": 3271
     },
     {
       "slug": "squarespace",
@@ -1655,21 +1650,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 16,
-      "ms": 969
+      "ms": 1853
     },
     {
       "slug": "stripe",
       "name": "Stripe",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 726,
+      "fetched": 727,
       "us": 355,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 355,
-      "ms": 716
+      "ms": 619
     },
     {
       "slug": "tesla",
@@ -1696,35 +1691,35 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 477,
-      "ms": 35743
+      "ms": 35660
     },
     {
       "slug": "tiktok",
       "name": "TikTok",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 3493,
+      "fetched": 3490,
       "us": 1609,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 1599,
-      "ms": 39980
+      "ms": 37339
     },
     {
       "slug": "toast",
       "name": "Toast",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 279,
-      "us": 206,
+      "fetched": 274,
+      "us": 202,
       "added": 0,
-      "removed": 0,
+      "removed": 4,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 206,
-      "ms": 1020
+      "published": 202,
+      "ms": 1830
     },
     {
       "slug": "together-ai",
@@ -1738,7 +1733,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 65,
-      "ms": 784
+      "ms": 1815
     },
     {
       "slug": "twitch",
@@ -1752,7 +1747,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 50,
-      "ms": 983
+      "ms": 980
     },
     {
       "slug": "uber",
@@ -1792,7 +1787,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 268,
-      "ms": 393
+      "ms": 1094
     },
     {
       "slug": "visa",
@@ -1802,11 +1797,11 @@
       "fetched": 326,
       "us": 326,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 323,
-      "ms": 132357
+      "ms": 120551
     },
     {
       "slug": "walmart",
@@ -1825,15 +1820,16 @@
       "slug": "wells-fargo",
       "name": "Wells Fargo",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 1226,
-      "us": 1226,
-      "added": 5,
-      "removed": 84,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 5,
-      "published": 535,
-      "ms": 1492022
+      "detailsFetched": 0,
+      "published": 532,
+      "error": "HTTP 429 for https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs",
+      "ms": 476176
     },
     {
       "slug": "whoop",
@@ -1847,22 +1843,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 94,
-      "ms": 89
+      "ms": 85
     },
     {
       "slug": "workday",
       "name": "Workday",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 176,
-      "us": 0,
-      "added": 0,
-      "removed": 0,
+      "status": "ok",
+      "fetched": 173,
+      "us": 171,
+      "added": 1,
+      "removed": 5,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 174,
-      "error": "HTTP 429 for https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/job/Ireland-Dublin/Sr-Cybersecurity-Engineer_JR-0110669",
-      "ms": 297849
+      "detailsFetched": 3,
+      "published": 170,
+      "ms": 212927
     },
     {
       "slug": "xai",
@@ -1885,11 +1880,11 @@
       "fetched": 22,
       "us": 22,
       "added": 0,
-      "removed": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 21,
-      "ms": 508292
+      "ms": 14713
     },
     {
       "slug": "zoox",
@@ -1903,21 +1898,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 248,
-      "ms": 943
+      "ms": 722
     },
     {
       "slug": "zscaler",
       "name": "Zscaler",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 353,
+      "fetched": 354,
       "us": 144,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 144,
-      "ms": 947
+      "ms": 1144
     }
   ],
   "unclassified": [
@@ -2935,10 +2930,6 @@
     },
     {
       "company": "apple",
-      "title": "US-Lead"
-    },
-    {
-      "company": "apple",
       "title": "US-Manager"
     },
     {
@@ -3520,6 +3511,10 @@
     {
       "company": "apple",
       "title": "Web Content Producer"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
     }
   ]
 }
