@@ -2,7 +2,7 @@
 # (or flip `enabled`). Each company appears once and keeps the first tier it matches.
 #
 # Fields
-#   name, slug, tier (A|B|C), careersUrl (company's own careers homepage)
+#   name, slug, tier (A|B|C|D: D = more employers, e.g. large H-1B sponsors outside tech), careersUrl (company's own careers homepage)
 #   mode:    fetch | link-only        (link-only: shown on /companies with a direct link, no listings)
 #   source:  greenhouse | lever | ashby | workday | oracle | amazon | apple | tiktok | amd | rippling | snap
 #   board / host / tenant / site / siteNumber: source-specific identifiers
@@ -113,6 +113,52 @@ companies:
   - { name: Notion, slug: notion, tier: C, careersUrl: "https://www.notion.com/careers", mode: fetch, source: ashby, board: notion, proofUrl: "https://www.notion.com/careers", proof: confirmed, enabled: true }
   - { name: Discord, slug: discord, tier: C, careersUrl: "https://discord.com/careers", mode: fetch, source: greenhouse, board: discord, proof: pending, enabled: true }
   - { name: Epic Games, slug: epic-games, tier: C, careersUrl: "https://www.epicgames.com/site/en-US/careers", mode: fetch, source: greenhouse, board: epicgames, proofUrl: "https://epicgames.com/careers", proof: confirmed, enabled: true }
+
+  # ─── Added 2026-12-10: H-1B sponsors (20+ LCA filings in 2025 and still filing in 2026; see docs/sponsor-candidates.md) ───
+  - { name: PwC, slug: pwc, tier: D, careersUrl: "https://www.pwc.com/us/en/careers.html", mode: link-only, enabled: true, notes: "H-1B LCA filings: 870 (2025), 627 (2026 to Dec 10). Workday board pwc.wd3/Global_Experienced_Careers is global (3 US of 3,622, 16 min to read); US roles live on PwC's own site." }
+  - { name: General Motors, slug: general-motors, tier: D, careersUrl: "https://search-careers.gm.com/", mode: fetch, source: workday, host: generalmotors.wd5.myworkdayjobs.com, tenant: generalmotors, site: Careers_GM, proof: pending, enabled: true, notes: "H-1B LCA filings: 773 (2025), 1924 (2026 to Dec 10)" }
+  - { name: Capital One, slug: capital-one, tier: D, careersUrl: "https://www.capitalonecareers.com/", mode: fetch, source: workday, host: capitalone.wd12.myworkdayjobs.com, tenant: capitalone, site: Capital_One, proof: pending, enabled: true, notes: "H-1B LCA filings: 726 (2025), 5143 (2026 to Dec 10)" }
+  - { name: eBay, slug: ebay, tier: B, careersUrl: "https://jobs.ebayinc.com/", mode: fetch, source: workday, host: ebay.wd5.myworkdayjobs.com, tenant: ebay, site: apply, proof: pending, enabled: true, notes: "H-1B LCA filings: 638 (2025), 5499 (2026 to Dec 10)" }
+  - { name: Lucid Motors, slug: lucid-motors, tier: B, careersUrl: "https://lucidmotors.com/careers", mode: fetch, source: greenhouse, board: lucidmotors, proof: pending, enabled: true, notes: "H-1B LCA filings: 634 (2025), 359 (2026 to Dec 10)" }
+  - { name: Expedia Group, slug: expedia, tier: B, careersUrl: "https://careers.expediagroup.com/", mode: fetch, source: workday, host: expedia.wd108.myworkdayjobs.com, tenant: expedia, site: search, proof: pending, enabled: true, notes: "H-1B LCA filings: 521 (2025), 3207 (2026 to Dec 10)" }
+  - { name: Zoox, slug: zoox, tier: C, careersUrl: "https://zoox.com/careers", mode: fetch, source: lever, board: zoox, proof: pending, enabled: true, notes: "H-1B LCA filings: 301 (2025), 263 (2026 to Dec 10)" }
+  - { name: Marvell, slug: marvell, tier: B, careersUrl: "https://www.marvell.com/company/careers.html", mode: fetch, source: workday, host: marvell.wd1.myworkdayjobs.com, tenant: marvell, site: MarvellCareers, proof: pending, enabled: true, notes: "H-1B LCA filings: 255 (2025), 222 (2026 to Dec 10)" }
+  - { name: Bristol Myers Squibb, slug: bristol-myers-squibb, tier: D, careersUrl: "https://careers.bms.com/", mode: fetch, source: workday, host: bristolmyerssquibb.wd5.myworkdayjobs.com, tenant: bristolmyerssquibb, site: BMS, proof: pending, enabled: true, notes: "H-1B LCA filings: 250 (2025), 1487 (2026 to Dec 10)" }
+  - { name: HP, slug: hp, tier: B, careersUrl: "https://jobs.hp.com/", mode: fetch, source: workday, host: hp.wd5.myworkdayjobs.com, tenant: hp, site: ExternalCareerSite, proof: pending, enabled: true, notes: "H-1B LCA filings: 185 (2025), 166 (2026 to Dec 10)" }
+  - { name: SoFi, slug: sofi, tier: B, careersUrl: "https://www.sofi.com/careers/", mode: fetch, source: greenhouse, board: sofi, proof: pending, enabled: true, notes: "H-1B LCA filings: 212 (2025), 151 (2026 to Dec 10)" }
+  - { name: Zscaler, slug: zscaler, tier: B, careersUrl: "https://www.zscaler.com/careers", mode: fetch, source: greenhouse, board: zscaler, proof: pending, enabled: true, notes: "H-1B LCA filings: 141 (2025), 112 (2026 to Dec 10)" }
+  - { name: Rubrik, slug: rubrik, tier: B, careersUrl: "https://www.rubrik.com/company/careers", mode: fetch, source: greenhouse, board: rubrik, proof: pending, enabled: true, notes: "H-1B LCA filings: 137 (2025), 85 (2026 to Dec 10)" }
+  - { name: Point72, slug: point72, tier: C, careersUrl: "https://careers.point72.com/", mode: fetch, source: greenhouse, board: point72, proof: pending, enabled: true, notes: "H-1B LCA filings: 119 (2025), 674 (2026 to Dec 10)" }
+  - { name: Okta, slug: okta, tier: B, careersUrl: "https://www.okta.com/company/careers/", mode: fetch, source: greenhouse, board: okta, proof: pending, enabled: true, notes: "H-1B LCA filings: 117 (2025), 72 (2026 to Dec 10)" }
+  - { name: Chime, slug: chime, tier: B, careersUrl: "https://careers.chime.com/", mode: fetch, source: greenhouse, board: chime, proof: pending, enabled: true, notes: "H-1B LCA filings: 111 (2025), 71 (2026 to Dec 10)" }
+  - { name: Riot Games, slug: riot-games, tier: C, careersUrl: "https://www.riotgames.com/en/work-with-us", mode: fetch, source: greenhouse, board: riotgames, proof: pending, enabled: true, notes: "H-1B LCA filings: 104 (2025), 61 (2026 to Dec 10)" }
+  - { name: Affirm, slug: affirm, tier: B, careersUrl: "https://www.affirm.com/careers", mode: fetch, source: greenhouse, board: affirm, proof: pending, enabled: true, notes: "H-1B LCA filings: 95 (2025), 50 (2026 to Dec 10)" }
+  - { name: Abbott, slug: abbott, tier: D, careersUrl: "https://www.jobs.abbott/", mode: fetch, source: workday, host: abbott.wd5.myworkdayjobs.com, tenant: abbott, site: abbottcareers, proof: pending, enabled: true, notes: "H-1B LCA filings: 85 (2025), 572 (2026 to Dec 10)" }
+  - { name: Verkada, slug: verkada, tier: C, careersUrl: "https://www.verkada.com/careers/", mode: fetch, source: greenhouse, board: verkada, proof: pending, enabled: true, notes: "H-1B LCA filings: 80 (2025), 392 (2026 to Dec 10)" }
+  - { name: Peloton, slug: peloton, tier: B, careersUrl: "https://careers.onepeloton.com/", mode: fetch, source: greenhouse, board: peloton, proof: pending, enabled: true, notes: "H-1B LCA filings: 55 (2025), 590 (2026 to Dec 10)" }
+  - { name: Jane Street, slug: jane-street, tier: C, careersUrl: "https://www.janestreet.com/join-jane-street/", mode: fetch, source: greenhouse, board: janestreet, proof: pending, enabled: true, notes: "H-1B LCA filings: 48 (2025), 269 (2026 to Dec 10)" }
+  - { name: Gusto, slug: gusto, tier: C, careersUrl: "https://gusto.com/about/careers", mode: fetch, source: greenhouse, board: gusto, proof: pending, enabled: true, notes: "H-1B LCA filings: 48 (2025), 241 (2026 to Dec 10)" }
+  - { name: Twitch, slug: twitch, tier: C, careersUrl: "https://www.twitch.tv/jobs/", mode: fetch, source: greenhouse, board: twitch, proof: pending, enabled: true, notes: "H-1B LCA filings: 47 (2025), 30 (2026 to Dec 10)" }
+  - { name: Akuna Capital, slug: akuna-capital, tier: C, careersUrl: "https://akunacapital.com/careers", mode: fetch, source: greenhouse, board: akunacapital, proof: pending, enabled: true, notes: "H-1B LCA filings: 47 (2025), 36 (2026 to Dec 10)" }
+  - { name: Duolingo, slug: duolingo, tier: B, careersUrl: "https://careers.duolingo.com/", mode: fetch, source: greenhouse, board: duolingo, proof: pending, enabled: true, notes: "H-1B LCA filings: 46 (2025), 91 (2026 to Dec 10)" }
+  - { name: Asana, slug: asana, tier: B, careersUrl: "https://asana.com/jobs", mode: fetch, source: greenhouse, board: asana, proof: pending, enabled: true, notes: "H-1B LCA filings: 46 (2025), 42 (2026 to Dec 10)" }
+  - { name: Nuro, slug: nuro, tier: C, careersUrl: "https://nuro.ai/careers", mode: fetch, source: greenhouse, board: nuro, proof: pending, enabled: true, notes: "H-1B LCA filings: 44 (2025), 33 (2026 to Dec 10)" }
+  - { name: Nextdoor, slug: nextdoor, tier: B, careersUrl: "https://about.nextdoor.com/careers", mode: fetch, source: greenhouse, board: nextdoor, proof: pending, enabled: true, notes: "H-1B LCA filings: 42 (2025), 20 (2026 to Dec 10)" }
+  - { name: Flexport, slug: flexport, tier: C, careersUrl: "https://www.flexport.com/careers/", mode: fetch, source: greenhouse, board: flexport, proof: pending, enabled: true, notes: "H-1B LCA filings: 38 (2025), 21 (2026 to Dec 10)" }
+  - { name: Ripple, slug: ripple, tier: C, careersUrl: "https://ripple.com/careers/", mode: fetch, source: greenhouse, board: ripple, proof: pending, enabled: true, notes: "H-1B LCA filings: 34 (2025), 237 (2026 to Dec 10)" }
+  - { name: Amplitude, slug: amplitude, tier: B, careersUrl: "https://amplitude.com/careers", mode: fetch, source: ashby, board: amplitude, proof: pending, enabled: true, notes: "H-1B LCA filings: 30 (2025), 19 (2026 to Dec 10)" }
+  - { name: Elastic, slug: elastic, tier: B, careersUrl: "https://www.elastic.co/careers", mode: fetch, source: greenhouse, board: elastic, proof: pending, enabled: true, notes: "H-1B LCA filings: 28 (2025), 14 (2026 to Dec 10)" }
+  - { name: Brex, slug: brex, tier: C, careersUrl: "https://www.brex.com/careers", mode: fetch, source: greenhouse, board: brex, proof: pending, enabled: true, notes: "H-1B LCA filings: 28 (2025), 17 (2026 to Dec 10)" }
+  - { name: Toast, slug: toast, tier: B, careersUrl: "https://careers.toasttab.com/", mode: fetch, source: greenhouse, board: toast, proof: pending, enabled: true, notes: "H-1B LCA filings: 28 (2025), 245 (2026 to Dec 10)" }
+  - { name: WHOOP, slug: whoop, tier: C, careersUrl: "https://www.whoop.com/careers/", mode: fetch, source: ashby, board: whoop, proof: pending, enabled: true, notes: "H-1B LCA filings: 26 (2025), 24 (2026 to Dec 10)" }
+  - { name: Together AI, slug: together-ai, tier: C, careersUrl: "https://www.together.ai/careers", mode: fetch, source: greenhouse, board: togetherai, proof: pending, enabled: true, notes: "H-1B LCA filings: 26 (2025), 39 (2026 to Dec 10)" }
+  - { name: Squarespace, slug: squarespace, tier: C, careersUrl: "https://www.squarespace.com/about/careers", mode: fetch, source: greenhouse, board: squarespace, proof: pending, enabled: true, notes: "H-1B LCA filings: 25 (2025), 186 (2026 to Dec 10)" }
+  - { name: Faire, slug: faire, tier: C, careersUrl: "https://www.faire.com/careers", mode: fetch, source: greenhouse, board: faire, proof: pending, enabled: true, notes: "H-1B LCA filings: 25 (2025), 17 (2026 to Dec 10)" }
+  - { name: Flatiron Health, slug: flatiron-health, tier: C, careersUrl: "https://flatiron.com/careers", mode: fetch, source: greenhouse, board: flatironhealth, proof: pending, enabled: true, notes: "H-1B LCA filings: 23 (2025), 11 (2026 to Dec 10)" }
+  - { name: Airtable, slug: airtable, tier: C, careersUrl: "https://www.airtable.com/careers", mode: fetch, source: greenhouse, board: airtable, proof: pending, enabled: true, notes: "H-1B LCA filings: 23 (2025), 12 (2026 to Dec 10)" }
+  - { name: Decagon, slug: decagon, tier: C, careersUrl: "https://decagon.ai/careers", mode: fetch, source: ashby, board: decagon, proof: pending, enabled: true, notes: "H-1B LCA filings: 22 (2025), 15 (2026 to Dec 10)" }
+  - { name: Sierra, slug: sierra, tier: C, careersUrl: "https://sierra.ai/careers", mode: fetch, source: ashby, board: sierra, proof: pending, enabled: true, notes: "H-1B LCA filings: 20 (2025), 18 (2026 to Dec 10)" }
+  - { name: Abridge, slug: abridge, tier: C, careersUrl: "https://www.abridge.com/careers", mode: fetch, source: ashby, board: abridge, proof: pending, enabled: true, notes: "H-1B LCA filings: 20 (2025), 21 (2026 to Dec 10)" }
 
 # Companies that asked to be removed or corrected. Slugs listed here are never fetched or shown.
 denylist: []

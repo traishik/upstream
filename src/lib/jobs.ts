@@ -4,7 +4,7 @@ export interface Row {
   i: string; c: string; t: string; f: string; l: string; e: string; w: string;
   loc: string[]; p?: number; fs: number; v: number; fl?: 1; s?: string;
 }
-export interface CompanyInfo { slug: string; name: string; tier: 'A' | 'B' | 'C'; mode: 'fetch' | 'link-only'; careersUrl: string; logo?: string; count: number; dated?: number; longOpen?: number }
+export interface CompanyInfo { slug: string; name: string; tier: 'A' | 'B' | 'C' | 'D'; mode: 'fetch' | 'link-only'; careersUrl: string; logo?: string; count: number; dated?: number; longOpen?: number }
 export interface Facet { id: string; label: string; count: number }
 export interface Manifest {
   generatedAt: string; total: number; newToday: number; includeFrontline: boolean; staleCompanies: string[];

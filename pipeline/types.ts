@@ -7,7 +7,7 @@ export type SourceType =
 export interface Company {
   name: string;
   slug: string;
-  tier: 'A' | 'B' | 'C';
+  tier: 'A' | 'B' | 'C' | 'D';
   careersUrl: string;
   mode: 'fetch' | 'link-only';
   source?: SourceType;

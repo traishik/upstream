@@ -216,7 +216,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
           <MultiSelect label="Level" all="All levels" value={f.level} onChange={(v) => set({ level: v })} options={levelOpts} cls={field} />
           <MultiSelect label="Type" all="All types" value={f.type} onChange={(v) => set({ type: v })} options={typeOpts} cls={field} />
           <MultiSelect label="Company" all="All companies" value={f.company} onChange={(v) => set({ company: v })} options={companyOpts} cls={field} searchable />
-          <Select label="Tier" value={f.tier} onChange={(v) => set({ tier: v })} options={[['', 'All tiers'], ['A', 'S&P top 50'], ['B', 'Top tech'], ['C', 'Leading private']]} cls={field} />
+          <Select label="Tier" value={f.tier} onChange={(v) => set({ tier: v })} options={[['', 'All tiers'], ['A', 'S&P top 50'], ['B', 'Top tech'], ['C', 'Leading private'], ['D', 'More employers']]} cls={field} />
           <Select label="Workplace" value={f.workplace} onChange={(v) => set({ workplace: v })} options={[['', 'Anywhere'], ...Object.entries(WORKPLACE)]} cls={field} />
           <MultiSelect label="Location" all="All locations" value={f.loc} onChange={(v) => set({ loc: v })} options={locOptions} cls={field} searchable allowCustom placeholder="City, state or “remote”" />
           <Select label="Posted" value={f.posted} onChange={(v) => set({ posted: v })} options={[['', 'Any time'], ['24h', 'Past 24 hours'], ['7d', 'Past week'], ['30d', 'Past month']]} cls={field} />
