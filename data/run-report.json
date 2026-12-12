@@ -1,40 +1,41 @@
 {
-  "startedAt": "2026-12-12T01:07:29.600Z",
-  "finishedAt": "2026-12-12T01:59:34.832Z",
-  "durationSec": 3125,
+  "startedAt": "2026-12-12T07:11:13.239Z",
+  "finishedAt": "2026-12-12T07:51:18.649Z",
+  "durationSec": 2405,
   "skipDeploy": false,
   "totals": {
-    "published": 57141,
-    "previous": 57009,
-    "fetched": 76340,
-    "us": 57527,
-    "added": 887,
-    "removed": 472,
-    "deadLinksCaught": 246,
-    "linksChecked": 2779,
+    "published": 57127,
+    "previous": 57141,
+    "fetched": 50320,
+    "us": 42152,
+    "added": 298,
+    "removed": 67,
+    "deadLinksCaught": 251,
+    "linksChecked": 6606,
     "inconclusiveChecks": 0,
-    "awaitingVerification": 3606,
-    "httpRequests": 6011,
+    "awaitingVerification": 3600,
+    "httpRequests": 6850,
     "files": 275,
-    "indexBytes": 13383421,
-    "manifestBytes": 90666,
-    "companiesOk": 110,
-    "companiesFailing": 1
+    "indexBytes": 13379583,
+    "manifestBytes": 91233,
+    "companiesOk": 76,
+    "companiesFailing": 35
   },
   "companies": [
     {
       "slug": "abbott",
       "name": "Abbott",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 1005,
-      "us": 1005,
-      "added": 21,
-      "removed": 20,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 21,
+      "detailsFetched": 0,
       "published": 947,
-      "ms": 221097
+      "error": "robots.txt disallows https://abbott.wd5.myworkdayjobs.com/wday/cxs/abbott/abbottcareers/jobs",
+      "ms": 174693
     },
     {
       "slug": "abbvie",
@@ -61,21 +62,22 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 34,
-      "ms": 958
+      "ms": 1042
     },
     {
       "slug": "adobe",
       "name": "Adobe",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 171,
-      "us": 171,
-      "added": 2,
-      "removed": 1,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 2,
+      "detailsFetched": 0,
       "published": 170,
-      "ms": 41575
+      "error": "robots.txt disallows https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
+      "ms": 33071
     },
     {
       "slug": "affirm",
@@ -84,12 +86,12 @@
       "status": "ok",
       "fetched": 222,
       "us": 154,
-      "added": 3,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 152,
-      "ms": 513
+      "ms": 1032
     },
     {
       "slug": "airbnb",
@@ -98,12 +100,12 @@
       "status": "ok",
       "fetched": 179,
       "us": 88,
-      "added": 5,
+      "added": 4,
       "removed": 0,
       "dead": 4,
       "detailsFetched": 0,
       "published": 79,
-      "ms": 1189
+      "ms": 1217
     },
     {
       "slug": "airtable",
@@ -117,7 +119,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 7,
-      "ms": 1025
+      "ms": 3983
     },
     {
       "slug": "akuna-capital",
@@ -126,12 +128,12 @@
       "status": "ok",
       "fetched": 32,
       "us": 21,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 21,
-      "ms": 980
+      "ms": 991
     },
     {
       "slug": "google",
@@ -151,14 +153,14 @@
       "name": "Amazon",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 12768,
-      "us": 12768,
-      "added": 111,
-      "removed": 95,
+      "fetched": 12760,
+      "us": 12760,
+      "added": 7,
+      "removed": 15,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 11974,
-      "ms": 237790
+      "published": 11966,
+      "ms": 237587
     },
     {
       "slug": "amd",
@@ -167,26 +169,26 @@
       "status": "ok",
       "fetched": 632,
       "us": 632,
-      "added": 3,
-      "removed": 8,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 599,
-      "ms": 7706
+      "ms": 7965
     },
     {
       "slug": "american-express",
       "name": "American Express",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 174,
-      "us": 174,
-      "added": 6,
-      "removed": 1,
+      "fetched": 169,
+      "us": 169,
+      "added": 0,
+      "removed": 5,
       "dead": 0,
-      "detailsFetched": 6,
-      "published": 173,
-      "ms": 20517
+      "detailsFetched": 0,
+      "published": 168,
+      "ms": 14534
     },
     {
       "slug": "amplitude",
@@ -196,53 +198,53 @@
       "fetched": 48,
       "us": 37,
       "added": 0,
-      "removed": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 37,
-      "ms": 79
+      "ms": 149
     },
     {
       "slug": "anduril",
       "name": "Anduril",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2639,
-      "us": 2511,
-      "added": 22,
-      "removed": 29,
+      "fetched": 2635,
+      "us": 2507,
+      "added": 0,
+      "removed": 4,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 2472,
-      "ms": 4451
+      "published": 2468,
+      "ms": 2637
     },
     {
       "slug": "anthropic",
       "name": "Anthropic",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 716,
-      "us": 553,
-      "added": 5,
+      "fetched": 718,
+      "us": 555,
+      "added": 2,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 552,
-      "ms": 679
+      "published": 554,
+      "ms": 967
     },
     {
       "slug": "apple",
       "name": "Apple",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4811,
-      "us": 4811,
-      "added": 28,
-      "removed": 19,
+      "fetched": 4808,
+      "us": 4808,
+      "added": 2,
+      "removed": 4,
       "dead": 0,
-      "detailsFetched": 38,
-      "published": 3508,
-      "ms": 402039
+      "detailsFetched": 2,
+      "published": 3506,
+      "ms": 248396
     },
     {
       "slug": "applied-materials",
@@ -269,21 +271,22 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 44,
-      "ms": 1045
+      "ms": 1027
     },
     {
       "slug": "bank-of-america",
       "name": "Bank of America",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 1929,
-      "us": 663,
-      "added": 5,
-      "removed": 5,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 5,
+      "detailsFetched": 0,
       "published": 656,
-      "ms": 317165
+      "error": "robots.txt disallows https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs",
+      "ms": 134094
     },
     {
       "slug": "berkshire-hathaway",
@@ -305,12 +308,12 @@
       "status": "ok",
       "fetched": 187,
       "us": 126,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 125,
-      "ms": 210
+      "ms": 283
     },
     {
       "slug": "brex",
@@ -324,35 +327,37 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 278,
-      "ms": 815
+      "ms": 2070
     },
     {
       "slug": "bristol-myers-squibb",
       "name": "Bristol Myers Squibb",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 694,
-      "us": 391,
-      "added": 9,
-      "removed": 2,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 9,
+      "detailsFetched": 0,
       "published": 373,
-      "ms": 137765
+      "error": "robots.txt disallows https://bristolmyerssquibb.wd5.myworkdayjobs.com/wday/cxs/bristolmyerssquibb/BMS/jobs",
+      "ms": 37799
     },
     {
       "slug": "broadcom",
       "name": "Broadcom",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 539,
-      "us": 327,
-      "added": 6,
-      "removed": 3,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 6,
+      "detailsFetched": 0,
       "published": 315,
-      "ms": 156441
+      "error": "robots.txt disallows https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+      "ms": 181467
     },
     {
       "slug": "capital-one",
@@ -361,40 +366,42 @@
       "status": "ok",
       "fetched": 2078,
       "us": 844,
-      "added": 4,
-      "removed": 10,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 4,
+      "detailsFetched": 0,
       "published": 838,
-      "ms": 124237
+      "ms": 120279
     },
     {
       "slug": "caterpillar",
       "name": "Caterpillar",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 409,
-      "us": 409,
-      "added": 4,
-      "removed": 1,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 4,
+      "detailsFetched": 0,
       "published": 376,
-      "ms": 83633
+      "error": "robots.txt disallows https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs",
+      "ms": 33995
     },
     {
       "slug": "chevron",
       "name": "Chevron",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 125,
-      "us": 21,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 21,
-      "ms": 42145
+      "error": "robots.txt disallows https://chevron.wd5.myworkdayjobs.com/wday/cxs/chevron/jobs/jobs",
+      "ms": 74212
     },
     {
       "slug": "chime",
@@ -403,82 +410,85 @@
       "status": "ok",
       "fetched": 74,
       "us": 74,
-      "added": 1,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 73,
-      "ms": 785
+      "ms": 891
     },
     {
       "slug": "cisco",
       "name": "Cisco",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 1464,
-      "us": 524,
-      "added": 30,
-      "removed": 5,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 31,
+      "detailsFetched": 0,
       "published": 521,
-      "ms": 325967
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "ms": 1511
     },
     {
       "slug": "citigroup",
       "name": "Citigroup",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 1439,
-      "us": 1439,
-      "added": 11,
-      "removed": 11,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 11,
+      "detailsFetched": 0,
       "published": 1223,
-      "ms": 257877
+      "error": "robots.txt disallows https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
+      "ms": 43306
     },
     {
       "slug": "cloudflare",
       "name": "Cloudflare",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 552,
-      "us": 302,
+      "fetched": 553,
+      "us": 303,
       "added": 1,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 300,
-      "ms": 1189
+      "published": 301,
+      "ms": 1205
     },
     {
       "slug": "coca-cola",
       "name": "Coca-Cola",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 94,
-      "us": 94,
-      "added": 3,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 3,
+      "detailsFetched": 0,
       "published": 86,
-      "ms": 32521
+      "error": "robots.txt disallows https://coke.wd1.myworkdayjobs.com/wday/cxs/coke/coca-cola-careers/jobs",
+      "ms": 75550
     },
     {
       "slug": "coinbase",
       "name": "Coinbase",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 244,
-      "us": 191,
-      "added": 3,
-      "removed": 4,
+      "fetched": 243,
+      "us": 190,
+      "added": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 190,
-      "ms": 1069
+      "published": 189,
+      "ms": 1047
     },
     {
       "slug": "costco",
@@ -497,15 +507,16 @@
       "slug": "crowdstrike",
       "name": "CrowdStrike",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 219,
-      "us": 219,
-      "added": 3,
-      "removed": 1,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 3,
+      "detailsFetched": 0,
       "published": 217,
-      "ms": 50701
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "ms": 1490
     },
     {
       "slug": "databricks",
@@ -514,12 +525,12 @@
       "status": "ok",
       "fetched": 802,
       "us": 412,
-      "added": 3,
-      "removed": 8,
+      "added": 1,
+      "removed": 0,
       "dead": 1,
       "detailsFetched": 0,
       "published": 393,
-      "ms": 1191
+      "ms": 1195
     },
     {
       "slug": "datadog",
@@ -528,12 +539,12 @@
       "status": "ok",
       "fetched": 405,
       "us": 216,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 215,
-      "ms": 355
+      "ms": 334
     },
     {
       "slug": "decagon",
@@ -547,7 +558,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 73,
-      "ms": 67
+      "ms": 73
     },
     {
       "slug": "discord",
@@ -561,7 +572,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 26,
-      "ms": 66
+      "ms": 232
     },
     {
       "slug": "doordash",
@@ -570,12 +581,12 @@
       "status": "ok",
       "fetched": 401,
       "us": 399,
-      "added": 3,
-      "removed": 4,
+      "added": 1,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
       "published": 329,
-      "ms": 2599
+      "ms": 470
     },
     {
       "slug": "dropbox",
@@ -585,11 +596,11 @@
       "fetched": 91,
       "us": 75,
       "added": 0,
-      "removed": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 75,
-      "ms": 948
+      "ms": 973
     },
     {
       "slug": "duolingo",
@@ -603,21 +614,22 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 50,
-      "ms": 1016
+      "ms": 1013
     },
     {
       "slug": "ebay",
       "name": "eBay",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 87,
-      "us": 87,
-      "added": 2,
-      "removed": 1,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 2,
+      "detailsFetched": 0,
       "published": 85,
-      "ms": 29789
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "ms": 9009
     },
     {
       "slug": "elastic",
@@ -625,13 +637,13 @@
       "mode": "fetch",
       "status": "ok",
       "fetched": 347,
-      "us": 128,
-      "added": 1,
-      "removed": 4,
+      "us": 134,
+      "added": 6,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 128,
-      "ms": 1208
+      "published": 134,
+      "ms": 2038
     },
     {
       "slug": "eli-lilly",
@@ -658,21 +670,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 92,
-      "ms": 1047
+      "ms": 925
     },
     {
       "slug": "expedia",
       "name": "Expedia Group",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 131,
+      "fetched": 130,
       "us": 73,
-      "added": 3,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 3,
+      "detailsFetched": 0,
       "published": 72,
-      "ms": 10244
+      "ms": 7250
     },
     {
       "slug": "exxon-mobil",
@@ -699,7 +711,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 62,
-      "ms": 1035
+      "ms": 2894
     },
     {
       "slug": "figma",
@@ -709,11 +721,11 @@
       "fetched": 147,
       "us": 98,
       "added": 0,
-      "removed": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 98,
-      "ms": 946
+      "ms": 2016
     },
     {
       "slug": "flatiron-health",
@@ -727,7 +739,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 10,
-      "ms": 971
+      "ms": 3536
     },
     {
       "slug": "flexport",
@@ -736,54 +748,57 @@
       "status": "ok",
       "fetched": 227,
       "us": 110,
-      "added": 1,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 103,
-      "ms": 1277
+      "ms": 1809
     },
     {
       "slug": "ge-aerospace",
       "name": "GE Aerospace",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 610,
-      "us": 49,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 3,
+      "detailsFetched": 0,
       "published": 47,
-      "ms": 107599
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "ms": 7149
     },
     {
       "slug": "ge-vernova",
       "name": "GE Vernova",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 2187,
-      "us": 371,
-      "added": 4,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 73,
+      "detailsFetched": 0,
       "published": 366,
-      "ms": 602998
+      "error": "robots.txt disallows https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs",
+      "ms": 37968
     },
     {
       "slug": "general-motors",
       "name": "General Motors",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 495,
-      "us": 495,
-      "added": 10,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 10,
+      "detailsFetched": 0,
       "published": 488,
-      "ms": 113523
+      "error": "robots.txt disallows https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs",
+      "ms": 37806
     },
     {
       "slug": "goldman-sachs",
@@ -805,40 +820,42 @@
       "status": "ok",
       "fetched": 85,
       "us": 83,
-      "added": 2,
-      "removed": 2,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 83,
-      "ms": 1007
+      "ms": 1022
     },
     {
       "slug": "home-depot",
       "name": "Home Depot",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 909,
-      "us": 909,
-      "added": 19,
-      "removed": 8,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 19,
+      "detailsFetched": 0,
       "published": 722,
-      "ms": 203912
+      "error": "robots.txt disallows https://homedepot.wd5.myworkdayjobs.com/wday/cxs/homedepot/CareerDepot/jobs",
+      "ms": 46078
     },
     {
       "slug": "hp",
       "name": "HP",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 380,
-      "us": 371,
-      "added": 2,
-      "removed": 3,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 11,
+      "detailsFetched": 0,
       "published": 366,
-      "ms": 98816
+      "error": "robots.txt disallows https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+      "ms": 38280
     },
     {
       "slug": "ibm",
@@ -865,21 +882,22 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 92,
-      "ms": 967
+      "ms": 1811
     },
     {
       "slug": "intel",
       "name": "Intel",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 920,
-      "us": 474,
-      "added": 5,
-      "removed": 4,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 15,
+      "detailsFetched": 0,
       "published": 457,
-      "ms": 219327
+      "error": "robots.txt disallows https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
+      "ms": 174523
     },
     {
       "slug": "intuit",
@@ -906,25 +924,11 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 86,
-      "ms": 1003
+      "ms": 999
     },
     {
       "slug": "johnson-and-johnson",
       "name": "Johnson & Johnson",
-      "mode": "fetch",
-      "status": "ok",
-      "fetched": 1591,
-      "us": 434,
-      "added": 16,
-      "removed": 2,
-      "dead": 0,
-      "detailsFetched": 16,
-      "published": 430,
-      "ms": 287619
-    },
-    {
-      "slug": "jpmorgan-chase",
-      "name": "JPMorgan Chase",
       "mode": "fetch",
       "status": "grace",
       "fetched": 0,
@@ -933,23 +937,38 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 3904,
-      "error": "robots.txt disallows https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,limit=25,offset=0,sortBy=POSTING_DATES_DESC",
-      "ms": 283
+      "published": 430,
+      "error": "robots.txt disallows https://jj.wd5.myworkdayjobs.com/wday/cxs/jj/JJ/jobs",
+      "ms": 98075
+    },
+    {
+      "slug": "jpmorgan-chase",
+      "name": "JPMorgan Chase",
+      "mode": "fetch",
+      "status": "ok",
+      "fetched": 4685,
+      "us": 4684,
+      "added": 22,
+      "removed": 32,
+      "dead": 5,
+      "detailsFetched": 22,
+      "published": 3895,
+      "ms": 310673
     },
     {
       "slug": "kla",
       "name": "KLA",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 515,
-      "us": 514,
-      "added": 2,
-      "removed": 3,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 3,
+      "detailsFetched": 0,
       "published": 505,
-      "ms": 95799
+      "error": "robots.txt disallows https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs",
+      "ms": 94315
     },
     {
       "slug": "lam-research",
@@ -982,70 +1001,73 @@
       "name": "Lucid Motors",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 564,
-      "us": 400,
-      "added": 1,
-      "removed": 0,
+      "fetched": 563,
+      "us": 399,
+      "added": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 392,
-      "ms": 794
+      "published": 391,
+      "ms": 2659
     },
     {
       "slug": "lyft",
       "name": "Lyft",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 145,
-      "us": 75,
-      "added": 0,
+      "fetched": 147,
+      "us": 77,
+      "added": 2,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 74,
-      "ms": 111
+      "published": 76,
+      "ms": 671
     },
     {
       "slug": "marvell",
       "name": "Marvell",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 226,
-      "us": 226,
-      "added": 1,
-      "removed": 5,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 1,
+      "detailsFetched": 0,
       "published": 223,
-      "ms": 47472
+      "error": "robots.txt disallows https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+      "ms": 72003
     },
     {
       "slug": "mastercard",
       "name": "Mastercard",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 488,
-      "us": 116,
-      "added": 1,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 4,
+      "detailsFetched": 0,
       "published": 114,
-      "ms": 92785
+      "error": "robots.txt disallows https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
+      "ms": 95362
     },
     {
       "slug": "merck",
       "name": "Merck",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 820,
-      "us": 265,
-      "added": 12,
-      "removed": 1,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 18,
+      "detailsFetched": 0,
       "published": 261,
-      "ms": 182605
+      "error": "robots.txt disallows https://msd.wd5.myworkdayjobs.com/wday/cxs/msd/SearchJobs/jobs",
+      "ms": 38532
     },
     {
       "slug": "meta",
@@ -1093,26 +1115,27 @@
       "status": "ok",
       "fetched": 450,
       "us": 177,
-      "added": 5,
-      "removed": 3,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 176,
-      "ms": 705
+      "ms": 1700
     },
     {
       "slug": "morgan-stanley",
       "name": "Morgan Stanley",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 771,
-      "us": 771,
-      "added": 8,
-      "removed": 5,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 8,
+      "detailsFetched": 0,
       "published": 748,
-      "ms": 143900
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "ms": 1458
     },
     {
       "slug": "netflix",
@@ -1139,7 +1162,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 25,
-      "ms": 982
+      "ms": 971
     },
     {
       "slug": "notion",
@@ -1153,7 +1176,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 90,
-      "ms": 1014
+      "ms": 971
     },
     {
       "slug": "nuro",
@@ -1163,67 +1186,69 @@
       "fetched": 90,
       "us": 90,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 85,
-      "ms": 963
+      "ms": 984
     },
     {
       "slug": "nvidia",
       "name": "NVIDIA",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 2668,
-      "us": 1447,
-      "added": 19,
-      "removed": 14,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 19,
+      "detailsFetched": 0,
       "published": 1416,
-      "ms": 491974
+      "error": "robots.txt disallows https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+      "ms": 108681
     },
     {
       "slug": "okta",
       "name": "Okta",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 344,
-      "us": 134,
+      "fetched": 345,
+      "us": 135,
       "added": 1,
-      "removed": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 133,
-      "ms": 1219
+      "published": 134,
+      "ms": 1098
     },
     {
       "slug": "openai",
       "name": "OpenAI",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 906,
-      "us": 686,
-      "added": 6,
-      "removed": 2,
+      "fetched": 905,
+      "us": 685,
+      "added": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 665,
-      "ms": 442
+      "published": 664,
+      "ms": 509
     },
     {
       "slug": "oracle",
       "name": "Oracle",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 2333,
-      "us": 2333,
-      "added": 41,
-      "removed": 59,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 41,
+      "detailsFetched": 0,
       "published": 2268,
-      "ms": 180261
+      "error": "robots.txt disallows https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_45001,limit=25,offset=0,sortBy=POSTING_DATES_DESC",
+      "ms": 33597
     },
     {
       "slug": "palantir",
@@ -1237,35 +1262,37 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 244,
-      "ms": 1643
+      "ms": 1519
     },
     {
       "slug": "palo-alto-networks",
       "name": "Palo Alto Networks",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 1312,
-      "us": 598,
-      "added": 5,
-      "removed": 2,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 6,
+      "detailsFetched": 0,
       "published": 595,
-      "ms": 221781
+      "error": "robots.txt disallows https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/PANWExternalCareers/jobs",
+      "ms": 38391
     },
     {
       "slug": "paypal",
       "name": "PayPal",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 444,
-      "us": 294,
-      "added": 5,
-      "removed": 5,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 5,
+      "detailsFetched": 0,
       "published": 293,
-      "ms": 41904
+      "error": "robots.txt disallows https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
+      "ms": 58028
     },
     {
       "slug": "peloton",
@@ -1279,7 +1306,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 39,
-      "ms": 842
+      "ms": 669
     },
     {
       "slug": "perplexity",
@@ -1293,7 +1320,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 123,
-      "ms": 86
+      "ms": 134
     },
     {
       "slug": "philip-morris-international",
@@ -1315,12 +1342,12 @@
       "status": "ok",
       "fetched": 131,
       "us": 99,
-      "added": 2,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 95,
-      "ms": 917
+      "ms": 875
     },
     {
       "slug": "plaid",
@@ -1330,11 +1357,11 @@
       "fetched": 139,
       "us": 132,
       "added": 0,
-      "removed": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 131,
-      "ms": 1007
+      "ms": 994
     },
     {
       "slug": "point72",
@@ -1348,21 +1375,22 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 99,
-      "ms": 948
+      "ms": 953
     },
     {
       "slug": "procter-and-gamble",
       "name": "Procter & Gamble",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 204,
-      "us": 204,
-      "added": 1,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 1,
+      "detailsFetched": 0,
       "published": 199,
-      "ms": 44983
+      "error": "robots.txt disallows https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs",
+      "ms": 37649
     },
     {
       "slug": "pwc",
@@ -1397,12 +1425,12 @@
       "status": "ok",
       "fetched": 185,
       "us": 169,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 169,
-      "ms": 157
+      "ms": 179
     },
     {
       "slug": "reddit",
@@ -1411,26 +1439,26 @@
       "status": "ok",
       "fetched": 183,
       "us": 156,
-      "added": 4,
-      "removed": 2,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 156,
-      "ms": 918
+      "ms": 1645
     },
     {
       "slug": "riot-games",
       "name": "Riot Games",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 194,
-      "us": 92,
+      "fetched": 196,
+      "us": 94,
       "added": 2,
-      "removed": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 80,
-      "ms": 1531
+      "published": 82,
+      "ms": 1016
     },
     {
       "slug": "ripple",
@@ -1444,21 +1472,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 62,
-      "ms": 755
+      "ms": 2047
     },
     {
       "slug": "rippling",
       "name": "Rippling",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 440,
+      "fetched": 441,
       "us": 241,
       "added": 241,
       "removed": 0,
       "dead": 241,
       "detailsFetched": 241,
       "published": 0,
-      "ms": 249731
+      "ms": 249110
     },
     {
       "slug": "robinhood",
@@ -1467,12 +1495,12 @@
       "status": "ok",
       "fetched": 188,
       "us": 170,
-      "added": 2,
-      "removed": 2,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 165,
-      "ms": 996
+      "ms": 1005
     },
     {
       "slug": "roblox",
@@ -1481,26 +1509,27 @@
       "status": "ok",
       "fetched": 259,
       "us": 236,
-      "added": 2,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 235,
-      "ms": 1024
+      "ms": 2020
     },
     {
       "slug": "rtx",
       "name": "RTX",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 3579,
-      "us": 2830,
-      "added": 12,
-      "removed": 18,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 28,
+      "detailsFetched": 0,
       "published": 2740,
-      "ms": 659681
+      "error": "robots.txt disallows https://globalhr.wd5.myworkdayjobs.com/wday/cxs/globalhr/REC_RTX_Ext_Gateway/jobs",
+      "ms": 37350
     },
     {
       "slug": "rubrik",
@@ -1514,21 +1543,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 89,
-      "ms": 167
+      "ms": 950
     },
     {
       "slug": "salesforce",
       "name": "Salesforce",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 557,
-      "us": 557,
-      "added": 15,
-      "removed": 6,
+      "fetched": 558,
+      "us": 558,
+      "added": 1,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 15,
-      "published": 548,
-      "ms": 44264
+      "detailsFetched": 1,
+      "published": 549,
+      "ms": 30228
     },
     {
       "slug": "scale-ai",
@@ -1542,7 +1571,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 127,
-      "ms": 142
+      "ms": 177
     },
     {
       "slug": "servicenow",
@@ -1562,42 +1591,43 @@
       "name": "Sierra",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 200,
+      "fetched": 201,
       "us": 119,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 119,
-      "ms": 1036
+      "ms": 1051
     },
     {
       "slug": "snap",
       "name": "Snap",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 194,
-      "us": 128,
-      "added": 4,
-      "removed": 2,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 4,
+      "detailsFetched": 0,
       "published": 125,
-      "ms": 52962
+      "error": "robots.txt disallows https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs",
+      "ms": 63028
     },
     {
       "slug": "snowflake",
       "name": "Snowflake",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 410,
+      "fetched": 411,
       "us": 235,
-      "added": 1,
-      "removed": 2,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 234,
-      "ms": 1183
+      "ms": 1160
     },
     {
       "slug": "sofi",
@@ -1606,54 +1636,54 @@
       "status": "ok",
       "fetched": 60,
       "us": 52,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 52,
-      "ms": 108
+      "ms": 400
     },
     {
       "slug": "spacex",
       "name": "SpaceX",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 3475,
-      "us": 3475,
-      "added": 16,
-      "removed": 20,
+      "fetched": 3479,
+      "us": 3479,
+      "added": 4,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 3413,
-      "ms": 2658
+      "published": 3417,
+      "ms": 2622
     },
     {
       "slug": "squarespace",
       "name": "Squarespace",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 23,
-      "us": 16,
+      "fetched": 22,
+      "us": 15,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 16,
-      "ms": 970
+      "published": 15,
+      "ms": 2883
     },
     {
       "slug": "stripe",
       "name": "Stripe",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 733,
-      "us": 357,
-      "added": 3,
-      "removed": 1,
+      "fetched": 734,
+      "us": 358,
+      "added": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 357,
-      "ms": 619
+      "published": 358,
+      "ms": 696
     },
     {
       "slug": "tesla",
@@ -1675,40 +1705,40 @@
       "status": "ok",
       "fetched": 480,
       "us": 479,
-      "added": 1,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 1,
+      "detailsFetched": 0,
       "published": 477,
-      "ms": 36303
+      "ms": 36907
     },
     {
       "slug": "tiktok",
       "name": "TikTok",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 3499,
+      "fetched": 3501,
       "us": 1613,
-      "added": 4,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 1603,
-      "ms": 38566
+      "ms": 38017
     },
     {
       "slug": "toast",
       "name": "Toast",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 270,
-      "us": 197,
-      "added": 4,
-      "removed": 4,
+      "fetched": 268,
+      "us": 195,
+      "added": 0,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 197,
-      "ms": 998
+      "published": 195,
+      "ms": 1845
     },
     {
       "slug": "together-ai",
@@ -1718,11 +1748,11 @@
       "fetched": 83,
       "us": 67,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 65,
-      "ms": 802
+      "ms": 2620
     },
     {
       "slug": "twitch",
@@ -1736,7 +1766,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 50,
-      "ms": 984
+      "ms": 967
     },
     {
       "slug": "uber",
@@ -1771,26 +1801,27 @@
       "status": "ok",
       "fetched": 350,
       "us": 270,
-      "added": 2,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 268,
-      "ms": 255
+      "ms": 454
     },
     {
       "slug": "visa",
       "name": "Visa",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 326,
-      "us": 326,
-      "added": 8,
-      "removed": 7,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 8,
+      "detailsFetched": 0,
       "published": 323,
-      "ms": 83741
+      "error": "robots.txt disallows https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
+      "ms": 112252
     },
     {
       "slug": "walmart",
@@ -1809,15 +1840,16 @@
       "slug": "wells-fargo",
       "name": "Wells Fargo",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 1342,
-      "us": 1342,
-      "added": 78,
-      "removed": 28,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 78,
+      "detailsFetched": 0,
       "published": 577,
-      "ms": 461693
+      "error": "robots.txt disallows https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs",
+      "ms": 135170
     },
     {
       "slug": "whoop",
@@ -1827,25 +1859,26 @@
       "fetched": 101,
       "us": 93,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 92,
-      "ms": 74
+      "ms": 87
     },
     {
       "slug": "workday",
       "name": "Workday",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 185,
-      "us": 183,
-      "added": 9,
-      "removed": 2,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 11,
+      "detailsFetched": 0,
       "published": 182,
-      "ms": 71873
+      "error": "robots.txt disallows https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs",
+      "ms": 33167
     },
     {
       "slug": "xai",
@@ -1864,15 +1897,16 @@
       "slug": "zoom",
       "name": "Zoom",
       "mode": "fetch",
-      "status": "ok",
-      "fetched": 23,
-      "us": 23,
+      "status": "grace",
+      "fetched": 0,
+      "us": 0,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 22,
-      "ms": 14894
+      "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+      "ms": 25732
     },
     {
       "slug": "zoox",
@@ -1881,12 +1915,12 @@
       "status": "ok",
       "fetched": 259,
       "us": 256,
-      "added": 4,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 254,
-      "ms": 2801
+      "ms": 1558
     },
     {
       "slug": "zscaler",
@@ -1895,12 +1929,12 @@
       "status": "ok",
       "fetched": 347,
       "us": 138,
-      "added": 2,
-      "removed": 5,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 138,
-      "ms": 2220
+      "ms": 847
     }
   ],
   "unclassified": [
@@ -2109,1232 +2143,76 @@
       "title": "Sr. Fellow -- Memory PHY Architect"
     },
     {
-      "company": "visa",
-      "title": "Vice President, NA, VCA – Merchant, Fintech & Digital Partners"
+      "company": "palantir",
+      "title": "Commercial Administrative Business Partner"
     },
     {
-      "company": "visa",
-      "title": "Director, MacOS Engineering"
+      "company": "palantir",
+      "title": "Deployment Strategist"
     },
     {
-      "company": "visa",
-      "title": "Sr. Manager, Global Corporate Development"
+      "company": "palantir",
+      "title": "Deployment Strategist"
     },
     {
-      "company": "visa",
-      "title": "Sr. Manager, Pricing"
+      "company": "palantir",
+      "title": "Deployment Strategist - Germany Forward Deployed"
     },
     {
-      "company": "visa",
-      "title": "Director of Admin Experiences"
+      "company": "palantir",
+      "title": "Deployment Strategist - Intel"
     },
     {
-      "company": "visa",
-      "title": "Director, Visa Destinations & Experiences"
+      "company": "palantir",
+      "title": "Deployment Strategist - Japan Forward Deployed"
     },
     {
-      "company": "visa",
-      "title": "Sr. Manager, Visa Enabler Network"
+      "company": "palantir",
+      "title": "Deployment Strategist - Korea Forward Deployed"
     },
     {
-      "company": "visa",
-      "title": "Director, FX and Cross-Border Product and Platform Architecture"
+      "company": "palantir",
+      "title": "Deployment Strategist - US Government"
     },
     {
-      "company": "visa",
-      "title": "Director, Solutions Management"
+      "company": "palantir",
+      "title": "Deployment Strategist - US Government"
     },
     {
-      "company": "visa",
-      "title": "Sr. Manager, Visa Consulting and Analytics"
+      "company": "palantir",
+      "title": "Deployment Strategist - US Government"
     },
     {
-      "company": "visa",
-      "title": "Manager Leadership Development"
+      "company": "palantir",
+      "title": "Deployment Strategist - US Government"
     },
     {
-      "company": "visa",
-      "title": "Sr. Director"
+      "company": "palantir",
+      "title": "Deployment Strategist - US Government"
     },
     {
-      "company": "visa",
-      "title": "Senior Manager VCA Community Client Impact"
+      "company": "palantir",
+      "title": "Deployment Strategist - US Government"
     },
     {
-      "company": "visa",
-      "title": "Director - VAS Deal Management"
+      "company": "palantir",
+      "title": "Deployment Strategist - US Government"
     },
     {
-      "company": "visa",
-      "title": "Director, Major Incident Management"
+      "company": "palantir",
+      "title": "Deployment Strategist - US Government"
     },
     {
-      "company": "visa",
-      "title": "Sr Manager Performance & Market Intelligence"
+      "company": "palantir",
+      "title": "Deployment Strategist - Warp Speed"
     },
     {
-      "company": "visa",
-      "title": "Director, North America Product Strategic Initiatives"
+      "company": "palantir",
+      "title": "Deployment Strategist, Internship - US Government"
     },
     {
-      "company": "visa",
-      "title": "Director, Global B2B Payments"
-    },
-    {
-      "company": "visa",
-      "title": "Government Solutions Senior Manager"
-    },
-    {
-      "company": "visa",
-      "title": "Lead System Architect"
-    },
-    {
-      "company": "visa",
-      "title": "Executive Administrator"
-    },
-    {
-      "company": "visa",
-      "title": "Sr. Service Experience Consultant"
-    },
-    {
-      "company": "visa",
-      "title": "Manager"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Director, Global Commercial & Money Movement Practice (CMS)"
-    },
-    {
-      "company": "visa",
-      "title": "Manager, Agentic Strategic Initiatives"
-    },
-    {
-      "company": "visa",
-      "title": "Vice President, Dispute Processing"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Director, Agentic Strategic Initiatives"
-    },
-    {
-      "company": "visa",
-      "title": "Manager, Visa Crypto GTM"
-    },
-    {
-      "company": "visa",
-      "title": "Director, Visa Crypto Solutions GTM"
-    },
-    {
-      "company": "visa",
-      "title": "Director, Visa Consulting & Analytics (VCA), EMF Practice"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Director, Consulting: Small/Medium Business Practice"
-    },
-    {
-      "company": "visa",
-      "title": "Director, Government Payments"
-    },
-    {
-      "company": "visa",
-      "title": "Sr. Director, Commercial Portfolio Optimization"
-    },
-    {
-      "company": "visa",
-      "title": "VCS Growth & Commercialization Sr. Manager"
-    },
-    {
-      "company": "visa",
-      "title": "Director B2BA COE"
-    },
-    {
-      "company": "visa",
-      "title": "Learning Manager"
-    },
-    {
-      "company": "visa",
-      "title": "Principal Solutions Manager"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Consultant - Technology Risk Management"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Vice President, Government Engagement, LAC"
-    },
-    {
-      "company": "visa",
-      "title": "Vice President, Corporate Technology Support"
-    },
-    {
-      "company": "visa",
-      "title": "Vice President, Digital Enablement Solutions (DES)"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Manager Consulting - Money Movement and Stablecoins"
-    },
-    {
-      "company": "visa",
-      "title": "Associate, Equity Administration"
-    },
-    {
-      "company": "visa",
-      "title": "Director; Professional Services Consulting"
-    },
-    {
-      "company": "visa",
-      "title": "Manager, Global Enterprise Batch Services"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Manager Risk"
-    },
-    {
-      "company": "visa",
-      "title": "Sr. Manager, Product Lifecycle Management and Commercialization"
-    },
-    {
-      "company": "visa",
-      "title": "Sr. Executive Administrator"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Manager, Visa Consulting & Analytics Community Client Impact"
-    },
-    {
-      "company": "visa",
-      "title": "Director, CMS Agentic Commerce, GTM Focus"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Manager - Visa Consulting & Analytics"
-    },
-    {
-      "company": "visa",
-      "title": "Consulting Senior Manager, VIS - Technology"
-    },
-    {
-      "company": "visa",
-      "title": "Director, B2B Acquirer Engagement"
-    },
-    {
-      "company": "visa",
-      "title": "Director, Risk Practice - Visa Consulting & Analytics"
-    },
-    {
-      "company": "visa",
-      "title": "Director, Global Corporate Development"
-    },
-    {
-      "company": "visa",
-      "title": "Director, Payment Ecosystem Risk and Control – LAC"
-    },
-    {
-      "company": "visa",
-      "title": "Sr. Director, Corporate Network & Infrastructure"
-    },
-    {
-      "company": "visa",
-      "title": "Senior Director, Head of Visa Direct Ecosystem, North America"
-    },
-    {
-      "company": "broadcom",
-      "title": "Global Solution Architect - NetOps - Remote"
-    },
-    {
-      "company": "broadcom",
-      "title": "HBM & D2D IP Applications Support Team Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "A-Shift Material Handler"
-    },
-    {
-      "company": "broadcom",
-      "title": "Federal Strategic Account Director"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director - State of Florida"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director - Higher Education"
-    },
-    {
-      "company": "broadcom",
-      "title": "Wafer Fab Material Handler"
-    },
-    {
-      "company": "broadcom",
-      "title": "Senior Manager, Field Kubernetes Engineering (EMEA)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Federal Civilian Strategic Account Director"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director – SLED (State, Local, and Education)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 3"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Product Line Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director – SLED (Bay Area)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Account Director – State of California (Sacramento)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Global Solution Architect - ValueOps - Remote"
-    },
-    {
-      "company": "broadcom",
-      "title": "Sr. Facility Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "DA Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "DA-DFT Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Global Commercial Partner Practice Development & Activation Lead"
-    },
-    {
-      "company": "broadcom",
-      "title": "EHS/Ergonomics Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Material Handler"
-    },
-    {
-      "company": "broadcom",
-      "title": "DFT Team Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Ethernet NIC System Architecture"
-    },
-    {
-      "company": "broadcom",
-      "title": "PCIe Switch Architect"
-    },
-    {
-      "company": "broadcom",
-      "title": "Agile Leader"
-    },
-    {
-      "company": "broadcom",
-      "title": "Sr. Facility Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Global Solution Architect - Automation - Remote"
-    },
-    {
-      "company": "broadcom",
-      "title": "Agile Leader"
-    },
-    {
-      "company": "broadcom",
-      "title": "MSD Support Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Principal Die-to-Die Interconnect Modeling Architect"
-    },
-    {
-      "company": "broadcom",
-      "title": "Technical Trainer / Certified Instructor (VCI) – VMware Cloud Foundation (VCF)"
-    },
-    {
-      "company": "broadcom",
-      "title": "Technical Lead / EPM"
-    },
-    {
-      "company": "broadcom",
-      "title": "Sr Mainframe Technical Consultant"
-    },
-    {
-      "company": "broadcom",
-      "title": "Administrative Support"
-    },
-    {
-      "company": "broadcom",
-      "title": "Consultant - Datacom"
-    },
-    {
-      "company": "broadcom",
-      "title": "DSP System Architect"
-    },
-    {
-      "company": "broadcom",
-      "title": "Director of Advanced Technology"
-    },
-    {
-      "company": "oracle",
-      "title": "Snr Director, Applied Science"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Experiential & Executive Events"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Tech Field Readiness"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Product Marketer- Oracle Life Sciences"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Adoption Manager (AM3)"
-    },
-    {
-      "company": "oracle",
-      "title": "Architect Autonomous OCI"
-    },
-    {
-      "company": "oracle",
-      "title": "Research Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Adoption Manager (AM2)"
-    },
-    {
-      "company": "oracle",
-      "title": "Research Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Senior Solution Consultant Products Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director, Global Dedicated Cloud"
-    },
-    {
-      "company": "oracle",
-      "title": "Tooling Manager, Data Center Site Deployment"
-    },
-    {
-      "company": "oracle",
-      "title": "Associate Consultant - Core"
-    },
-    {
-      "company": "oracle",
-      "title": "Junior Federal Enterprise Architect - VA"
-    },
-    {
-      "company": "oracle",
-      "title": "Materials Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle Netsuite Solution Consultant, SCAI Solution Specialist"
-    },
-    {
-      "company": "oracle",
-      "title": "Corporate Affairs Specialist"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Principal Data Center Cost Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Project Senior Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Cloud Consulting Solution Senior Director"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director Special Programs"
-    },
-    {
-      "company": "oracle",
-      "title": "Staff Consultant - Long-Term Care Centers"
-    },
-    {
-      "company": "oracle",
-      "title": "Product Enablement Director"
-    },
-    {
-      "company": "oracle",
-      "title": "Enterprise Architect"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Senior Solution Consultant Products Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Administrative Assistant – Executive Assistant"
-    },
-    {
-      "company": "oracle",
-      "title": "ACH Payments Processing Specialist"
-    },
-    {
-      "company": "oracle",
-      "title": "OCI Undergrad Technical Intern - Return Internship, Summer 2027"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Senior Solution Consultant Business Services Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Project Technical Director"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Data Center Electrical Architect"
-    },
-    {
-      "company": "oracle",
-      "title": "Techno-Functional Consultant - Telecommunication Industry | Bellevue, WA (HYBRID)"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Senior Solution Consultant-Life Science Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "MySQL Architect, Community & Ecosystem"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Network Development"
-    },
-    {
-      "company": "oracle",
-      "title": "Commissioning APM"
-    },
-    {
-      "company": "oracle",
-      "title": "NetSuite ACS - Technical Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Multimedia Producer 2"
-    },
-    {
-      "company": "oracle",
-      "title": "Multimedia Producer 2"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Management Specialist 4"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Senior Solution Consultant Consumer Services Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "OIC Architect"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Director, Solution Consulting"
-    },
-    {
-      "company": "oracle",
-      "title": "Data Center - Project Controls Scheduler"
-    },
-    {
-      "company": "oracle",
-      "title": "Techno-Functional Consultant – Oracle Global Order Promising (GOP)"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Federal Learning"
-    },
-    {
-      "company": "oracle",
-      "title": "Client Success Specialist"
-    },
-    {
-      "company": "oracle",
-      "title": "Client Success Specialist"
-    },
-    {
-      "company": "oracle",
-      "title": "Revenue Cycle Charge Services Consulting Solution Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Revenue Cycle Patient Access Consulting Solution Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Site Sustainment Executive"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Consultant Care Management"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Associate Adoption Consultant - 100% Travel"
-    },
-    {
-      "company": "oracle",
-      "title": "OCI Cloud Architect"
-    },
-    {
-      "company": "oracle",
-      "title": "Performance Improvement Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Learning Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Senior Solution Consultant Products Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "Cleared Sr. Oracle DBA"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Senior Solution Consultant Products Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Client Engagement Management"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle Heath Director, Engagement Executive"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Data Center Power Generation (on-site Nashville, TN)"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Consultant - FirstNet"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Senior Practice Director"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Project Technical Director"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Technical Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Technical Director Data Migration"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Solution Director"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director, Network Development"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Associate Adoption Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Associate Adoption Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Associate Adoption Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Associate Adoption Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Associate Adoption Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Associate Adoption Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Risk & Resiliency"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Administrative Assistant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Principal Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Administrative Assistant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director, Strategic Client Programs"
-    },
-    {
-      "company": "oracle",
-      "title": "Control Plane Transactional Datastore Architect"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Principal Solution Consultant Consumer Services Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "Data Center Architect, Controls"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Integrated Technologies Owner"
-    },
-    {
-      "company": "oracle",
-      "title": "Data Center Architect, Electrical"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Network Services Engineering"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Consultant- Integrated Technologies"
-    },
-    {
-      "company": "oracle",
-      "title": "Federal Project Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Enterprise Architect- Data Infrastructure ETL"
-    },
-    {
-      "company": "oracle",
-      "title": "Project Senior Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Architect"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Administrative Assistant"
-    },
-    {
-      "company": "oracle",
-      "title": "Private Equity Practice Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Private Equity Practice Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Network Development"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Central Programs"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Senior Solution Consultant Products Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "Digital Journey Leader"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Network Development Engineering"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal / Master Principal Cloud Architect- Oracle Government, Defense & Intelligence"
-    },
-    {
-      "company": "oracle",
-      "title": "Tooling Manager, Data Center Site Deployment"
-    },
-    {
-      "company": "oracle",
-      "title": "Customer Acquisition Manager – Growth & Enablement"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Sustainability Reporting and Communication"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Project Principal Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal ERP- PPM Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle Consulting Technical Director, Chief Cloud Architect- GDI"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Knowledge Leader - VA Federal Consulting"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Federal Contract Administration"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Principal Data Center Site Selection Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Federal Resource Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Administrative Assistant"
-    },
-    {
-      "company": "oracle",
-      "title": "Staff Consultant - FirstNet"
-    },
-    {
-      "company": "oracle",
-      "title": "Partner Acceleration Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Site Sustainment Executive"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Administrative Assistant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Principal Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Demand Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Associate Adoption Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Operational Oversight and Governance - Data Center Power (on-site Nashville, TN)"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Senior Solution Consultant Consumer Services Industry"
-    },
-    {
-      "company": "oracle",
-      "title": "Group Vice President, Compute Control Plane"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Principal Data Center Site Selection Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Principal Low Voltage & Cabling SME"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Data Center Infrastructure / Low Voltage & Cabling SME"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Low Voltage & Cabling SME"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director, Data Center Training (ONSITE: Nashville, TN)"
-    },
-    {
-      "company": "oracle",
-      "title": "Property Coordinator (Abilene, TX) (IC3)"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Administrative Assistant"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Administrative Assistant"
-    },
-    {
-      "company": "oracle",
-      "title": "Cloud Consulting Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Data Center Fiber Deployment"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Revenue Cycle Architect"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Sr. Data Center MEP PM"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Principal Incident Manager for on-site Data Center Power Generation (Central Ops - Nashville, TN)"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Administrative Assistant"
-    },
-    {
-      "company": "oracle",
-      "title": "Engagement Manager, Oncology & Specialty Therapeutics"
-    },
-    {
-      "company": "oracle",
-      "title": "EHR Training Consultant - 100% Travel"
-    },
-    {
-      "company": "oracle",
-      "title": "IC5 - VA Regional Deployment Executive (VISN Regional Executive)"
-    },
-    {
-      "company": "oracle",
-      "title": "Clairvia Staff Consultant"
-    },
-    {
-      "company": "oracle",
-      "title": "Federal Knowledge Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Federal Knowledge Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director, Applied Science - Robotics"
-    },
-    {
-      "company": "oracle",
-      "title": "EHS Specialist (NAM)"
-    },
-    {
-      "company": "oracle",
-      "title": "TA Business Partner"
-    },
-    {
-      "company": "oracle",
-      "title": "Customer Engineering Architect"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Data Center Building Automation (Nashville, TN on-site)"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Consultant - GEC"
-    },
-    {
-      "company": "oracle",
-      "title": "Director of Building Automation (Nashville, TN)"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Data Center Site Selection Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Data Center Site Selection Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Site Deployment Manager E2E (End-to-End)"
-    },
-    {
-      "company": "oracle",
-      "title": "Adoption Consultant (IC1) - 100% Travel"
-    },
-    {
-      "company": "oracle",
-      "title": "Adoption Manager (AM2)"
-    },
-    {
-      "company": "oracle",
-      "title": "Enterprise Technical Subject Matter Expert (SME)"
-    },
-    {
-      "company": "oracle",
-      "title": "Adoption Consultant (IC1) - 100% Travel"
-    },
-    {
-      "company": "oracle",
-      "title": "Rack Deployment Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Commissioning Validator"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Strategic Customer Engineering"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle Cloud Infrastructure, Cloud Architect"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager - Network Network Development -NRB"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Database Administrator"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director- Data Center Readiness (Nashville, TN)"
-    },
-    {
-      "company": "oracle",
-      "title": "SkillBridge NetSuite Military Fellowship: September - November 2026"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Engagement Owner"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Consultant - Federal Edge"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Consultant"
-    },
-    {
-      "company": "intel",
-      "title": "Memory IP Architect"
-    },
-    {
-      "company": "intel",
-      "title": "Quantum Packaging Thermal Architect"
-    },
-    {
-      "company": "intel",
-      "title": "Senior Module Technologist, Co-Packaged Optics"
-    },
-    {
-      "company": "intel",
-      "title": "Executive Admin"
-    },
-    {
-      "company": "intel",
-      "title": "Advanced Packaging Materials Sr. Commodity Manager"
-    },
-    {
-      "company": "intel",
-      "title": "Graphics IP Product Architect"
-    },
-    {
-      "company": "intel",
-      "title": "Sr. Manager, Intel vPro Enterprise Deployments"
-    },
-    {
-      "company": "intel",
-      "title": "Active Directory Architect"
-    },
-    {
-      "company": "intel",
-      "title": "Module Engineering - Day Shift 5 or 7"
-    },
-    {
-      "company": "intel",
-      "title": "Defect Metrology Area Coordinator"
-    },
-    {
-      "company": "intel",
-      "title": "Intel Foundry Central PnL Close Lead"
-    },
-    {
-      "company": "intel",
-      "title": "Project Scheduler"
-    },
-    {
-      "company": "intel",
-      "title": "HPC System Architecture"
-    },
-    {
-      "company": "intel",
-      "title": "Server Architect"
-    },
-    {
-      "company": "intel",
-      "title": "Server Architect"
-    },
-    {
-      "company": "intel",
-      "title": "Central Document Control Manager"
-    },
-    {
-      "company": "intel",
-      "title": "Senior Director, Corporate Development"
-    },
-    {
-      "company": "intel",
-      "title": "Tool Install Manager"
-    },
-    {
-      "company": "intel",
-      "title": "Technical Manager- Virtual Platform Team"
-    },
-    {
-      "company": "intel",
-      "title": "Engineering Director, Automated Material Handling Systems"
-    },
-    {
-      "company": "intel",
-      "title": "3DIC Platform Wet and Plating Development Manager"
-    },
-    {
-      "company": "intel",
-      "title": "Advanced Packaging Substrate Supplier Enablement Lead"
-    },
-    {
-      "company": "intel",
-      "title": "Module Engineering PhD Intern New 2027"
-    },
-    {
-      "company": "intel",
-      "title": "Lead Humanoid Robotics System Architect"
+      "company": "palantir",
+      "title": "Deployment Strategist, New Grad - Intel, US Government"
     },
     {
       "company": "amazon",
@@ -3503,6 +2381,1162 @@
     {
       "company": "amazon",
       "title": "Economist II - Causal Inference, PXT - Central Science"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager, FAIM (Full Funnel Agentic Intelligence and Models)"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr Manager, Applied Science, Search"
+    },
+    {
+      "company": "amazon",
+      "title": "Quality Assurance Manager, Special Projects"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr Tech Business Manager, Amazon Leo - Aviation"
+    },
+    {
+      "company": "amazon",
+      "title": "Senior Sports BD Manager, Prime Video Live Sports"
+    },
+    {
+      "company": "amazon",
+      "title": "Manager, Research Science, TechOps"
+    },
+    {
+      "company": "amazon",
+      "title": "Economist, Ads Econ"
+    },
+    {
+      "company": "amazon",
+      "title": "Digital Innovation Specialist, AWSI Digital Innovation & Prototyping"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant II, Devices & Services"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Alexa Partners and Enterprise"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant II, Demand Science Optimization"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. Partner Success Manager, eero"
+    },
+    {
+      "company": "amazon",
+      "title": "Principal, Corporate Development"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant II, AWS Field Experiences"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Annapurna Labs"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant II, Alexa Experiences & Services, Alexa"
+    },
+    {
+      "company": "amazon",
+      "title": "Director - Applied Science, Amazon Connect"
+    },
+    {
+      "company": "amazon",
+      "title": "Economist II, Featured Merchant Algorithm"
+    },
+    {
+      "company": "amazon",
+      "title": "PhD Economics Intern – Structural IO, Summer 2027"
+    },
+    {
+      "company": "amazon",
+      "title": "PhD Economics Intern – Reduced Form Causal Inference, Summer 2027"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant II, AWS Identity and Cloud Governance"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager, Seller Partner Trust and Store Integrity Science - Global Risk Intelligence and Prevention"
+    },
+    {
+      "company": "amazon",
+      "title": "Manager, Research Science, Special Projects"
+    },
+    {
+      "company": "amazon",
+      "title": "Studio BD and GTM Lead, Studio Organization"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. Partner Consultant, Strategic Partner Collaboration & Governance, SPCG"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Business - Products and Technology"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Amazon Leo for Government"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. Technical Enablement Lead, eero"
+    },
+    {
+      "company": "amazon",
+      "title": "Strategic Deal Consultant, AWS Growth Initiatives"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager, GameLift"
+    },
+    {
+      "company": "amazon",
+      "title": "WW Sr. BD, MSP Program, Worldwide Managed Services Provider Program"
+    },
+    {
+      "company": "amazon",
+      "title": "Global Co-Sell Initiative Mgr, Partner Programs"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager, Translation Services"
+    },
+    {
+      "company": "amazon",
+      "title": "Investigation Specialist II , Global Product Verification (GPV)"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. Worldwide Specialist - Amazon Bedrock, Amazon Bedrock"
+    },
+    {
+      "company": "amazon",
+      "title": "Principal Economist, Stores Economics and Science"
+    },
+    {
+      "company": "amazon",
+      "title": "Senior Economist, International Seller Services"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Prime Video & Amazon MGM Studios"
+    },
+    {
+      "company": "amazon",
+      "title": "Amazon Corporate Strategist, imPACT360"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager, CBA"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager, Prime Video Personalization & Discovery"
+    },
+    {
+      "company": "amazon",
+      "title": "Senior Economist"
+    },
+    {
+      "company": "amazon",
+      "title": "Senior Economist"
+    },
+    {
+      "company": "amazon",
+      "title": "Economist II"
+    },
+    {
+      "company": "amazon",
+      "title": "Economist II"
+    },
+    {
+      "company": "amazon",
+      "title": "Economist II"
+    },
+    {
+      "company": "amazon",
+      "title": "Economist I - RFCA"
+    },
+    {
+      "company": "amazon",
+      "title": "Economist I"
+    },
+    {
+      "company": "amazon",
+      "title": "Edge Services GTM Specialist, Edge Services GTMS"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant II, Fire TV"
+    },
+    {
+      "company": "amazon",
+      "title": "HPC-EDA Technical GTM Specialist, WWSO HPC Team"
+    },
+    {
+      "company": "amazon",
+      "title": "Senior Customer Solutions Manager, AWS Industries - Energy & Utilities"
+    },
+    {
+      "company": "amazon",
+      "title": "Manager, Supplier Food Safety and Quality Assurance"
+    },
+    {
+      "company": "amazon",
+      "title": "Senior GTM Specialist, MigMod - Media & Entertainment"
+    },
+    {
+      "company": "amazon",
+      "title": "Senior Tech Bus Dev Manager, APM Video"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. GenAI Specialist, HCLS, AWS Specialist & Partner - Industries"
+    },
+    {
+      "company": "amazon",
+      "title": "DCEO Cluster Manager"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Forward Deployed Engineering"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. Tech BDM, US Fed HPC/Adv Comp"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager, Amazon Robotics"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Annapurna Labs, Inc"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. Partner Development Manager - Strategic, WW - ISV, Partner Development - Strategic Infrastructure ISVs"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Music Product & Tech"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant II, Amazon Key & Ring SMB"
+    },
+    {
+      "company": "amazon",
+      "title": "2027 Quantum Science Internship - Masters, Quantum Technologies team"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. GTM Specialist, Agentic Infra, Startup, WWSO SUP NAMER GTM"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant II, Alexa Connections, Alexa Connections"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. Licensing Manager, Amazon MGM Studios- Consumer Products"
+    },
+    {
+      "company": "amazon",
+      "title": "Senior Executive Assistant, Amazon & MGM Studios, Amazon & MGM Studios"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Alexa Devices"
+    },
+    {
+      "company": "amazon",
+      "title": "2027 Quantum Science Internship - PhD, Quantum Technologies team"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, Prime Video & Amazon MGM Studios"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager, Alexa for Shopping (Rufus)"
+    },
+    {
+      "company": "amazon",
+      "title": "Member of Technical Staff, Artificial General Intelligence"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager III, Device Connectivity"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. Partner Success Manager, Strategic Accounts, eero"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. Economist, Advertising Incrementality Measurement"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, APM, Amazon Publisher Monetization, Amazon Ads"
+    },
+    {
+      "company": "amazon",
+      "title": "WorldWide T2K Execution Lead, AWS T2K"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant II, Corporate Development"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant III, People eXperience & Technology"
+    },
+    {
+      "company": "amazon",
+      "title": "AWS Executive Assistant, US Enterprise"
+    },
+    {
+      "company": "amazon",
+      "title": "Sr. FSI Assurance Specialist"
+    },
+    {
+      "company": "amazon",
+      "title": "Applied Science Manager"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, AGI , AGI"
+    },
+    {
+      "company": "amazon",
+      "title": "Executive Assistant, AWS Transform"
+    },
+    {
+      "company": "amazon",
+      "title": "Community Engagement Manager, AWS InCommunities"
+    },
+    {
+      "company": "amazon",
+      "title": "Community Engagement Manager, AWS InCommunities"
+    },
+    {
+      "company": "amazon",
+      "title": "Technical Training Specialist, AMER-West Amazon Commissioning Team"
+    },
+    {
+      "company": "amazon",
+      "title": "Technical Training Specialist, AMER-West Amazon Commissioning Team"
+    },
+    {
+      "company": "amazon",
+      "title": "Technical Training Specialist, AMER-West Amazon Commissioning Team"
+    },
+    {
+      "company": "amazon",
+      "title": "Bilingual AHS Specialist - Spanish"
+    },
+    {
+      "company": "amazon",
+      "title": "Data Center Technical Trainer (DCEO Trainer-CLT), Data Center Communities (DCC)"
+    },
+    {
+      "company": "amazon",
+      "title": "Technical Trainer, eero CS"
+    },
+    {
+      "company": "apple",
+      "title": "US - Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "Shipping and Freight Coordinator"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "Janitorial Supervisor"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Business Pro"
+    },
+    {
+      "company": "apple",
+      "title": "Change Management Training Lead, AppleCare Technologies"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius Admin"
+    },
+    {
+      "company": "apple",
+      "title": "US-Business Expert"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead Genius"
+    },
+    {
+      "company": "apple",
+      "title": "Caffe Macs Barista"
+    },
+    {
+      "company": "apple",
+      "title": "US-Pro"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Expert"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Expert"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Pro"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Pro"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "Caffe Macs Steward"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Business Pro"
+    },
+    {
+      "company": "apple",
+      "title": "Systems Architecture"
+    },
+    {
+      "company": "apple",
+      "title": "US-Market Leader"
+    },
+    {
+      "company": "apple",
+      "title": "US-Business Expert"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Expert"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "Administrative Assistant, Services"
+    },
+    {
+      "company": "apple",
+      "title": "US-Business Pro"
+    },
+    {
+      "company": "apple",
+      "title": "US-Expert"
+    },
+    {
+      "company": "apple",
+      "title": "Sr Administrative Assistant, ASE Cloud, Systems and Platforms (CSP)"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius Admin"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "U.S. Immigration Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "Caffe Macs Front of House and Catering Supervisor"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "Sr. Administrative Assistant, Programs — Apple Services Engineering (ASE)"
+    },
+    {
+      "company": "apple",
+      "title": "Sr. Administrative Assistant"
+    },
+    {
+      "company": "apple",
+      "title": "AIML EPM Manager - Strategic Data Solutions"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Expert"
+    },
+    {
+      "company": "apple",
+      "title": "Administrative Assistant, Intelligent System Experience"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "Administrative Assistant, Wireless Technologies & Ecosystems"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Expert"
+    },
+    {
+      "company": "apple",
+      "title": "Executive Assistant / Admin Team Manager, Intelligent System Experience"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Expert"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Expert"
+    },
+    {
+      "company": "apple",
+      "title": "Data Governance Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Pro"
+    },
+    {
+      "company": "apple",
+      "title": "Senior Manager, Retail Technology Special Projects"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Lead Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Business Expert"
+    },
+    {
+      "company": "apple",
+      "title": "US-Business Pro"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Expert"
+    },
+    {
+      "company": "apple",
+      "title": "Lease Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius Admin"
+    },
+    {
+      "company": "apple",
+      "title": "US-Expert"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "Web Content Producer"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Expert"
+    },
+    {
+      "company": "apple",
+      "title": "Senior Development Services Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "Executive Assistant, Apple Ads"
+    },
+    {
+      "company": "apple",
+      "title": "Clean Energy Expert, Global Energy and Sustainability"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "Specialty Surfaces Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Business Pro"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "Sr. Administrative Assistant, WPC Engineering"
+    },
+    {
+      "company": "apple",
+      "title": "Strategic Foresight and Trend Intelligence"
+    },
+    {
+      "company": "apple",
+      "title": "Moves, Adds and Changes Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "BMS Control Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Expert"
+    },
+    {
+      "company": "apple",
+      "title": "Executive Assistant"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "Organizational Development & Effectiveness Partner"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "Manager, Technical SEO Programs - Cupertino"
+    },
+    {
+      "company": "apple",
+      "title": "Digital Experience Strategist"
+    },
+    {
+      "company": "apple",
+      "title": "US-Expert"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Store Leader"
+    },
+    {
+      "company": "apple",
+      "title": "US-Pro"
+    },
+    {
+      "company": "apple",
+      "title": "Administrative Assistant, Camera & Photos"
+    },
+    {
+      "company": "apple",
+      "title": "Caffe Macs Prep Cook"
+    },
+    {
+      "company": "apple",
+      "title": "Development Services Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Senior Manager"
+    },
+    {
+      "company": "apple",
+      "title": "People Technology: ServiceNow Functional Architect"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "Americas Region and Executive Travel Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Manager"
+    },
+    {
+      "company": "apple",
+      "title": "US-Genius"
+    },
+    {
+      "company": "apple",
+      "title": "US-Expert"
+    },
+    {
+      "company": "apple",
+      "title": "People Services & Support Technology Lead"
+    },
+    {
+      "company": "apple",
+      "title": "US-Technical Expert"
     }
   ]
 }
