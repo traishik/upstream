@@ -116,7 +116,7 @@ export default function JobDetail({ job, companyName, functionLabel, now, intera
         <p className="mt-12 border-t border-hairline pt-6 text-xs leading-5 text-muted">
           This description belongs to {companyName} and is shown as published on their official careers site.{' '}
           <a className="link" href={job.sourceUrl} target="_blank" rel="noopener">Read the original posting</a>.
-          {' '}Something wrong? <a className="link" href={`/feedback?type=other&job=${job.id}`}>Tell us</a>.
+          {' '}Something wrong? <a className="link" href={`/feedback/?type=other&job=${job.id}`}>Tell us</a>.
         </p>
       </article>
       <aside className="flex flex-col gap-6">

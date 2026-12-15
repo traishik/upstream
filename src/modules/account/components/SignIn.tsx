@@ -82,7 +82,7 @@ export default function SignIn({ siteKey }: { siteKey: string }) {
     return (
       <div className="flex flex-col gap-4">
         <p className="text-lg">You’re signed in as <strong className="font-medium">{me.user.email}</strong>.</p>
-        <p className="flex gap-6"><a href="/saved" className="link">Saved roles →</a><a href="/account" className="link">Account →</a></p>
+        <p className="flex gap-6"><a href="/saved/" className="link">Saved roles →</a><a href="/account/" className="link">Account →</a></p>
       </div>
     );
   }
@@ -135,7 +135,7 @@ export default function SignIn({ siteKey }: { siteKey: string }) {
         </form>
       )}
 
-      <p className="text-xs text-muted">No passwords. We use your email to keep your saved roles and, only if you tick the box, to send the weekly pick. See our <a href="/privacy" className="link">privacy notice</a>.</p>
+      <p className="text-xs text-muted">No passwords. We use your email to keep your saved roles and, only if you tick the box, to send the weekly pick. See our <a href="/privacy/" className="link">privacy notice</a>.</p>
     </div>
   );
 }

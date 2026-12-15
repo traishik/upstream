@@ -18,6 +18,8 @@ interface Props {
   /** ids that actually have a pre-rendered /jobs/<id>/ page (a role without a stored description has none) */
   prerenderedIds?: string[];
   includeFrontline: boolean;
+  /** Build time; the first client render uses it so hydration matches, then switches to the real clock. */
+  renderedAt?: number;
   /** House or direct creatives from config/ads.yaml (empty = no list ads). */
   ads?: { id?: string; eyebrow?: string; sponsor?: string; headline: string; body?: string; cta?: string; url: string }[];
 }
@@ -53,7 +55,7 @@ function writeUrl(f: Filters) {
 }
 const isDefault = (f: Filters) => !f.q && !f.fn.length && !f.level.length && !f.type.length && !f.company.length && !f.tier && !f.workplace && !f.loc.length && !f.posted && !f.frontline && !f.radar && f.sort === 'newest';
 
-export default function JobBoard({ total, functions, levels, companies, newest, prerenderedIds, includeFrontline, ads = [] }: Props) {
+export default function JobBoard({ total, functions, levels, companies, newest, prerenderedIds, includeFrontline, renderedAt, ads = [] }: Props) {
   const [f, setF] = useState<Filters>(EMPTY);
   const [ready, setReady] = useState(false);
   const [loaded, setLoaded] = useState<Record<string, Row[]>>({});
@@ -61,7 +63,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
   const [limit, setLimit] = useState(PAGE);
   const [wantAll, setWantAll] = useState(false);
   const [lastVisit, setLastVisit] = useState<number | null>(null);
-  const [now, setNow] = useState(() => Date.now());
+  const [now, setNow] = useState(() => renderedAt ?? Date.now());
   const inflight = useRef(new Set<string>());
 
   const names = useMemo(() => Object.fromEntries(companies.map((c) => [c.slug, c.name])), [companies]);
@@ -250,7 +252,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
           <span className="rule-accent inline-block" aria-hidden="true" />
           <h3 className="text-[length:var(--t-h2)]">Nothing here yet</h3>
           <p className="max-w-md text-muted">New roles land every few hours. Try widening your filters, or tell us which company we're missing.</p>
-          <a href="/feedback?type=missing-company" className="link text-sm">Suggest a company →</a>
+          <a href="/feedback/?type=missing-company" className="link text-sm">Suggest a company →</a>
         </div>
       ) : (
         <ul className="divide-y divide-hairline border-y border-hairline">

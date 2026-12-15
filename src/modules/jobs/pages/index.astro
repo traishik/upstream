@@ -20,7 +20,7 @@ const stale = Date.now() - new Date(m.generatedAt).getTime() > 24 * 36e5;
     </p>
     <p class="meta mt-4" data-refreshed={m.generatedAt}>Refreshed {timeAgo(new Date(m.generatedAt).getTime())}{stale && <span class="ml-3 text-accent">· Data may be stale</span>}</p>
     <div class="mt-12">
-      <JobBoard client:load total={m.total} functions={m.functions} levels={m.levels} companies={companies} newest={m.newest} includeFrontline={m.includeFrontline} ads={ads} />
+      <JobBoard client:load total={m.total} functions={m.functions} levels={m.levels} companies={companies} newest={m.newest} includeFrontline={m.includeFrontline} renderedAt={Date.now()} ads={ads} />
     </div>
   </section>
 </Base>

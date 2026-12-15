@@ -29,7 +29,7 @@ const radarShare = c.dated && c.dated >= 10 ? Math.round(((c.longOpen ?? 0) / c.
 ---
 <Base title={`${c.name} careers`} description={c.mode === 'link-only' ? `${c.name} roles: straight to their official careers page.` : `${c.count} live roles at ${c.name}, straight from their official careers page.`}>
   <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
-    <a href="/companies" class="meta hover:text-ink">← All companies</a>
+    <a href="/companies/" class="meta hover:text-ink">← All companies</a>
     <div class="mt-8 flex flex-wrap items-center gap-6">
       <CompanyMark name={c.name} logo={c.logo} size="lg" />
       <div>
@@ -59,7 +59,7 @@ const radarShare = c.dated && c.dated >= 10 ? Math.round(((c.longOpen ?? 0) / c.
         </ul>
         {c.count > rows.length && (
           <div class="mt-8 flex justify-center">
-            <a href={`/jobs?company=${c.slug}`} class="inline-flex h-12 items-center rounded-full border border-hairline-strong px-8 text-sm transition-colors duration-200 hover:border-accent">
+            <a href={`/jobs/?company=${c.slug}`} class="inline-flex h-12 items-center rounded-full border border-hairline-strong px-8 text-sm transition-colors duration-200 hover:border-accent">
               See all {c.count.toLocaleString()} {c.name} roles →
             </a>
           </div>

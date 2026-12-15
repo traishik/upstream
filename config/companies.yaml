@@ -59,7 +59,7 @@ companies:
   - { name: GE Vernova, slug: ge-vernova, tier: A, careersUrl: "https://careers.gevernova.com/", mode: fetch, source: workday, host: gevernova.wd5.myworkdayjobs.com, tenant: gevernova, site: Vernova_ExternalSite, proofUrl: "https://careers.gevernova.com/", proof: confirmed, enabled: true }
   - { name: KLA, slug: kla, tier: A, careersUrl: "https://www.kla.com/careers", mode: fetch, source: workday, host: kla.wd1.myworkdayjobs.com, tenant: kla, site: Search, proof: pending, enabled: true }
   - { name: RTX, slug: rtx, tier: A, careersUrl: "https://careers.rtx.com/global/en", mode: fetch, source: workday, host: globalhr.wd5.myworkdayjobs.com, tenant: globalhr, site: REC_RTX_Ext_Gateway, proof: pending, enabled: true }
-  - { name: Linde, slug: linde, tier: A, careersUrl: "https://www.linde.com/careers", mode: link-only, enabled: true, notes: "Workday site ID unresolved" }
+  - { name: Linde, slug: linde, tier: A, careersUrl: "https://www.lindecareers.com/en/", mode: link-only, enabled: true, notes: "Workday site ID unresolved" }
   - { name: Wells Fargo, slug: wells-fargo, tier: A, careersUrl: "https://www.wellsfargojobs.com/", mode: fetch, source: workday, host: wf.wd1.myworkdayjobs.com, tenant: wf, site: WellsFargoJobs, proof: pending, enabled: true }
   - { name: Qualcomm, slug: qualcomm, tier: A, careersUrl: "https://careers.qualcomm.com/careers", mode: link-only, enabled: true, notes: "Eightfold robots: Disallow /" }
   - { name: Citigroup, slug: citigroup, tier: A, careersUrl: "https://jobs.citi.com/", mode: fetch, source: workday, host: citi.wd5.myworkdayjobs.com, tenant: citi, site: "2", proofUrl: "https://jobs.citi.com/", proof: confirmed, enabled: true }

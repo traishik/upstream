@@ -24,7 +24,7 @@ export default function DetailLoader({ names, functionLabels, ad }: { names: Rec
         <span className="rule-accent inline-block" aria-hidden="true" />
         <h1 className="text-[length:var(--t-h2)]">This role has closed</h1>
         <p className="max-w-md text-muted">It's no longer on the company's careers page, so we've taken it down. That's how we keep this list honest. There's plenty more where it came from.</p>
-        <a href="/jobs" className="link text-sm">Browse live roles →</a>
+        <a href="/jobs/" className="link text-sm">Browse live roles →</a>
       </div>
     );
   }

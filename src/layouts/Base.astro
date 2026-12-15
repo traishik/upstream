@@ -72,18 +72,18 @@ const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'k
         <nav aria-label="Primary" class="flex items-center gap-4 sm:gap-8">
           <ul class="hidden items-center gap-6 text-sm text-muted md:flex lg:gap-8">
             {nav.map((m) => (
-              <li><a href={`/${m.id}`} class="transition-colors duration-200 hover:text-ink" aria-current={Astro.url.pathname.startsWith(`/${m.id}`) ? "page" : undefined}>{m.navLabel}</a></li>
+              <li><a href={`/${m.id}/`} class="transition-colors duration-200 hover:text-ink" aria-current={Astro.url.pathname.startsWith(`/${m.id}`) ? "page" : undefined}>{m.navLabel}</a></li>
             ))}
-            {isEnabled('jobs') && <li><a href="/saved" class="transition-colors duration-200 hover:text-ink">Saved</a></li>}
-            {site.accountsInNav && <li><a href="/signin" data-account-link class="transition-colors duration-200 hover:text-ink">Sign in</a></li>}
+            {isEnabled('jobs') && <li><a href="/saved/" class="transition-colors duration-200 hover:text-ink">Saved</a></li>}
+            {site.accountsInNav && <li><a href="/signin/" data-account-link class="transition-colors duration-200 hover:text-ink">Sign in</a></li>}
           </ul>
           <ThemeToggle />
           <details class="relative md:hidden">
             <summary class="meta flex h-8 cursor-pointer list-none items-center rounded-full border border-hairline px-3">Menu</summary>
             <ul class="absolute right-0 z-20 mt-2 w-48 rounded-[var(--radius)] border border-hairline bg-surface p-2 text-sm shadow-sm">
-              {nav.map((m) => <li><a href={`/${m.id}`} class="block rounded-[var(--radius)] px-3 py-2 hover:bg-surface-2">{m.navLabel}</a></li>)}
-              {isEnabled('jobs') && <li><a href="/saved" class="block rounded-[var(--radius)] px-3 py-2 hover:bg-surface-2">Saved</a></li>}
-              {site.accountsInNav && <li><a href="/signin" data-account-link class="block rounded-[var(--radius)] px-3 py-2 hover:bg-surface-2">Sign in</a></li>}
+              {nav.map((m) => <li><a href={`/${m.id}/`} class="block rounded-[var(--radius)] px-3 py-2 hover:bg-surface-2">{m.navLabel}</a></li>)}
+              {isEnabled('jobs') && <li><a href="/saved/" class="block rounded-[var(--radius)] px-3 py-2 hover:bg-surface-2">Saved</a></li>}
+              {site.accountsInNav && <li><a href="/signin/" data-account-link class="block rounded-[var(--radius)] px-3 py-2 hover:bg-surface-2">Sign in</a></li>}
             </ul>
           </details>
         </nav>
@@ -92,7 +92,7 @@ const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'k
     {site.accountsInNav && (
       <script is:inline>
         // Signed-in browsers carry a harmless up_in=1 hint cookie (the session itself is HttpOnly).
-        if (/(?:^|; )up_in=1/.test(document.cookie)) for (const a of document.querySelectorAll('[data-account-link]')) { a.textContent = 'Account'; a.setAttribute('href', '/account'); }
+        if (/(?:^|; )up_in=1/.test(document.cookie)) for (const a of document.querySelectorAll('[data-account-link]')) { a.textContent = 'Account'; a.setAttribute('href', '/account/'); }
       </script>
     )}
     <main id="main" class="flex-1">
@@ -105,15 +105,24 @@ const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION || 'k
           <p class="meta !text-[0.625rem]">Data refreshed {refreshed}</p>
         </div>
         <ul class="flex flex-wrap gap-x-6 gap-y-2">
-          {isEnabled('about') && <li><a class="hover:text-ink" href="/about">About</a></li>}
-          {isEnabled('feedback') && <li><a class="hover:text-ink" href="/feedback">Feedback</a></li>}
-          {isEnabled('ads') && <li><a class="hover:text-ink" href="/advertise">Advertise</a></li>}
-          <li><a class="hover:text-ink" href="/privacy">Privacy</a></li>
-          <li><a class="hover:text-ink" href="/feedback?type=other&topic=removal">Companies: request a correction or removal</a></li>
-          <li><a class="hover:text-ink" href="/feedback">Got an idea? We read every note.</a></li>
+          {isEnabled('about') && <li><a class="hover:text-ink" href="/about/">About</a></li>}
+          {isEnabled('feedback') && <li><a class="hover:text-ink" href="/feedback/">Feedback</a></li>}
+          {isEnabled('ads') && <li><a class="hover:text-ink" href="/advertise/">Advertise</a></li>}
+          <li><a class="hover:text-ink" href="/privacy/">Privacy</a></li>
+          <li><a class="hover:text-ink" href="/feedback/?type=other&topic=removal">Companies: request a correction or removal</a></li>
+          <li><a class="hover:text-ink" href="/feedback/">Got an idea? We read every note.</a></li>
         </ul>
       </div>
     </footer>
     <Analytics />
+      <script is:inline>
+      // "Refreshed 2h ago" is baked in at build time; keep it true for the visitor's clock.
+      for (const el of document.querySelectorAll('[data-refreshed]')) {
+        const t = Date.parse(el.getAttribute('data-refreshed') || ''); if (!t) continue;
+        const m = Math.max(0, Math.round((Date.now() - t) / 60000));
+        const ago = m < 2 ? 'just now' : m < 60 ? `${m}m ago` : m < 48 * 60 ? `${Math.round(m / 60)}h ago` : `${Math.round(m / 1440)}d ago`;
+        const first = el.firstChild; if (first && first.nodeType === 3) first.textContent = `Refreshed ${ago}`;
+      }
+    </script>
   </body>
 </html>

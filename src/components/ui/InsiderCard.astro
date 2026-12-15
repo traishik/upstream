@@ -44,6 +44,6 @@ const who = [p.name ?? 'Anonymous', p.role, p.tenure].filter(Boolean).join(' · 
   )}
   <footer class="meta flex items-center gap-4 !text-[0.625rem]">
     <span>Shared {p.sharedAgo}</span>
-    <a href={`/feedback?type=other&report=${p.id}`} class="hover:text-ink">{copy.insiders.report}</a>
+    <a href={`/feedback/?type=other&report=${p.id}`} class="hover:text-ink">{copy.insiders.report}</a>
   </footer>
 </article>

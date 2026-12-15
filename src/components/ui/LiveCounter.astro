@@ -1,6 +1,6 @@
 ---
-interface Props { live: number; newToday: number; refreshedAgo: string; stale?: boolean }
-const { live, newToday, refreshedAgo, stale = false } = Astro.props;
+interface Props { live: number; newToday: number; refreshedAgo: string; refreshedAt?: string; stale?: boolean }
+const { live, newToday, refreshedAgo, refreshedAt, stale = false } = Astro.props;
 const fmt = new Intl.NumberFormat('en-US');
 ---
 <p class="meta flex flex-wrap items-center gap-x-4 gap-y-2 text-ink" aria-live="polite">
@@ -14,7 +14,7 @@ const fmt = new Intl.NumberFormat('en-US');
   <span class="text-hairline-strong" aria-hidden="true">/</span>
   <span>{fmt.format(newToday)} new today</span>
   <span class="text-hairline-strong" aria-hidden="true">/</span>
-  <span class="text-muted">Refreshed {refreshedAgo}</span>
+  <span class="text-muted" data-refreshed={refreshedAt}>Refreshed {refreshedAgo}</span>
 </p>
 {stale && <p class="meta mt-2 text-accent">Data may be stale</p>}
 <style>

@@ -12,8 +12,9 @@ interface Props {
   live: number;
   newToday: number;
   refreshedAgo: string;
+  refreshedAt?: string;
 }
-const { headline = copy.hero.headlines[0], live, newToday, refreshedAgo } = Astro.props;
+const { headline = copy.hero.headlines[0], live, newToday, refreshedAgo, refreshedAt } = Astro.props;
 ---
 <section class="hero relative isolate overflow-hidden">
   <div class="first-light pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
@@ -25,15 +26,15 @@ const { headline = copy.hero.headlines[0], live, newToday, refreshedAgo } = Astr
     <h1 class="reveal max-w-4xl text-[length:var(--t-display)]" style="--d: 80ms">{headline}</h1>
     <p class="reveal mt-8 max-w-2xl text-[length:var(--t-body-lg)] leading-8 text-muted" style="--d: 160ms">{copy.hero.sub}</p>
     <div class="reveal mt-12 flex flex-wrap items-center gap-4" style="--d: 240ms">
-      <a href="/jobs" class="inline-flex h-12 items-center gap-2 rounded-full bg-accent-fill px-8 text-sm font-medium text-on-accent transition-colors duration-200 hover:bg-accent-fill-strong">
+      <a href="/jobs/" class="inline-flex h-12 items-center gap-2 rounded-full bg-accent-fill px-8 text-sm font-medium text-on-accent transition-colors duration-200 hover:bg-accent-fill-strong">
         {copy.hero.primaryCta} <span aria-hidden="true">→</span>
       </a>
-      <a href="/about#how-we-verify" class="inline-flex h-12 items-center rounded-full border border-hairline-strong px-6 text-sm transition-colors duration-200 hover:border-accent">
+      <a href="/about/#how-we-verify" class="inline-flex h-12 items-center rounded-full border border-hairline-strong px-6 text-sm transition-colors duration-200 hover:border-accent">
         {copy.hero.secondaryCta}
       </a>
     </div>
     <div class="reveal mt-16" style="--d: 320ms">
-      <LiveCounter live={live} newToday={newToday} refreshedAgo={refreshedAgo} />
+      <LiveCounter live={live} newToday={newToday} refreshedAgo={refreshedAgo} refreshedAt={refreshedAt} />
       <Encouragement />
     </div>
   </div>

@@ -19,7 +19,7 @@ const AdsWidget = widgetFor('ads');
 const lowerWidgets = modules.filter((x) => !['ads', 'jobs', 'companies'].includes(x.id)).sort((a, b) => (a.navOrder ?? 99) - (b.navOrder ?? 99)).map((x) => widgetFor(x.id)).filter(Boolean);
 ---
 <Base>
-  <Hero live={m.total} newToday={m.newToday} refreshedAgo={timeAgo(new Date(m.generatedAt).getTime())} />
+  <Hero live={m.total} newToday={m.newToday} refreshedAgo={timeAgo(new Date(m.generatedAt).getTime())} refreshedAt={m.generatedAt} />
 
   {AdsWidget && <AdsWidget />}
 
@@ -40,7 +40,7 @@ const lowerWidgets = modules.filter((x) => !['ads', 'jobs', 'companies'].include
     <p class="meta">By function</p>
     <ul class="mt-6 flex flex-wrap gap-2">
       {fns.map((f) => (
-        <li><a href={`/jobs?function=${f.id}`} class="inline-flex h-10 items-center gap-2 rounded-full border border-hairline px-4 text-sm text-muted transition-colors duration-200 hover:border-accent hover:text-ink">{f.label} <span class="font-mono text-xs">{f.count.toLocaleString()}</span></a></li>
+        <li><a href={`/jobs/?function=${f.id}`} class="inline-flex h-10 items-center gap-2 rounded-full border border-hairline px-4 text-sm text-muted transition-colors duration-200 hover:border-accent hover:text-ink">{f.label} <span class="font-mono text-xs">{f.count.toLocaleString()}</span></a></li>
       ))}
     </ul>
   </section>
@@ -54,7 +54,7 @@ const lowerWidgets = modules.filter((x) => !['ads', 'jobs', 'companies'].include
             <li><a href={`/companies/${c.slug}/`} class="flex flex-col items-center gap-3 text-center text-xs text-muted hover:text-ink"><CompanyMark name={c.name} logo={c.logo} />{c.name}</a></li>
           ))}
         </ul>
-        <a href="/companies" class="link mt-8 inline-block text-sm">All {m.companies.length} companies →</a>
+        <a href="/companies/" class="link mt-8 inline-block text-sm">All {m.companies.length} companies →</a>
       </div>
     </section>
   )}
@@ -62,7 +62,7 @@ const lowerWidgets = modules.filter((x) => !['ads', 'jobs', 'companies'].include
   <section class="mx-auto max-w-6xl px-4 py-24 sm:px-8">
     <div class="flex items-end justify-between gap-4">
       <h2 class="text-[length:var(--t-h2)]">Newest roles</h2>
-      <a href="/jobs" class="link text-sm">See all {m.total.toLocaleString()} →</a>
+      <a href="/jobs/" class="link text-sm">See all {m.total.toLocaleString()} →</a>
     </div>
     <ul class="mt-8 divide-y divide-hairline border-y border-hairline">
       {m.newest.slice(0, 8).map((r) => <JobRowView row={r} companyName={names[r.c] ?? r.c} prerendered={pre} />)}

@@ -63,13 +63,13 @@ export default function SavedList({ names }: { names: Record<string, string> }) 
         <span className="rule-accent inline-block" aria-hidden="true" />
         <h2 className="text-[length:var(--t-h2)]">No saved roles yet</h2>
         <p className="max-w-md text-muted">{mode === 'account' ? 'Tap “Save role” on any job to keep it here, on every device you sign in on.' : 'Tap “Save role” on any job to keep it here. It stays on this device only.'}</p>
-        <a href="/jobs" className="link text-sm">Browse live roles →</a>
+        <a href="/jobs/" className="link text-sm">Browse live roles →</a>
       </div>
     );
   }
   return (
     <>
-    {mode === 'account' && <p className="meta mb-6">Signed in as {email} · <a href="/account" className="link">Account</a></p>}
+    {mode === 'account' && <p className="meta mb-6">Signed in as {email} · <a href="/account/" className="link">Account</a></p>}
     <ul className="divide-y divide-hairline border-y border-hairline">
       {items.map((s) => (
         <li key={s.id} className="flex items-center gap-4 px-4 py-6 sm:px-6">

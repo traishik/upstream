@@ -10,7 +10,7 @@ export default function Unsubscribe() {
     const r = await fetch(`/api/unsubscribe?t=${encodeURIComponent(t)}`, { method: 'POST' }).then((x) => x.json()).catch(() => ({ ok: false }));
     setState(r.ok ? 'done' : 'error');
   };
-  if (state === 'done') return <p className="text-lg" aria-live="polite">You’re unsubscribed. No more weekly emails. You can switch them back on from your <a href="/account" className="link">account</a>.</p>;
+  if (state === 'done') return <p className="text-lg" aria-live="polite">You’re unsubscribed. No more weekly emails. You can switch them back on from your <a href="/account/" className="link">account</a>.</p>;
   return (
     <div className="flex flex-col items-start gap-4">
       <p className="text-muted">Stop the weekly pick of new roles? Your account and saved roles stay as they are.</p>

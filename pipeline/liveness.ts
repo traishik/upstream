@@ -1,3 +1,4 @@
+import { ripplingDetailUrl } from './fetchers/others.ts';
 /**
  * Apply-link verification.
  *  1. Primary check (in run.ts): the job is in the company's most recent successful feed.
@@ -53,11 +54,11 @@ async function apiCheck(http: Http, company: Company, job: Job, sourceId: string
         return d.items?.length ? { status: 'live', method: 'api' } : { status: 'dead', method: 'api', reason: 'requisition gone' };
       }
       case 'rippling': {
-        await http.json<any>(`https://ats.rippling.com/api/v2/board/${company.board}/jobs/${sourceId}`);
+        await http.json<any>(ripplingDetailUrl(company.board!, sourceId));
         return { status: 'live', method: 'api' };
       }
       case 'lever': {
-        await http.json<any>(`https://api.lever.co/v0/postings//`);
+        await http.json<any>(`https://api.lever.co/v0/postings/${company.board}/${sourceId}`);
         return { status: 'live', method: 'api' };
       }
       case 'greenhouse': {

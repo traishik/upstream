@@ -28,11 +28,14 @@ const detailAd = adChoice?.creative ?? null;
 <Base title={pageTitle} description={plain.slice(0, 155) || `${job.title} at ${companyName}`}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <section class="mx-auto max-w-6xl px-4 pb-24 pt-12 sm:px-8">
-    <a href="/jobs" class="meta hover:text-ink">← All roles</a>
+    <a href="/jobs/" class="meta hover:text-ink">← All roles</a>
     <div class="mt-8">
+      {/* Keep Cloudflare from rewriting emails in descriptions into /cdn-cgi/l/email-protection links (404s for crawlers). */}
+      <Fragment set:html="<!--email_off-->" />
       <JobDetail job={job} companyName={companyName} functionLabel={functionLabel} interactive={false} ad={detailAd}>
         <SaveIsland slot="saveSlot" client:idle id={job.id} title={job.title} company={job.company} />
       </JobDetail>
+      <Fragment set:html="<!--/email_off-->" />
     </div>
   </section>
 </Base>

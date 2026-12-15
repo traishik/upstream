@@ -31,8 +31,8 @@ const m = loadManifest();
           <li>Nothing that charges job seekers or promises “guaranteed interviews.”</li>
           <li>Reserved space, so pages never jump when an ad loads.</li>
         </ul>
-        <p class="mt-8 text-sm text-muted">{m.total > 0 ? `${m.total.toLocaleString()} live roles from ${m.companies.length} companies today.` : ''}</p>
-        <a href="/feedback?type=other&topic=advertising" class="mt-8 inline-flex h-12 items-center rounded-full bg-accent-fill px-8 text-sm font-medium text-on-accent transition-colors duration-200 hover:bg-accent-fill-strong">Start a conversation →</a>
+        <p class="mt-8 text-sm text-muted">{m.total > 0 ? `${m.total.toLocaleString()} live roles from ${m.companies.filter((c) => c.mode === 'fetch' && c.count > 0).length} companies today.` : ''}</p>
+        <a href="/feedback/?type=other&topic=advertising" class="mt-8 inline-flex h-12 items-center rounded-full bg-accent-fill px-8 text-sm font-medium text-on-accent transition-colors duration-200 hover:bg-accent-fill-strong">Start a conversation →</a>
       </div>
       <div>
         <p class="meta mb-3">How a sponsorship looks</p>

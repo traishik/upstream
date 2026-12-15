@@ -106,7 +106,7 @@ export const rippling: Fetcher = {
     const todo = jobs.filter((j) => !haveDescription.has(j.sourceId)).slice(0, detailBudget);
     await pool(todo, 1, async (j) => {
       try {
-        const d = await http.json<any>(`https://ats.rippling.com/api/v2/board/${company.board}/jobs/${j.sourceId}`);
+        const d = await http.json<any>(ripplingDetailUrl(company.board!, j.sourceId));
         const desc = d.description;
         j.descriptionHtml = typeof desc === 'string' ? desc : desc && typeof desc === 'object' ? Object.values(desc).filter((v) => typeof v === 'string').join('') : undefined;
         j.employmentType = d.employmentType?.label ?? d.employmentType?.id ?? j.employmentType;
@@ -120,6 +120,9 @@ export const rippling: Fetcher = {
     return todo.length;
   },
 };
+
+/** Rippling's job-detail API (moved from ats.rippling.com/api/v2/… in Dec 2026; that path now 404s). */
+export const ripplingDetailUrl = (board: string, id: string) => `https://api.rippling.com/platform/api/ats/v1/board/${board}/jobs/${id}`;
 
 /** jobs.apple.com: server-rendered pages carry their data as JSON (window.__staticRouterHydrationData). */
 function hydration(html: string): any | null {

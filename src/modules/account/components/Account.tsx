@@ -65,7 +65,7 @@ export default function Account({ functions, levels, workplace, companies, locat
 
       <section className="flex flex-col gap-4 border-t border-hairline pt-8">
         <div className="flex flex-wrap gap-6 text-sm">
-          <a href="/saved" className="link">Saved roles →</a>
+          <a href="/saved/" className="link">Saved roles →</a>
           <button type="button" className="link" onClick={async () => { await signOut(); location.replace('/'); }}>Sign out</button>
         </div>
         {!confirmDelete ? (
