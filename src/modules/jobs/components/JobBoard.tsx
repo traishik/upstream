@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import JobRowView from './JobRowView';
-import { EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, freshness, minToMs, postedOrSeen, cityOf, rowListedAt, sortFreshest, type CompanyInfo, type Facet, type Row } from '@/lib/jobs';
+import { SPONSOR_MIN, EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, freshness, minToMs, postedOrSeen, cityOf, rowListedAt, sortFreshest, type CompanyInfo, type Facet, type Row } from '@/lib/jobs';
 import MultiSelect from './MultiSelect';
 
 /**
@@ -13,7 +13,7 @@ interface Props {
   total: number;
   functions: Facet[];
   levels: Facet[];
-  companies: Pick<CompanyInfo, 'slug' | 'name' | 'tier' | 'mode' | 'count'>[];
+  companies: Pick<CompanyInfo, 'slug' | 'name' | 'tier' | 'mode' | 'count' | 'h1b'>[];
   newest: Row[];
   /** ids that actually have a pre-rendered /jobs/<id>/ page (a role without a stored description has none) */
   prerenderedIds?: string[];
@@ -27,9 +27,9 @@ interface Props {
 type Filters = {
   q: string; fn: string[]; level: string[]; type: string[]; company: string[]; tier: string; workplace: string;
   loc: string[]; posted: string; sort: 'newest' | 'company'; frontline: '' | 'only' | 'hide';
-  radar: '' | 'hide-long' | 'fresh';
+  radar: '' | 'hide-long' | 'fresh'; visa: boolean;
 };
-const EMPTY: Filters = { q: '', fn: [], level: [], type: [], company: [], tier: '', workplace: '', loc: [], posted: '', sort: 'newest', frontline: '', radar: '' };
+const EMPTY: Filters = { q: '', fn: [], level: [], type: [], company: [], tier: '', workplace: '', loc: [], posted: '', sort: 'newest', frontline: '', radar: '', visa: false };
 const PAGE = 48;
 const AD_EVERY = 12;
 
@@ -40,7 +40,7 @@ function readUrl(): Filters {
     q: p.get('q') ?? '', fn: csv('function'), level: csv('level'), type: csv('type'), company: csv('company'),
     tier: p.get('tier') ?? '', workplace: p.get('workplace') ?? '', loc: csv('loc'), posted: p.get('posted') ?? '',
     sort: p.get('sort') === 'company' ? 'company' : 'newest', frontline: (p.get('frontline') as Filters['frontline']) ?? '',
-    radar: (p.get('radar') as Filters['radar']) ?? '',
+    radar: (p.get('radar') as Filters['radar']) ?? '', visa: p.get('visa') === '1',
   };
 }
 function writeUrl(f: Filters) {
@@ -49,11 +49,12 @@ function writeUrl(f: Filters) {
   if (f.fn.length) p.set('function', f.fn.join(','));
   for (const k of ['level', 'type', 'company', 'loc'] as const) if (f[k].length) p.set(k, f[k].join(','));
   for (const k of ['tier', 'workplace', 'posted', 'frontline', 'radar'] as const) if (f[k]) p.set(k, f[k]);
+  if (f.visa) p.set('visa', '1');
   if (f.sort !== 'newest') p.set('sort', f.sort);
   const qs = p.toString().replace(/%2C/g, ',');
   history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
 }
-const isDefault = (f: Filters) => !f.q && !f.fn.length && !f.level.length && !f.type.length && !f.company.length && !f.tier && !f.workplace && !f.loc.length && !f.posted && !f.frontline && !f.radar && f.sort === 'newest';
+const isDefault = (f: Filters) => !f.q && !f.fn.length && !f.level.length && !f.type.length && !f.company.length && !f.tier && !f.workplace && !f.loc.length && !f.posted && !f.frontline && !f.radar && !f.visa && f.sort === 'newest';
 
 export default function JobBoard({ total, functions, levels, companies, newest, prerenderedIds, includeFrontline, renderedAt, ads = [] }: Props) {
   const [f, setF] = useState<Filters>(EMPTY);
@@ -68,6 +69,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
 
   const names = useMemo(() => Object.fromEntries(companies.map((c) => [c.slug, c.name])), [companies]);
   const tiers = useMemo(() => Object.fromEntries(companies.map((c) => [c.slug, c.tier])), [companies]);
+  const h1b = useMemo(() => Object.fromEntries(companies.map((c) => [c.slug, c.h1b ?? 0])), [companies]);
   // Without a list, every row links to /jobs/<id>/: pre-built pages load directly, older roles redirect to /jobs/view/ (functions/jobs).
   const prerendered = useMemo(() => (prerenderedIds ? new Set(prerenderedIds) : undefined), [prerenderedIds]);
 
@@ -149,6 +151,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
       if (f.type.length && !f.type.includes(r.e)) return false;
       if (f.company.length && !f.company.includes(r.c)) return false;
       if (f.tier && tiers[r.c] !== f.tier) return false;
+      if (f.visa && (h1b[r.c] ?? 0) < SPONSOR_MIN) return false;
       if (f.workplace && r.w !== f.workplace) return false;
       if (f.frontline === 'only' && !r.fl) return false;
       if (f.frontline === 'hide' && r.fl) return false;
@@ -167,7 +170,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
     });
     if (f.sort === 'company') return out.sort((a, b) => (names[a.c] ?? '').localeCompare(names[b.c] ?? '') || postedOrSeen(b) - postedOrSeen(a));
     return sortFreshest(out, (r) => r.c, rowListedAt, now);
-  }, [source, f, names, tiers, now]);
+  }, [source, f, names, tiers, h1b, now]);
 
   // Location choices: city names from the roles loaded so far, most common first ("Seattle, WA" and "Seattle, Washington" → Seattle).
   const locOptions = useMemo(() => {
@@ -197,6 +200,11 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
           <span className="sr-only">Search roles</span>
           <input type="search" value={f.q} onChange={(e) => set({ q: e.target.value })} placeholder="Search title, company or city" className={`${field} h-14 pl-12 text-base`} />
           <svg aria-hidden="true" viewBox="0 0 24 24" className="pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted" fill="none" stroke="currentColor" strokeWidth="1.25"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+        </label>
+
+        <label className="flex w-fit cursor-pointer items-center gap-3 rounded-full border border-hairline px-4 py-2 text-sm hover:border-hairline-strong">
+          <input type="checkbox" checked={f.visa} onChange={(e) => set({ visa: e.target.checked })} className="size-4 accent-[var(--color-accent)]" />
+          <span><span className="text-ink">Only companies that sponsor H-1B visas</span> <span className="text-muted">· based on last year's Department of Labor filings</span></span>
         </label>
 
         <fieldset>
@@ -241,6 +249,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
           {(['level', 'type', 'company', 'loc'] as const).flatMap((k) => f[k].map((v) => (
             <button key={`${k}:${v}`} onClick={() => set({ [k]: f[k].filter((x) => x !== v) })} className="meta rounded-full border border-hairline px-3 py-1 hover:border-accent" aria-label={`Remove ${label(k, v)}`}>{label(k, v)} ×</button>
           )))}
+          {f.visa && <button onClick={() => set({ visa: false })} className="meta rounded-full border border-hairline px-3 py-1 hover:border-accent">Sponsors H-1B ×</button>}
           {!isDefault(f) && <button onClick={() => setF(EMPTY)} className="meta link">Clear all</button>}
         </div>
       </div>
@@ -257,7 +266,7 @@ export default function JobBoard({ total, functions, levels, companies, newest, 
       ) : (
         <ul className="divide-y divide-hairline border-y border-hairline">
           {shown.flatMap((r, idx) => {
-            const row = <JobRowView key={r.i} row={r} companyName={names[r.c] ?? r.c} isNew={lastVisit !== null && minToMs(r.fs) > lastVisit} prerendered={prerendered} now={now} />;
+            const row = <JobRowView key={r.i} row={r} companyName={names[r.c] ?? r.c} isNew={lastVisit !== null && minToMs(r.fs) > lastVisit} prerendered={prerendered} now={now} h1b={h1b[r.c]} />;
             if (ads.length && idx > 0 && idx % AD_EVERY === 0) {
               const ad = ads[(idx / AD_EVERY - 1) % ads.length];
               const ext = /^https?:/.test(ad.url);

@@ -10,6 +10,30 @@ export interface Env {
   TURNSTILE_SECRET: string;
   /** Optional Workers rate-limiting binding. Without it, use the free WAF rate-limit rule (README). */
   RATE_LIMITER?: { limit(o: { key: string }): Promise<{ success: boolean }> };
+  /** Owner alerts for new feedback and Inside Track notes (optional; silently skipped when unset). */
+  RESEND_API_KEY?: string;
+  EMAIL_FROM?: string;
+  OWNER_EMAIL?: string;
+}
+
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+/**
+ * Emails the owner about a new submission so nothing waits unseen in the database.
+ * Best effort: never blocks or fails the visitor's request (run it with waitUntil).
+ */
+export async function notifyOwner(env: Env, subject: string, fields: [string, string | null | undefined][], action: string): Promise<void> {
+  if (!env.RESEND_API_KEY || !env.EMAIL_FROM || !env.OWNER_EMAIL) return;
+  const rows = fields.filter(([, v]) => v);
+  const text = `${rows.map(([k, v]) => `${k}: ${v}`).join('\n\n')}\n\n${action}`;
+  const html = `<div style="font-family:system-ui,sans-serif;font-size:15px;line-height:1.5">${rows.map(([k, v]) => `<p><strong>${esc(k)}</strong><br>${esc(v!).replace(/\n/g, '<br>')}</p>`).join('')}<p style="color:#666">${esc(action)}</p></div>`;
+  try {
+    await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { authorization: `Bearer ${env.RESEND_API_KEY}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ from: env.EMAIL_FROM, to: [env.OWNER_EMAIL], subject: `[Upstream] ${subject}`, text, html }),
+    });
+  } catch { /* alerts are best effort */ }
 }
 
 export const json = (body: unknown, status = 200) =>

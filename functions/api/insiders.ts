@@ -5,7 +5,7 @@
  *  - no email addresses or phone numbers in anything that could be published
  *  - nothing is public until the owner approves it (scripts/admin.ts)
  */
-import { CONTACT_RE, EMAIL_RE, clean, id, rateLimited, readBody, reply, verifyTurnstile, type Env } from './_shared';
+import { notifyOwner, CONTACT_RE, EMAIL_RE, clean, id, rateLimited, readBody, reply, verifyTurnstile, type Env } from './_shared';
 
 type Allowlist = Record<string, { name: string; prefixes: string[] }>;
 const REFERRAL_DAYS = 90;
@@ -24,7 +24,7 @@ export function referralAllowed(url: string, prefixes: string[]): boolean {
   });
 }
 
-export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+export const onRequestPost: PagesFunction<Env> = async ({ request, env, waitUntil }) => {
   const back = '/insiders/share';
   let b: Record<string, string>;
   try { b = await readBody(request); } catch { return reply(request, false, back, { error: 'too-large' }, 413); }
@@ -62,6 +62,10 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
     `INSERT INTO insider_notes (id, created_at, company, name, role, tenure, tip, referral_url, referral_note, reply_email, renew_token, expires_at)
      VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12)`,
   ).bind(id(), now.toISOString(), company, name || null, role || null, tenure || null, tip || null, referralUrl || null, referralNote || null, replyEmail || null, id(), expires).run();
+
+  waitUntil(notifyOwner(env, `New Inside Track note: ${company}`,
+    [['Company', company], ['Name', name], ['Role', role], ['Tenure', tenure], ['Tip', tip], ['Referral link', referralUrl], ['Referral note', referralNote], ['Reply to', replyEmail]],
+    'Approve or reject: npm run admin -- insiders:pending, then insiders:approve <id> or insiders:reject <id>.'));
 
   return reply(request, true, back, { message: 'Thank you for paying it forward. We review every note, usually within a few days.' });
 };

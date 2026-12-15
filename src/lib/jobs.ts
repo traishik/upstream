@@ -4,7 +4,7 @@ export interface Row {
   i: string; c: string; t: string; f: string; l: string; e: string; w: string;
   loc: string[]; p?: number; fs: number; v: number; fl?: 1; s?: string;
 }
-export interface CompanyInfo { slug: string; name: string; tier: 'A' | 'B' | 'C' | 'D'; mode: 'fetch' | 'link-only'; careersUrl: string; logo?: string; count: number; dated?: number; longOpen?: number }
+export interface CompanyInfo { slug: string; name: string; tier: 'A' | 'B' | 'C' | 'D'; mode: 'fetch' | 'link-only'; careersUrl: string; logo?: string; count: number; dated?: number; longOpen?: number; h1b?: number }
 export interface Facet { id: string; label: string; count: number }
 export interface Manifest {
   generatedAt: string; total: number; newToday: number; includeFrontline: boolean; staleCompanies: string[];
@@ -146,3 +146,9 @@ export function cityOf(l: string): string {
   if (/remote/i.test(c)) return 'Remote';
   return c;
 }
+
+/** A company counts as a visa sponsor when it filed at least this many H-1B LCAs last year (config/h1b.yaml). */
+export const SPONSOR_MIN = 10;
+export const isSponsor = (c?: { h1b?: number }) => (c?.h1b ?? 0) >= SPONSOR_MIN;
+export const sponsorTitle = (n: number, year: number | string = new Date().getFullYear() - 1) =>
+  `Filed ${n >= 1000 ? `${(Math.floor(n / 100) / 10).toLocaleString()}k` : n.toLocaleString()} H-1B applications in ${year} (US Department of Labor data). Not every role is open to sponsorship; check the posting.`;

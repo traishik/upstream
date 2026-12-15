@@ -10,11 +10,12 @@ export function getStaticPaths() {
   const m = loadManifest();
   const names = Object.fromEntries(m.companies.map((c) => [c.slug, c.name]));
   const sites = Object.fromEntries(m.companies.map((c) => [c.slug, (c as { careersUrl?: string }).careersUrl]));
+  const h1b = Object.fromEntries(m.companies.map((c) => [c.slug, c.h1b]));
   const fnLabels = Object.fromEntries(m.functions.map((f) => [f.id, f.label]));
   return loadJobs(prebuiltIds(m))
-    .map((job) => ({ params: { id: job.id }, props: { job, company: { careersUrl: sites[job.company] }, companyName: names[job.company] ?? job.company, functionLabel: fnLabels[job.function] ?? job.function } }));
+    .map((job) => ({ params: { id: job.id }, props: { job, company: { careersUrl: sites[job.company] }, companyName: names[job.company] ?? job.company, functionLabel: fnLabels[job.function] ?? job.function, h1b: h1b[job.company] } }));
 }
-const { job, company, companyName, functionLabel } = Astro.props;
+const { job, company, companyName, functionLabel, h1b } = Astro.props;
 // Keep <title> under ~60 characters so Google shows it in full.
 const full = `${job.title} at ${companyName}`;
 const pageTitle = full.length <= 48 ? full : job.title.length <= 46 ? job.title : `${job.title.slice(0, 44).trimEnd()}…`;
@@ -32,7 +33,7 @@ const detailAd = adChoice?.creative ?? null;
     <div class="mt-8">
       {/* Keep Cloudflare from rewriting emails in descriptions into /cdn-cgi/l/email-protection links (404s for crawlers). */}
       <Fragment set:html="<!--email_off-->" />
-      <JobDetail job={job} companyName={companyName} functionLabel={functionLabel} interactive={false} ad={detailAd}>
+      <JobDetail job={job} companyName={companyName} functionLabel={functionLabel} interactive={false} ad={detailAd} h1b={h1b}>
         <SaveIsland slot="saveSlot" client:idle id={job.id} title={job.title} company={job.company} />
       </JobDetail>
       <Fragment set:html="<!--/email_off-->" />

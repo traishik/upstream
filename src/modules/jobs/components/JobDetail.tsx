@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, formatSalary, freshness, freshnessLabel, readSaved, timeAgo, writeSaved, type JobRecord } from '@/lib/jobs';
+import { SPONSOR_MIN, sponsorTitle, EMPLOYMENT, LEVEL_SHORT, RADAR, WORKPLACE, formatSalary, freshness, freshnessLabel, readSaved, timeAgo, writeSaved, type JobRecord } from '@/lib/jobs';
 import { Monogram } from './JobRowView';
 import { accountsOn, addSaved, getMe, listSaved, removeSaved, signinHref } from '@/lib/account';
 
@@ -58,8 +58,8 @@ export function SaveButton({ id, title, company }: { id: string; title: string; 
  */
 export interface DetailAd { id?: string; eyebrow?: string; sponsor?: string; headline: string; body?: string; cta?: string; url: string }
 
-export default function JobDetail({ job, companyName, functionLabel, now, interactive = true, saveSlot, ad }: {
-  job: JobRecord; companyName: string; functionLabel: string; now?: number; interactive?: boolean; saveSlot?: React.ReactNode;
+export default function JobDetail({ job, companyName, functionLabel, now, interactive = true, saveSlot, ad, h1b }: {
+  job: JobRecord; companyName: string; h1b?: number; functionLabel: string; now?: number; interactive?: boolean; saveSlot?: React.ReactNode;
   /** From config/ads.yaml; omitted when the ads module is off. Sidebar on desktop, below the description on mobile. */
   ad?: DetailAd | null;
 }) {
@@ -77,6 +77,7 @@ export default function JobDetail({ job, companyName, functionLabel, now, intera
         <h1 className="mt-6 text-[length:var(--t-h1)]">{job.title}</h1>
         <p className="mt-4 text-muted">{meta.join(' · ')}</p>
         <div className="mt-4 flex flex-wrap gap-2">
+          {(h1b ?? 0) >= SPONSOR_MIN && <a href="/visa-sponsors/" title={sponsorTitle(h1b!)} className="meta inline-flex h-6 items-center rounded-full border border-live/50 px-2.5 !text-[0.625rem] text-live">Sponsors H-1B</a>}
           <span className="meta inline-flex h-6 items-center rounded-full border border-hairline px-2.5 !text-[0.625rem]">{LEVEL_SHORT[job.level] ?? job.level}</span>
           <span className="meta inline-flex h-6 items-center rounded-full border border-hairline px-2.5 !text-[0.625rem]">{functionLabel}</span>
           {job.team && <span className="meta inline-flex h-6 items-center rounded-full border border-hairline px-2.5 !text-[0.625rem]">{job.team}</span>}

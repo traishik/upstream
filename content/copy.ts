@@ -16,9 +16,10 @@ export const copy = {
   },
   trust: ['Straight from career pages', 'Verified live every few hours', 'Built by a job seeker, for job seekers'],
   entryPaths: [
-    { label: 'Students & New Grads', hint: 'Internships, new grad and early-career roles', href: '/jobs?level=internship,new-grad' },
-    { label: 'Experienced', hint: 'Mid, senior, staff and principal roles', href: '/jobs?level=mid,senior,staff' },
-    { label: 'Leadership', hint: 'Managers, directors, VPs and executives', href: '/jobs?level=manager,senior-manager,director,vp' },
+    { label: 'Students & New Grads', hint: 'Internships, new grad and early-career roles', href: '/jobs/?level=internship,new-grad' },
+    { label: 'Experienced', hint: 'Mid, senior, staff and principal roles', href: '/jobs/?level=mid,senior,staff' },
+    { label: 'Leadership', hint: 'Managers, directors, VPs and executives', href: '/jobs/?level=manager,senior-manager,director,vp' },
+    { label: 'Need a visa?', hint: 'Roles at companies that sponsor H-1B, by job family', href: '/visa-sponsors/' },
   ],
   encouragement: [
     'One great application beats a hundred rushed ones.',

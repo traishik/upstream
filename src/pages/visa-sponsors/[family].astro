@@ -1,0 +1,47 @@
+---
+// One page per job family: the newest live roles at H-1B sponsors (e.g. /visa-sponsors/software-engineering/).
+import Base from '@/layouts/Base.astro';
+import JobRowView from '@/modules/jobs/components/JobRowView.tsx';
+import { loadAllRows, loadH1b, loadManifest, prerenderedIds } from '@/lib/manifest';
+import { isSponsor, rowListedAt, type Row } from '@/lib/jobs';
+
+export function getStaticPaths() {
+  const m = loadManifest();
+  const sponsors = new Map(m.companies.filter((c) => isSponsor(c) && c.mode === 'fetch').map((c) => [c.slug, c]));
+  const byFn = new Map<string, Row[]>();
+  for (const r of loadAllRows()) if (sponsors.has(r.c)) (byFn.get(r.f) ?? byFn.set(r.f, []).get(r.f)!).push(r);
+  const pre = prerenderedIds(m);
+  return m.functions.filter((f) => f.id !== 'other' && (byFn.get(f.id)?.length ?? 0) >= 20).map((f) => {
+    const all = byFn.get(f.id)!;
+    const perCo = new Map<string, number>();
+    for (const r of all) perCo.set(r.c, (perCo.get(r.c) ?? 0) + 1);
+    const top = [...perCo].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([slug, n]) => ({ ...sponsors.get(slug)!, n }));
+    return { params: { family: f.id }, props: { f, total: all.length, rows: all.sort((a, b) => rowListedAt(b) - rowListedAt(a)).slice(0, 40), top, pre } };
+  });
+}
+const { f, total, rows, top, pre } = Astro.props;
+const m = loadManifest();
+const names = Object.fromEntries(m.companies.map((c) => [c.slug, c.name]));
+const h1b = Object.fromEntries(m.companies.map((c) => [c.slug, c.h1b]));
+const { year } = loadH1b();
+const preSet = new Set<string>(pre);
+const fmt = (n: number) => n.toLocaleString('en-US');
+---
+<Base title={`${f.label} jobs at H-1B visa sponsors`} description={`${fmt(total)} open ${f.label.toLowerCase()} roles at companies that filed H-1B visa applications in ${year}, including ${top.slice(0, 4).map((c) => c.name).join(', ')}. Straight from company careers pages, checked to be live.`}>
+  <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
+    <a href="/visa-sponsors/" class="meta hover:text-ink">← All visa sponsors</a>
+    <h1 class="mt-6 max-w-3xl text-[length:var(--t-h1)]">{f.label} jobs at H-1B sponsors</h1>
+    <p class="mt-6 max-w-2xl text-lg text-muted">{fmt(total)} open roles at companies that filed H-1B applications in {year}. Not every role sponsors; check each posting.</p>
+
+    <h2 class="meta mt-12">Most openings</h2>
+    <ul class="mt-4 flex flex-wrap gap-2">
+      {top.map((c) => <li><a href={`/jobs/?visa=1&function=${f.id}&company=${c.slug}`} class="inline-flex h-9 items-center gap-2 rounded-full border border-hairline px-4 text-sm hover:border-accent">{c.name} <span class="font-mono text-xs text-muted">{fmt(c.n)}</span></a></li>)}
+    </ul>
+
+    <h2 class="meta mb-4 mt-12">Newest roles</h2>
+    <ul class="divide-y divide-hairline border-y border-hairline">
+      {rows.map((r) => <JobRowView row={r} companyName={names[r.c] ?? r.c} prerendered={preSet} h1b={h1b[r.c]} />)}
+    </ul>
+    <a href={`/jobs/?visa=1&function=${f.id}`} class="link mt-8 inline-block">See all {fmt(total)} {f.label.toLowerCase()} roles at sponsors →</a>
+  </section>
+</Base>

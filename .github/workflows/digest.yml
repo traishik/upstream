@@ -1,0 +1,27 @@
+name: Weekly job-alert email
+on:
+  schedule:
+    - cron: "0 15 * * 1"   # Mondays 15:00 UTC (7 AM Pacific in winter, 8 AM in summer)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Pick roles and check subscribers, but send nothing"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - name: Send
+        run: npx tsx scripts/digest.ts ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          DIGEST_TOKEN: ${{ secrets.DIGEST_TOKEN }}

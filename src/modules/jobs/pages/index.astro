@@ -7,7 +7,7 @@ import { isEnabled } from '@/lib/modules';
 import { listCreatives } from '@/lib/ads';
 const ads = isEnabled('ads') ? listCreatives() : [];
 const m = loadManifest();
-const companies = m.companies.map(({ slug, name, tier, mode, count }) => ({ slug, name, tier, mode, count }));
+const companies = m.companies.map(({ slug, name, tier, mode, count, h1b }) => ({ slug, name, tier, mode, count, h1b }));
 const stale = Date.now() - new Date(m.generatedAt).getTime() > 24 * 36e5;
 ---
 <Base title="Live roles" description={`${m.total.toLocaleString()} live roles from official company careers pages, verified every few hours.`}>

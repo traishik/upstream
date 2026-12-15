@@ -1,4 +1,4 @@
-import { LEVEL_SHORT, WORKPLACE, freshness, freshnessLabel, jobHref, listedLabel, minToMs, timeAgo, type Row } from '@/lib/jobs';
+import { SPONSOR_MIN, sponsorTitle, LEVEL_SHORT, WORKPLACE, freshness, freshnessLabel, jobHref, listedLabel, minToMs, timeAgo, type Row } from '@/lib/jobs';
 
 /** React twin of JobRow.astro: used by the board, the home page and saved roles. */
 export function Monogram({ name, size = 'md' }: { name: string; size?: 'sm' | 'md' | 'lg' }) {
@@ -16,8 +16,8 @@ export function Pill({ children, tone = 'default', title }: { children: React.Re
   return <span title={title} className={`meta inline-flex h-6 items-center rounded-full border px-2.5 !text-[0.625rem] ${tones[tone]}`}>{children}</span>;
 }
 
-export default function JobRowView({ row, companyName, isNew, prerendered, now }: {
-  row: Row; companyName: string; isNew?: boolean; prerendered?: Set<string>; now?: number;
+export default function JobRowView({ row, companyName, isNew, prerendered, now, h1b }: {
+  row: Row; companyName: string; isNew?: boolean; prerendered?: Set<string>; now?: number; h1b?: number;
 }) {
   const extra = row.loc.length > 1 ? ` +${row.loc.length - 1}` : '';
   const fr = freshness(row, now);
@@ -29,6 +29,7 @@ export default function JobRowView({ row, companyName, isNew, prerendered, now }
           <p className="flex flex-wrap items-center gap-2 text-sm text-muted">
             {companyName}
             {isNew && <Pill tone="new">New since last visit</Pill>}
+            {(h1b ?? 0) >= SPONSOR_MIN && <Pill tone="live" title={sponsorTitle(h1b!)}>Sponsors H-1B</Pill>}
           </p>
           <h3 className="mt-1 font-sans text-base font-medium leading-6 tracking-normal text-ink transition-colors duration-200 group-hover:text-accent sm:text-lg">{row.t}</h3>
           <div className="mt-2 flex flex-wrap items-center gap-2 text-sm text-muted">

@@ -1,0 +1,71 @@
+---
+// Visa sponsors: every followed company that filed H-1B applications last year, plus one page per job family.
+// Built for people on (or needing) a work visa, and for search engines and AI assistants answering
+// "which companies sponsor H-1B for <role>". Data: config/h1b.yaml (scripts/h1b-sponsors.py).
+import Base from '@/layouts/Base.astro';
+import CompanyMark from '@/components/ui/CompanyMark.astro';
+import { loadAllRows, loadH1b, loadManifest } from '@/lib/manifest';
+import { isSponsor } from '@/lib/jobs';
+import { site } from '@site';
+
+const m = loadManifest();
+const { year, asOf } = loadH1b();
+const sponsors = m.companies.filter((c) => isSponsor(c) && c.mode === 'fetch' && c.count > 0).sort((a, b) => b.h1b! - a.h1b!);
+const sponsorSet = new Set(sponsors.map((c) => c.slug));
+const rows = loadAllRows().filter((r) => sponsorSet.has(r.c));
+const byFn = new Map<string, number>();
+for (const r of rows) byFn.set(r.f, (byFn.get(r.f) ?? 0) + 1);
+const families = m.functions.filter((f) => f.id !== 'other' && (byFn.get(f.id) ?? 0) >= 20).map((f) => ({ ...f, n: byFn.get(f.id)! })).sort((a, b) => b.n - a.n);
+const fmt = (n: number) => n.toLocaleString('en-US');
+const ld = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: `Companies that sponsor H-1B visas, with open jobs`,
+  numberOfItems: sponsors.length,
+  itemListElement: sponsors.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, url: `${site.url}/companies/${c.slug}/` })),
+};
+---
+<Base title="Companies that sponsor H-1B visas, with live jobs" description={`${fmt(rows.length)} open roles at ${sponsors.length} companies that filed H-1B visa applications in ${year}, straight from their own careers pages and checked to be live. Updated every 6 hours.`}>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
+    <p class="meta">Visa sponsors</p>
+    <h1 class="mt-4 max-w-3xl text-[length:var(--t-h1)]">Companies that sponsor H-1B visas</h1>
+    <p class="mt-6 max-w-2xl text-lg text-muted">
+      {fmt(rows.length)} open roles at {sponsors.length} companies that filed H-1B visa applications in {year}, according to US Department of Labor data.
+      Every role comes from the company's own careers page and is checked to be live.
+    </p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="/jobs/?visa=1" class="inline-flex h-12 items-center rounded-full bg-accent-fill px-8 text-sm font-medium text-on-accent hover:bg-accent-fill-strong">Browse all {fmt(rows.length)} sponsor roles →</a>
+    </div>
+
+    <h2 class="mt-16 text-[length:var(--t-h3)]">By job family</h2>
+    <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {families.map((f) => (
+        <li><a href={`/visa-sponsors/${f.id}/`} class="flex items-baseline justify-between gap-4 rounded-[var(--radius)] border border-hairline px-4 py-3 hover:border-accent">
+          <span>{f.label}</span><span class="meta">{fmt(f.n)}</span>
+        </a></li>
+      ))}
+    </ul>
+
+    <h2 class="mt-16 text-[length:var(--t-h3)]">Sponsors we follow</h2>
+    <p class="mt-2 text-sm text-muted">Ranked by H-1B applications filed in {year}. Open roles are live today.</p>
+    <div class="mt-6 overflow-x-auto">
+      <table class="w-full min-w-[32rem] text-left text-sm">
+        <thead class="meta border-b border-hairline"><tr><th class="py-3 pr-4 font-normal">Company</th><th class="py-3 pr-4 text-right font-normal">H-1B filings, {year}</th><th class="py-3 text-right font-normal">Open roles</th></tr></thead>
+        <tbody class="divide-y divide-hairline">
+          {sponsors.map((c) => (
+            <tr>
+              <td class="py-3 pr-4"><a href={`/companies/${c.slug}/`} class="flex items-center gap-3 hover:text-accent"><CompanyMark name={c.name} logo={c.logo} size="sm" />{c.name}</a></td>
+              <td class="py-3 pr-4 text-right font-mono">{fmt(c.h1b!)}</td>
+              <td class="py-3 text-right"><a class="link font-mono" href={`/jobs/?company=${c.slug}`}>{fmt(c.count)}</a></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="prose-job mt-16 max-w-2xl text-sm text-muted">
+      <h2 class="text-[length:var(--t-h3)] text-ink">How to read this</h2>
+      <p>Before hiring someone on an H-1B visa, an employer files a Labor Condition Application (LCA) with the US Department of Labor. The count above is how many it filed in {year}, from public disclosure data. A high count means the company sponsors regularly; it does not mean every role is open to sponsorship. Some roles, especially in defense and government work, require US citizenship. Always check the posting, and ask the recruiter early.</p>
+      <p>Companies with fewer than 10 filings, or whose filings we couldn't match, aren't listed. That means "unknown", not "doesn't sponsor". Data as of {asOf}.</p>
+    </div>
+  </section>
+</Base>

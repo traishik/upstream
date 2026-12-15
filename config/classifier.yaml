@@ -55,6 +55,23 @@ functionRules:
   - [operations-supply-chain, "operations|supply chain|logistics|procurement|sourcing|purchasing|buyer|planner|planning|inventory|fulfillment|warehouse|distribution|transportation|fleet|delivery|facilities|real estate|strategy|business operations|bizops|chief of staff|program operations|vendor manag|trust (and|&) safety|content moderat|analyst"]
   - [healthcare-science, "nurse|\\bRN\\b|clinical|physician|pharmac|medical|health|biolog|chemist|chemistry|scientist|laborator|\\blab\\b|research associate|toxicolog|patholog|epidemiolog|therapist|dental|veterinar|biostat|scientific|R&D"]
   - [manufacturing-trades, "technician|machinist|assembl|welder|electrician|mechanic|maintenance|manufacturing|production|operator|fabricat|\\bCNC\\b|quality inspector|inspector|plumber|\\bHVAC\\b|carpenter|construction|skilled trade|line (lead|worker)|crane|forklift|millwright|integration"]
+  # Added 2026-12-14: catch-alls for titles that matched nothing above (they only ever see would-be "other" titles).
+  - [sales-partnerships, "lending advisor|loan (officer|originator)|mortgage (banker|consultant|advisor)|private client advisor|(financial|wealth|client) advisor|\\bbanker\\b|business banking|therapeutic (area )?specialist|(oncology|neuroscience|immunology|cardiovascular|specialty) (sales|specialist|representative)|account director|go-to-market|territory|strategic account"]
+  - [customer-success-support, "branch ambassador|ambassador|client (service|experience|associate)|registered client|\\bgenius\\b|technical specialist|service advisor|concierge|client success"]
+  - [finance-accounting, "cost (control|analyst|manager)|pricing|lease admin|treasury|liquidity|underwrit|credit|investment|portfolio|valuation|tax\\b|payments? (operations|analyst)"]
+  - [legal-policy-compliance, "\\brisk\\b|(?<!project )\\bcontrols?\\b(?! engineer)|first line of defense|audit|investigat|contracts?\\b|immigration|regulatory|governance"]
+  - [data-ai-ml, "analytics|data (scien|analy|architect|governance|engineer|strateg|product)|\\bapplied scien|machine learning|\\bAI\\b"]
+  - [hardware-silicon, "\\b(GPU|DFT|DFx|PHY|memory|silicon|server|RAS|packag\\w*|interconnect|optic\\w*|thermal|DSP|electrical|rack|EPYC|SoC|ASIC|RF|antenna|avionics|propulsion|mechanical|systems? engineer\\w*)\\b"]
+  - [software-engineering, "architect|\\b(cloud|kubernetes|devops|SRE|platform|infrastructure|software|developer|database|DBA)\\b"]
+  - [healthcare-science, "therapeutic|oncology|neuroscience|sample processing|drug|compound|safety (head|physician|scientist)|patient"]
+  - [operations-supply-chain, "assistant|administrat|coordinator|executive support|office manager|scheduler|dispatcher|program cost|site lead|deployment"]
+  - [engineering-management, "\\bengineering\\b.*\\b(director|head|manager|lead)\\b|\\b(director|head|manager|lead)\\b.*\\bengineering\\b"]
+  - [customer-success-support, "^US-|business service officer|adoption|dealer success|service (associate|manager)|readiness|field support|consultant"]
+  - [sales-partnerships, "pro experience|market manager|deal desk|growth specialist|collections"]
+  - [security-it, "incident (manager|response)|\\bSASE\\b|identity"]
+  - [operations-supply-chain, "supervisor|\\bEHS\\b|quality manager|asset protection|customs|trade advisory|materials management|area (lead|manager)|resident manager|productivity|commissioning|events?|measure"]
+  - [design-research, "artist|animation|animator|illustrat"]
+  - [data-ai-ml, "economist|researcher"]
 
 # Level rules: first match wins. Company overrides (below) run first for that company.
 levelRules:

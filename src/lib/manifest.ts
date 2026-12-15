@@ -1,6 +1,7 @@
 /** Build-time access to pipeline output (public/data). Pages render with whatever the last run produced. */
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { parse } from 'yaml';
 import { projectRoot } from './root';
 import { rowListedAt, type JobRecord, type Manifest, type Row } from './jobs';
 
@@ -11,9 +12,22 @@ const emptyManifest: Manifest = {
   functions: [], levels: [], employment: {}, workplace: {}, companies: [], newest: [],
 };
 
+/** H-1B filings per company from config/h1b.yaml (refresh with scripts/h1b-sponsors.py). */
+export function loadH1b(): { year: number; asOf: string; filings: Record<string, number> } {
+  const p = join(projectRoot(), 'config', 'h1b.yaml');
+  if (!existsSync(p)) return { year: 0, asOf: '', filings: {} };
+  const d = parse(readFileSync(p, 'utf8')) as { year: number; asOf: string; companies: Record<string, { filings: number }> };
+  return { year: d.year, asOf: d.asOf, filings: Object.fromEntries(Object.entries(d.companies ?? {}).map(([k, v]) => [k, v.filings])) };
+}
+
+let manifestCache: Manifest | undefined;
 export function loadManifest(): Manifest {
+  if (manifestCache) return manifestCache;
   const p = join(DATA, 'manifest.json');
-  return existsSync(p) ? (JSON.parse(readFileSync(p, 'utf8')) as Manifest) : emptyManifest;
+  const m = existsSync(p) ? (JSON.parse(readFileSync(p, 'utf8')) as Manifest) : emptyManifest;
+  const { filings } = loadH1b();
+  for (const c of m.companies) if (filings[c.slug] > 0) c.h1b = filings[c.slug];
+  return (manifestCache = m);
 }
 
 let rowsCache: Row[] | null = null;
