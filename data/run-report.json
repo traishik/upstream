@@ -1,25 +1,25 @@
 {
-  "startedAt": "2026-12-16T20:41:32.250Z",
-  "finishedAt": "2026-12-16T22:45:44.383Z",
-  "durationSec": 7452,
+  "startedAt": "2026-12-17T04:19:43.641Z",
+  "finishedAt": "2026-12-17T05:40:28.569Z",
+  "durationSec": 4845,
   "skipDeploy": false,
   "totals": {
-    "published": 56523,
-    "previous": 57048,
-    "fetched": 75896,
-    "us": 54446,
-    "added": 1099,
-    "removed": 993,
-    "deadLinksCaught": 8,
-    "linksChecked": 16010,
-    "inconclusiveChecks": 5,
-    "awaitingVerification": 3525,
-    "httpRequests": 19108,
+    "published": 56735,
+    "previous": 56523,
+    "fetched": 76158,
+    "us": 57459,
+    "added": 769,
+    "removed": 479,
+    "deadLinksCaught": 3,
+    "linksChecked": 6426,
+    "inconclusiveChecks": 1,
+    "awaitingVerification": 3573,
+    "httpRequests": 9459,
     "files": 275,
-    "indexBytes": 13270354,
-    "manifestBytes": 90881,
-    "companiesOk": 108,
-    "companiesFailing": 3
+    "indexBytes": 13322596,
+    "manifestBytes": 93135,
+    "companiesOk": 110,
+    "companiesFailing": 1
   },
   "companies": [
     {
@@ -27,14 +27,14 @@
       "name": "Abbott",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 958,
-      "us": 958,
-      "added": 33,
-      "removed": 35,
+      "fetched": 960,
+      "us": 960,
+      "added": 14,
+      "removed": 12,
       "dead": 0,
-      "detailsFetched": 33,
-      "published": 901,
-      "ms": 251867
+      "detailsFetched": 14,
+      "published": 904,
+      "ms": 217094
     },
     {
       "slug": "abbvie",
@@ -54,28 +54,28 @@
       "name": "Abridge",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 33,
-      "us": 33,
-      "added": 1,
+      "fetched": 35,
+      "us": 35,
+      "added": 2,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 33,
-      "ms": 1127
+      "published": 35,
+      "ms": 1574
     },
     {
       "slug": "adobe",
       "name": "Adobe",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 165,
-      "us": 165,
-      "added": 0,
+      "fetched": 166,
+      "us": 166,
+      "added": 2,
       "removed": 1,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 164,
-      "ms": 36011
+      "detailsFetched": 2,
+      "published": 165,
+      "ms": 12305
     },
     {
       "slug": "affirm",
@@ -84,26 +84,26 @@
       "status": "ok",
       "fetched": 218,
       "us": 150,
-      "added": 1,
-      "removed": 2,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 148,
-      "ms": 1581
+      "ms": 2029
     },
     {
       "slug": "airbnb",
       "name": "Airbnb",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 175,
-      "us": 84,
-      "added": 6,
+      "fetched": 176,
+      "us": 86,
+      "added": 7,
       "removed": 2,
       "dead": 3,
       "detailsFetched": 0,
-      "published": 78,
-      "ms": 2082
+      "published": 80,
+      "ms": 1259
     },
     {
       "slug": "airtable",
@@ -112,26 +112,26 @@
       "status": "ok",
       "fetched": 11,
       "us": 8,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 8,
-      "ms": 1954
+      "ms": 991
     },
     {
       "slug": "akuna-capital",
       "name": "Akuna Capital",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 32,
+      "fetched": 31,
       "us": 20,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 20,
-      "ms": 1860
+      "ms": 990
     },
     {
       "slug": "google",
@@ -151,98 +151,98 @@
       "name": "Amazon",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 12729,
-      "us": 12729,
-      "added": 242,
-      "removed": 191,
+      "fetched": 12724,
+      "us": 12724,
+      "added": 99,
+      "removed": 104,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 11930,
-      "ms": 237872
+      "published": 11927,
+      "ms": 247044
     },
     {
       "slug": "amd",
       "name": "AMD",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 624,
-      "us": 624,
-      "added": 8,
-      "removed": 12,
+      "fetched": 621,
+      "us": 621,
+      "added": 5,
+      "removed": 8,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 592,
-      "ms": 7970
+      "published": 588,
+      "ms": 7712
     },
     {
       "slug": "american-express",
       "name": "American Express",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 189,
-      "us": 189,
-      "added": 16,
-      "removed": 3,
+      "fetched": 192,
+      "us": 192,
+      "added": 3,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 16,
-      "published": 188,
-      "ms": 31317
+      "detailsFetched": 3,
+      "published": 191,
+      "ms": 18287
     },
     {
       "slug": "amplitude",
       "name": "Amplitude",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 50,
-      "us": 38,
-      "added": 0,
+      "fetched": 51,
+      "us": 40,
+      "added": 2,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 38,
-      "ms": 153
+      "published": 40,
+      "ms": 108
     },
     {
       "slug": "anduril",
       "name": "Anduril",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2613,
-      "us": 2489,
-      "added": 50,
-      "removed": 50,
+      "fetched": 2625,
+      "us": 2503,
+      "added": 24,
+      "removed": 10,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 2449,
-      "ms": 3159
+      "published": 2459,
+      "ms": 14483
     },
     {
       "slug": "anthropic",
       "name": "Anthropic",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 720,
-      "us": 570,
-      "added": 11,
-      "removed": 5,
+      "fetched": 719,
+      "us": 572,
+      "added": 4,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 569,
-      "ms": 907
+      "published": 571,
+      "ms": 751
     },
     {
       "slug": "apple",
       "name": "Apple",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 4748,
-      "us": 4748,
-      "added": 33,
-      "removed": 76,
-      "dead": 1,
-      "detailsFetched": 36,
-      "published": 3460,
-      "ms": 381937
+      "fetched": 4736,
+      "us": 4736,
+      "added": 26,
+      "removed": 29,
+      "dead": 0,
+      "detailsFetched": 29,
+      "published": 3457,
+      "ms": 292085
     },
     {
       "slug": "applied-materials",
@@ -262,28 +262,28 @@
       "name": "Asana",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 120,
-      "us": 45,
+      "fetched": 119,
+      "us": 44,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 45,
-      "ms": 2070
+      "published": 44,
+      "ms": 1059
     },
     {
       "slug": "bank-of-america",
       "name": "Bank of America",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1937,
-      "us": 685,
-      "added": 16,
-      "removed": 12,
+      "fetched": 1958,
+      "us": 692,
+      "added": 11,
+      "removed": 4,
       "dead": 0,
-      "detailsFetched": 16,
-      "published": 677,
-      "ms": 345526
+      "detailsFetched": 11,
+      "published": 684,
+      "ms": 410111
     },
     {
       "slug": "berkshire-hathaway",
@@ -305,26 +305,26 @@
       "status": "ok",
       "fetched": 174,
       "us": 120,
-      "added": 1,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 119,
-      "ms": 310
+      "ms": 231
     },
     {
       "slug": "brex",
       "name": "Brex",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 272,
+      "fetched": 274,
       "us": 264,
       "added": 0,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 264,
-      "ms": 2159
+      "ms": 211
     },
     {
       "slug": "bristol-myers-squibb",
@@ -332,55 +332,55 @@
       "mode": "fetch",
       "status": "ok",
       "fetched": 702,
-      "us": 404,
-      "added": 15,
-      "removed": 4,
+      "us": 405,
+      "added": 4,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 15,
-      "published": 383,
-      "ms": 144706
+      "detailsFetched": 4,
+      "published": 385,
+      "ms": 136278
     },
     {
       "slug": "broadcom",
       "name": "Broadcom",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 532,
-      "us": 326,
-      "added": 0,
-      "removed": 9,
+      "fetched": 535,
+      "us": 329,
+      "added": 5,
+      "removed": 2,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 312,
-      "ms": 27346
+      "detailsFetched": 5,
+      "published": 315,
+      "ms": 167712
     },
     {
       "slug": "capital-one",
       "name": "Capital One",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2076,
-      "us": 846,
-      "added": 19,
-      "removed": 19,
+      "fetched": 2078,
+      "us": 843,
+      "added": 0,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 19,
-      "published": 840,
-      "ms": 137405
+      "detailsFetched": 0,
+      "published": 837,
+      "ms": 118228
     },
     {
       "slug": "caterpillar",
       "name": "Caterpillar",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 396,
-      "us": 396,
-      "added": 30,
-      "removed": 8,
+      "fetched": 407,
+      "us": 407,
+      "added": 11,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 30,
-      "published": 362,
-      "ms": 156215
+      "detailsFetched": 11,
+      "published": 373,
+      "ms": 104882
     },
     {
       "slug": "chevron",
@@ -389,12 +389,12 @@
       "status": "ok",
       "fetched": 125,
       "us": 25,
-      "added": 4,
+      "added": 0,
       "removed": 0,
       "dead": 0,
-      "detailsFetched": 4,
+      "detailsFetched": 0,
       "published": 25,
-      "ms": 38891
+      "ms": 26594
     },
     {
       "slug": "chime",
@@ -403,82 +403,82 @@
       "status": "ok",
       "fetched": 77,
       "us": 77,
-      "added": 1,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 76,
-      "ms": 798
+      "ms": 2004
     },
     {
       "slug": "cisco",
       "name": "Cisco",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1439,
-      "us": 521,
-      "added": 22,
-      "removed": 27,
+      "fetched": 1440,
+      "us": 519,
+      "added": 9,
+      "removed": 11,
       "dead": 0,
-      "detailsFetched": 23,
-      "published": 517,
-      "ms": 290868
+      "detailsFetched": 10,
+      "published": 515,
+      "ms": 264196
     },
     {
       "slug": "citigroup",
       "name": "Citigroup",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1417,
-      "us": 1417,
-      "added": 25,
-      "removed": 31,
+      "fetched": 1423,
+      "us": 1423,
+      "added": 11,
+      "removed": 5,
       "dead": 0,
-      "detailsFetched": 25,
-      "published": 1215,
-      "ms": 317263
+      "detailsFetched": 11,
+      "published": 1222,
+      "ms": 258781
     },
     {
       "slug": "cloudflare",
       "name": "Cloudflare",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 556,
-      "us": 305,
-      "added": 5,
+      "fetched": 557,
+      "us": 306,
+      "added": 2,
       "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 303,
-      "ms": 1217
+      "published": 304,
+      "ms": 2623
     },
     {
       "slug": "coca-cola",
       "name": "Coca-Cola",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 84,
-      "us": 84,
-      "added": 6,
-      "removed": 2,
+      "fetched": 85,
+      "us": 85,
+      "added": 1,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 6,
-      "published": 80,
-      "ms": 21715
+      "detailsFetched": 1,
+      "published": 81,
+      "ms": 87301
     },
     {
       "slug": "coinbase",
       "name": "Coinbase",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 223,
-      "us": 172,
-      "added": 1,
-      "removed": 1,
+      "fetched": 225,
+      "us": 174,
+      "added": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 170,
-      "ms": 1086
+      "published": 172,
+      "ms": 1054
     },
     {
       "slug": "costco",
@@ -498,28 +498,28 @@
       "name": "CrowdStrike",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 213,
-      "us": 212,
-      "added": 4,
-      "removed": 8,
+      "fetched": 211,
+      "us": 210,
+      "added": 0,
+      "removed": 2,
       "dead": 0,
-      "detailsFetched": 5,
-      "published": 210,
-      "ms": 30549
+      "detailsFetched": 1,
+      "published": 208,
+      "ms": 44647
     },
     {
       "slug": "databricks",
       "name": "Databricks",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 780,
-      "us": 403,
-      "added": 3,
-      "removed": 1,
-      "dead": 1,
+      "fetched": 777,
+      "us": 400,
+      "added": 2,
+      "removed": 4,
+      "dead": 0,
       "detailsFetched": 0,
-      "published": 383,
-      "ms": 1435
+      "published": 382,
+      "ms": 1237
     },
     {
       "slug": "datadog",
@@ -528,54 +528,54 @@
       "status": "ok",
       "fetched": 400,
       "us": 210,
-      "added": 1,
-      "removed": 6,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 209,
-      "ms": 479
+      "ms": 1914
     },
     {
       "slug": "decagon",
       "name": "Decagon",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 88,
-      "us": 74,
-      "added": 0,
+      "fetched": 90,
+      "us": 76,
+      "added": 2,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 74,
-      "ms": 136
+      "published": 76,
+      "ms": 66
     },
     {
       "slug": "discord",
       "name": "Discord",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 26,
-      "us": 26,
+      "fetched": 25,
+      "us": 25,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 26,
-      "ms": 114
+      "published": 25,
+      "ms": 79
     },
     {
       "slug": "doordash",
       "name": "DoorDash",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 401,
-      "us": 400,
-      "added": 15,
-      "removed": 9,
+      "fetched": 396,
+      "us": 395,
+      "added": 1,
+      "removed": 6,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 329,
-      "ms": 746
+      "published": 324,
+      "ms": 2579
     },
     {
       "slug": "dropbox",
@@ -589,7 +589,7 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 67,
-      "ms": 914
+      "ms": 902
     },
     {
       "slug": "duolingo",
@@ -603,35 +603,35 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 49,
-      "ms": 1985
+      "ms": 1017
     },
     {
       "slug": "ebay",
       "name": "eBay",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 90,
-      "us": 90,
-      "added": 6,
-      "removed": 3,
+      "fetched": 91,
+      "us": 91,
+      "added": 2,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 6,
-      "published": 88,
-      "ms": 12320
+      "detailsFetched": 2,
+      "published": 89,
+      "ms": 29780
     },
     {
       "slug": "elastic",
       "name": "Elastic",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 315,
+      "fetched": 310,
       "us": 126,
-      "added": 5,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 126,
-      "ms": 1997
+      "ms": 2507
     },
     {
       "slug": "eli-lilly",
@@ -652,13 +652,13 @@
       "mode": "fetch",
       "status": "ok",
       "fetched": 103,
-      "us": 84,
-      "added": 4,
-      "removed": 6,
+      "us": 86,
+      "added": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 84,
-      "ms": 1054
+      "published": 86,
+      "ms": 1068
     },
     {
       "slug": "expedia",
@@ -666,13 +666,13 @@
       "mode": "fetch",
       "status": "ok",
       "fetched": 151,
-      "us": 86,
-      "added": 7,
-      "removed": 4,
+      "us": 87,
+      "added": 2,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 7,
-      "published": 85,
-      "ms": 15242
+      "detailsFetched": 2,
+      "published": 86,
+      "ms": 10341
     },
     {
       "slug": "exxon-mobil",
@@ -692,84 +692,84 @@
       "name": "Faire",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 71,
-      "us": 63,
-      "added": 1,
-      "removed": 0,
+      "fetched": 70,
+      "us": 62,
+      "added": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 62,
-      "ms": 2006
+      "published": 61,
+      "ms": 1020
     },
     {
       "slug": "figma",
       "name": "Figma",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 153,
-      "us": 102,
+      "fetched": 154,
+      "us": 103,
       "added": 1,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 102,
-      "ms": 177
+      "published": 103,
+      "ms": 2092
     },
     {
       "slug": "flatiron-health",
       "name": "Flatiron Health",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 21,
+      "fetched": 22,
       "us": 8,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 8,
-      "ms": 2001
+      "ms": 975
     },
     {
       "slug": "flexport",
       "name": "Flexport",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 229,
+      "fetched": 230,
       "us": 111,
       "added": 2,
       "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
       "published": 104,
-      "ms": 2120
+      "ms": 1110
     },
     {
       "slug": "ge-aerospace",
       "name": "GE Aerospace",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 630,
-      "us": 52,
+      "fetched": 641,
+      "us": 53,
       "added": 2,
       "removed": 1,
       "dead": 0,
       "detailsFetched": 5,
-      "published": 50,
-      "ms": 116403
+      "published": 51,
+      "ms": 124986
     },
     {
       "slug": "ge-vernova",
       "name": "GE Vernova",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2193,
-      "us": 398,
-      "added": 21,
-      "removed": 2,
+      "fetched": 2196,
+      "us": 407,
+      "added": 9,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 96,
-      "published": 392,
-      "ms": 675033
+      "detailsFetched": 86,
+      "published": 400,
+      "ms": 637837
     },
     {
       "slug": "general-motors",
@@ -778,12 +778,12 @@
       "status": "ok",
       "fetched": 488,
       "us": 488,
-      "added": 21,
-      "removed": 12,
+      "added": 3,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 21,
-      "published": 480,
-      "ms": 146878
+      "detailsFetched": 3,
+      "published": 479,
+      "ms": 76805
     },
     {
       "slug": "goldman-sachs",
@@ -805,40 +805,40 @@
       "status": "ok",
       "fetched": 89,
       "us": 87,
-      "added": 1,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 87,
-      "ms": 1984
+      "ms": 1013
     },
     {
       "slug": "home-depot",
       "name": "Home Depot",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 897,
-      "us": 897,
-      "added": 12,
-      "removed": 17,
+      "fetched": 903,
+      "us": 903,
+      "added": 7,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 12,
-      "published": 711,
-      "ms": 179714
+      "detailsFetched": 7,
+      "published": 715,
+      "ms": 161409
     },
     {
       "slug": "hp",
       "name": "HP",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 384,
-      "us": 373,
+      "fetched": 381,
+      "us": 370,
       "added": 4,
-      "removed": 4,
+      "removed": 7,
       "dead": 0,
       "detailsFetched": 15,
-      "published": 366,
-      "ms": 55456
+      "published": 364,
+      "ms": 123798
     },
     {
       "slug": "ibm",
@@ -858,28 +858,28 @@
       "name": "Instacart",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 103,
-      "us": 87,
-      "added": 0,
-      "removed": 4,
+      "fetched": 101,
+      "us": 85,
+      "added": 1,
+      "removed": 3,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 83,
-      "ms": 996
+      "published": 81,
+      "ms": 1028
     },
     {
       "slug": "intel",
       "name": "Intel",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 904,
-      "us": 478,
-      "added": 8,
-      "removed": 13,
+      "fetched": 903,
+      "us": 479,
+      "added": 5,
+      "removed": 4,
       "dead": 0,
-      "detailsFetched": 12,
-      "published": 462,
-      "ms": 177420
+      "detailsFetched": 9,
+      "published": 463,
+      "ms": 176927
     },
     {
       "slug": "intuit",
@@ -901,26 +901,26 @@
       "status": "ok",
       "fetched": 217,
       "us": 85,
-      "added": 2,
-      "removed": 2,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 85,
-      "ms": 1007
+      "ms": 991
     },
     {
       "slug": "johnson-and-johnson",
       "name": "Johnson & Johnson",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1578,
-      "us": 412,
-      "added": 36,
-      "removed": 11,
+      "fetched": 1576,
+      "us": 429,
+      "added": 18,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 38,
-      "published": 404,
-      "ms": 355445
+      "detailsFetched": 20,
+      "published": 421,
+      "ms": 313497
     },
     {
       "slug": "jpmorgan-chase",
@@ -933,9 +933,9 @@
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 3620,
+      "published": 3303,
       "error": "robots.txt disallows https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_1001,limit=25,offset=0,sortBy=POSTING_DATES_DESC",
-      "ms": 342
+      "ms": 321
     },
     {
       "slug": "kla",
@@ -944,12 +944,12 @@
       "status": "ok",
       "fetched": 525,
       "us": 524,
-      "added": 7,
-      "removed": 2,
+      "added": 3,
+      "removed": 3,
       "dead": 0,
-      "detailsFetched": 8,
+      "detailsFetched": 4,
       "published": 515,
-      "ms": 91564
+      "ms": 122191
     },
     {
       "slug": "lam-research",
@@ -982,14 +982,14 @@
       "name": "Lucid Motors",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 603,
-      "us": 396,
-      "added": 10,
-      "removed": 8,
+      "fetched": 609,
+      "us": 402,
+      "added": 7,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 389,
-      "ms": 3336
+      "published": 395,
+      "ms": 726
     },
     {
       "slug": "lyft",
@@ -997,55 +997,55 @@
       "mode": "fetch",
       "status": "ok",
       "fetched": 144,
-      "us": 75,
+      "us": 76,
       "added": 1,
-      "removed": 3,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 74,
-      "ms": 411
+      "published": 75,
+      "ms": 133
     },
     {
       "slug": "marvell",
       "name": "Marvell",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 224,
-      "us": 224,
-      "added": 2,
-      "removed": 1,
+      "fetched": 228,
+      "us": 228,
+      "added": 4,
+      "removed": 0,
       "dead": 0,
-      "detailsFetched": 2,
-      "published": 221,
-      "ms": 42570
+      "detailsFetched": 4,
+      "published": 225,
+      "ms": 59834
     },
     {
       "slug": "mastercard",
       "name": "Mastercard",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 476,
+      "fetched": 475,
       "us": 113,
-      "added": 3,
-      "removed": 4,
+      "added": 1,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 6,
+      "detailsFetched": 4,
       "published": 112,
-      "ms": 98416
+      "ms": 105058
     },
     {
       "slug": "merck",
       "name": "Merck",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 784,
-      "us": 257,
-      "added": 21,
-      "removed": 2,
+      "fetched": 786,
+      "us": 265,
+      "added": 9,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 27,
-      "published": 254,
-      "ms": 176778
+      "detailsFetched": 15,
+      "published": 262,
+      "ms": 170506
     },
     {
       "slug": "meta",
@@ -1092,27 +1092,27 @@
       "mode": "fetch",
       "status": "ok",
       "fetched": 450,
-      "us": 180,
-      "added": 3,
+      "us": 178,
+      "added": 0,
       "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 179,
-      "ms": 626
+      "published": 177,
+      "ms": 1798
     },
     {
       "slug": "morgan-stanley",
       "name": "Morgan Stanley",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 752,
-      "us": 751,
-      "added": 8,
-      "removed": 18,
+      "fetched": 745,
+      "us": 744,
+      "added": 3,
+      "removed": 10,
       "dead": 0,
-      "detailsFetched": 9,
-      "published": 726,
-      "ms": 124092
+      "detailsFetched": 4,
+      "published": 719,
+      "ms": 145563
     },
     {
       "slug": "netflix",
@@ -1139,161 +1139,161 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 25,
-      "ms": 1940
+      "ms": 987
     },
     {
       "slug": "notion",
       "name": "Notion",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 169,
-      "us": 89,
-      "added": 0,
+      "fetched": 171,
+      "us": 91,
+      "added": 2,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 89,
-      "ms": 964
+      "published": 91,
+      "ms": 1020
     },
     {
       "slug": "nuro",
       "name": "Nuro",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 91,
-      "us": 91,
+      "fetched": 90,
+      "us": 90,
       "added": 0,
-      "removed": 0,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 86,
-      "ms": 2024
+      "published": 85,
+      "ms": 941
     },
     {
       "slug": "nvidia",
       "name": "NVIDIA",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2655,
-      "us": 1467,
-      "added": 21,
-      "removed": 8,
+      "fetched": 2669,
+      "us": 1480,
+      "added": 24,
+      "removed": 11,
       "dead": 0,
-      "detailsFetched": 21,
-      "published": 1434,
-      "ms": 495286
+      "detailsFetched": 24,
+      "published": 1446,
+      "ms": 516922
     },
     {
       "slug": "okta",
       "name": "Okta",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 340,
-      "us": 132,
+      "fetched": 338,
+      "us": 130,
       "added": 1,
-      "removed": 4,
+      "removed": 3,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 131,
-      "ms": 1199
+      "published": 129,
+      "ms": 2129
     },
     {
       "slug": "openai",
       "name": "OpenAI",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 905,
-      "us": 679,
-      "added": 9,
-      "removed": 9,
+      "fetched": 899,
+      "us": 676,
+      "added": 2,
+      "removed": 5,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 659,
-      "ms": 617
+      "published": 656,
+      "ms": 458
     },
     {
       "slug": "oracle",
       "name": "Oracle",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 2376,
-      "us": 2375,
-      "added": 38,
-      "removed": 36,
+      "fetched": 2397,
+      "us": 2396,
+      "added": 46,
+      "removed": 25,
       "dead": 0,
-      "detailsFetched": 38,
-      "published": 2329,
-      "ms": 193640
+      "detailsFetched": 46,
+      "published": 2351,
+      "ms": 316832
     },
     {
       "slug": "palantir",
       "name": "Palantir",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 309,
+      "fetched": 312,
       "us": 245,
       "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 245,
-      "ms": 3204
+      "ms": 1274
     },
     {
       "slug": "palo-alto-networks",
       "name": "Palo Alto Networks",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1312,
-      "us": 592,
-      "added": 5,
-      "removed": 12,
+      "fetched": 1311,
+      "us": 590,
+      "added": 2,
+      "removed": 4,
       "dead": 0,
-      "detailsFetched": 6,
-      "published": 588,
-      "ms": 209816
+      "detailsFetched": 3,
+      "published": 587,
+      "ms": 208477
     },
     {
       "slug": "paypal",
       "name": "PayPal",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 461,
-      "us": 306,
-      "added": 6,
-      "removed": 13,
+      "fetched": 458,
+      "us": 302,
+      "added": 0,
+      "removed": 4,
       "dead": 0,
-      "detailsFetched": 6,
-      "published": 305,
-      "ms": 95853
+      "detailsFetched": 0,
+      "published": 301,
+      "ms": 85914
     },
     {
       "slug": "peloton",
       "name": "Peloton",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 46,
-      "us": 37,
-      "added": 0,
-      "removed": 4,
+      "fetched": 47,
+      "us": 38,
+      "added": 2,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 36,
-      "ms": 767
+      "published": 37,
+      "ms": 765
     },
     {
       "slug": "perplexity",
       "name": "Perplexity",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 145,
-      "us": 123,
-      "added": 0,
+      "fetched": 146,
+      "us": 124,
+      "added": 1,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 122,
-      "ms": 122
+      "published": 123,
+      "ms": 106
     },
     {
       "slug": "philip-morris-international",
@@ -1313,14 +1313,14 @@
       "name": "Pinterest",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 133,
-      "us": 104,
+      "fetched": 132,
+      "us": 103,
       "added": 0,
-      "removed": 3,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 100,
-      "ms": 913
+      "published": 99,
+      "ms": 917
     },
     {
       "slug": "plaid",
@@ -1334,21 +1334,21 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 126,
-      "ms": 1046
+      "ms": 980
     },
     {
       "slug": "point72",
       "name": "Point72",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 195,
-      "us": 97,
-      "added": 1,
-      "removed": 3,
+      "fetched": 198,
+      "us": 99,
+      "added": 2,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 94,
-      "ms": 905
+      "published": 96,
+      "ms": 1410
     },
     {
       "slug": "procter-and-gamble",
@@ -1357,12 +1357,12 @@
       "status": "ok",
       "fetched": 204,
       "us": 204,
-      "added": 4,
-      "removed": 9,
+      "added": 1,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 4,
+      "detailsFetched": 1,
       "published": 198,
-      "ms": 21799
+      "ms": 55293
     },
     {
       "slug": "pwc",
@@ -1395,42 +1395,42 @@
       "name": "Ramp",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 184,
-      "us": 167,
-      "added": 1,
-      "removed": 2,
+      "fetched": 185,
+      "us": 168,
+      "added": 2,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 167,
-      "ms": 219
+      "published": 168,
+      "ms": 166
     },
     {
       "slug": "reddit",
       "name": "Reddit",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 183,
-      "us": 156,
-      "added": 4,
-      "removed": 4,
+      "fetched": 180,
+      "us": 153,
+      "added": 0,
+      "removed": 3,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 156,
-      "ms": 912
+      "published": 153,
+      "ms": 172
     },
     {
       "slug": "riot-games",
       "name": "Riot Games",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 188,
+      "fetched": 187,
       "us": 91,
       "added": 1,
-      "removed": 6,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
       "published": 80,
-      "ms": 1563
+      "ms": 1820
     },
     {
       "slug": "ripple",
@@ -1439,40 +1439,40 @@
       "status": "ok",
       "fetched": 98,
       "us": 63,
-      "added": 1,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 63,
-      "ms": 2046
+      "ms": 925
     },
     {
       "slug": "rippling",
       "name": "Rippling",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 438,
-      "us": 237,
+      "fetched": 439,
+      "us": 235,
       "added": 1,
-      "removed": 1,
+      "removed": 3,
       "dead": 0,
       "detailsFetched": 1,
-      "published": 237,
-      "ms": 9625
+      "published": 235,
+      "ms": 9922
     },
     {
       "slug": "robinhood",
       "name": "Robinhood",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 195,
-      "us": 178,
-      "added": 12,
-      "removed": 3,
+      "fetched": 212,
+      "us": 194,
+      "added": 18,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 173,
-      "ms": 1017
+      "published": 189,
+      "ms": 1041
     },
     {
       "slug": "roblox",
@@ -1481,27 +1481,26 @@
       "status": "ok",
       "fetched": 255,
       "us": 235,
-      "added": 0,
-      "removed": 3,
+      "added": 2,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
       "published": 234,
-      "ms": 1973
+      "ms": 1925
     },
     {
       "slug": "rtx",
       "name": "RTX",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 3526,
-      "us": 0,
-      "added": 0,
-      "removed": 0,
+      "status": "ok",
+      "fetched": 3539,
+      "us": 2761,
+      "added": 116,
+      "removed": 89,
       "dead": 0,
-      "detailsFetched": 0,
-      "published": 2370,
-      "error": "HTTP 403 for https://globalhr.wd5.myworkdayjobs.com/wday/cxs/globalhr/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB3--50-Apple-Hill-Dr--CONCORD-BLDG-Tewksbury-Tb3-300-Concord/Principal-Specialist---Investigator---Tewksbury--MA_01888523",
-      "ms": 574723
+      "detailsFetched": 133,
+      "published": 2672,
+      "ms": 1007643
     },
     {
       "slug": "rubrik",
@@ -1510,40 +1509,40 @@
       "status": "ok",
       "fetched": 235,
       "us": 86,
-      "added": 1,
-      "removed": 3,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 86,
-      "ms": 945
+      "ms": 765
     },
     {
       "slug": "salesforce",
       "name": "Salesforce",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 524,
-      "us": 524,
-      "added": 9,
-      "removed": 22,
+      "fetched": 532,
+      "us": 532,
+      "added": 14,
+      "removed": 6,
       "dead": 0,
-      "detailsFetched": 9,
-      "published": 519,
-      "ms": 37281
+      "detailsFetched": 14,
+      "published": 527,
+      "ms": 42252
     },
     {
       "slug": "scale-ai",
       "name": "Scale AI",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 164,
-      "us": 127,
+      "fetched": 162,
+      "us": 125,
       "added": 0,
-      "removed": 1,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 127,
-      "ms": 229
+      "published": 125,
+      "ms": 199
     },
     {
       "slug": "servicenow",
@@ -1565,26 +1564,26 @@
       "status": "ok",
       "fetched": 199,
       "us": 116,
-      "added": 0,
-      "removed": 0,
+      "added": 1,
+      "removed": 1,
       "dead": 0,
       "detailsFetched": 0,
       "published": 116,
-      "ms": 1038
+      "ms": 1032
     },
     {
       "slug": "snap",
       "name": "Snap",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 195,
-      "us": 134,
-      "added": 1,
-      "removed": 3,
+      "fetched": 191,
+      "us": 130,
+      "added": 0,
+      "removed": 4,
       "dead": 0,
-      "detailsFetched": 1,
-      "published": 132,
-      "ms": 20536
+      "detailsFetched": 0,
+      "published": 128,
+      "ms": 51501
     },
     {
       "slug": "snowflake",
@@ -1598,35 +1597,35 @@
       "dead": 0,
       "detailsFetched": 0,
       "published": 236,
-      "ms": 1290
+      "ms": 1171
     },
     {
       "slug": "sofi",
       "name": "SoFi",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 61,
-      "us": 52,
+      "fetched": 64,
+      "us": 53,
       "added": 1,
-      "removed": 1,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 52,
-      "ms": 247
+      "published": 53,
+      "ms": 163
     },
     {
       "slug": "spacex",
       "name": "SpaceX",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 3458,
-      "us": 3458,
-      "added": 34,
-      "removed": 91,
+      "fetched": 3544,
+      "us": 3544,
+      "added": 100,
+      "removed": 14,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 3399,
-      "ms": 13920
+      "published": 3485,
+      "ms": 12623
     },
     {
       "slug": "squarespace",
@@ -1635,12 +1634,12 @@
       "status": "ok",
       "fetched": 24,
       "us": 17,
-      "added": 1,
-      "removed": 1,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 17,
-      "ms": 1780
+      "ms": 985
     },
     {
       "slug": "stripe",
@@ -1649,12 +1648,12 @@
       "status": "ok",
       "fetched": 737,
       "us": 359,
-      "added": 7,
-      "removed": 5,
+      "added": 2,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
       "published": 359,
-      "ms": 474
+      "ms": 617
     },
     {
       "slug": "tesla",
@@ -1674,42 +1673,42 @@
       "name": "Texas Instruments",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 469,
-      "us": 468,
-      "added": 3,
-      "removed": 2,
+      "fetched": 465,
+      "us": 464,
+      "added": 0,
+      "removed": 4,
       "dead": 0,
-      "detailsFetched": 3,
-      "published": 466,
-      "ms": 37308
+      "detailsFetched": 0,
+      "published": 462,
+      "ms": 34854
     },
     {
       "slug": "tiktok",
       "name": "TikTok",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 3508,
+      "fetched": 3513,
       "us": 1620,
-      "added": 5,
-      "removed": 1,
+      "added": 3,
+      "removed": 3,
       "dead": 0,
       "detailsFetched": 0,
       "published": 1610,
-      "ms": 39785
+      "ms": 37817
     },
     {
       "slug": "toast",
       "name": "Toast",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 310,
-      "us": 238,
-      "added": 16,
-      "removed": 11,
+      "fetched": 304,
+      "us": 234,
+      "added": 1,
+      "removed": 5,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 237,
-      "ms": 1895
+      "published": 233,
+      "ms": 1027
     },
     {
       "slug": "together-ai",
@@ -1718,26 +1717,26 @@
       "status": "ok",
       "fetched": 81,
       "us": 65,
-      "added": 2,
+      "added": 0,
       "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 63,
-      "ms": 1666
+      "ms": 787
     },
     {
       "slug": "twitch",
       "name": "Twitch",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 43,
-      "us": 43,
+      "fetched": 40,
+      "us": 40,
       "added": 0,
       "removed": 0,
-      "dead": 3,
+      "dead": 0,
       "detailsFetched": 0,
       "published": 40,
-      "ms": 2002
+      "ms": 968
     },
     {
       "slug": "uber",
@@ -1770,14 +1769,14 @@
       "name": "Verkada",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 350,
-      "us": 274,
-      "added": 2,
-      "removed": 1,
+      "fetched": 358,
+      "us": 282,
+      "added": 8,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 271,
-      "ms": 1147
+      "published": 279,
+      "ms": 1189
     },
     {
       "slug": "visa",
@@ -1786,12 +1785,12 @@
       "status": "ok",
       "fetched": 315,
       "us": 315,
-      "added": 6,
-      "removed": 9,
+      "added": 1,
+      "removed": 1,
       "dead": 0,
-      "detailsFetched": 6,
+      "detailsFetched": 1,
       "published": 312,
-      "ms": 71257
+      "ms": 78544
     },
     {
       "slug": "walmart",
@@ -1811,14 +1810,14 @@
       "name": "Wells Fargo",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 1303,
-      "us": 1303,
-      "added": 126,
-      "removed": 58,
+      "fetched": 1356,
+      "us": 1356,
+      "added": 68,
+      "removed": 15,
       "dead": 0,
-      "detailsFetched": 126,
-      "published": 551,
-      "ms": 590402
+      "detailsFetched": 68,
+      "published": 565,
+      "ms": 427346
     },
     {
       "slug": "whoop",
@@ -1827,27 +1826,26 @@
       "status": "ok",
       "fetched": 98,
       "us": 90,
-      "added": 2,
-      "removed": 3,
+      "added": 0,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
       "published": 89,
-      "ms": 146
+      "ms": 74
     },
     {
       "slug": "workday",
       "name": "Workday",
       "mode": "fetch",
-      "status": "grace",
-      "fetched": 201,
-      "us": 199,
-      "added": 9,
-      "removed": 0,
+      "status": "ok",
+      "fetched": 200,
+      "us": 198,
+      "added": 1,
+      "removed": 7,
       "dead": 0,
-      "detailsFetched": 12,
-      "published": 196,
-      "error": "Cannot read properties of undefined (reading 'replace')",
-      "ms": 77732
+      "detailsFetched": 3,
+      "published": 197,
+      "ms": 37612
     },
     {
       "slug": "xai",
@@ -1867,42 +1865,42 @@
       "name": "Zoom",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 22,
-      "us": 22,
+      "fetched": 23,
+      "us": 23,
       "added": 1,
-      "removed": 4,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 1,
-      "published": 20,
-      "ms": 17667
+      "published": 21,
+      "ms": 17363
     },
     {
       "slug": "zoox",
       "name": "Zoox",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 263,
-      "us": 260,
-      "added": 0,
-      "removed": 3,
+      "fetched": 270,
+      "us": 267,
+      "added": 7,
+      "removed": 0,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 258,
-      "ms": 2210
+      "published": 265,
+      "ms": 192
     },
     {
       "slug": "zscaler",
       "name": "Zscaler",
       "mode": "fetch",
       "status": "ok",
-      "fetched": 345,
-      "us": 138,
-      "added": 7,
-      "removed": 10,
+      "fetched": 343,
+      "us": 137,
+      "added": 1,
+      "removed": 2,
       "dead": 0,
       "detailsFetched": 0,
-      "published": 138,
-      "ms": 1062
+      "published": 137,
+      "ms": 1262
     }
   ],
   "unclassified": [
@@ -1929,86 +1927,6 @@
     {
       "company": "amd",
       "title": "Browser Ecosystem Enablement"
-    },
-    {
-      "company": "broadcom",
-      "title": "HBM & D2D IP Applications Support Team Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "A-Shift Material Handler"
-    },
-    {
-      "company": "broadcom",
-      "title": "Wafer Fab Material Handler"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 3"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Mfg Support Ops 2"
-    },
-    {
-      "company": "broadcom",
-      "title": "Product Line Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Sr. Facility Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "DA Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Global Commercial Partner Practice Development & Activation Lead"
-    },
-    {
-      "company": "broadcom",
-      "title": "Material Handler"
-    },
-    {
-      "company": "broadcom",
-      "title": "Agile Leader"
-    },
-    {
-      "company": "broadcom",
-      "title": "Agile Leader"
-    },
-    {
-      "company": "broadcom",
-      "title": "MSD Support Manager"
-    },
-    {
-      "company": "broadcom",
-      "title": "Technical Lead / EPM"
-    },
-    {
-      "company": "broadcom",
-      "title": "Director of Advanced Technology"
     },
     {
       "company": "visa",
@@ -2147,52 +2065,84 @@
       "title": "Senior Director, Head of Visa Direct Ecosystem, North America"
     },
     {
-      "company": "mastercard",
-      "title": "Vice President, Product Development, Digital Commerce Services"
+      "company": "broadcom",
+      "title": "HBM & D2D IP Applications Support Team Manager"
     },
     {
-      "company": "mastercard",
-      "title": "Manager, Franchise Growth & Enablement team"
+      "company": "broadcom",
+      "title": "A-Shift Material Handler"
     },
     {
-      "company": "mastercard",
-      "title": "Director, Center for Inclusive Growth - Tech for Good"
+      "company": "broadcom",
+      "title": "Wafer Fab Material Handler"
     },
     {
-      "company": "mastercard",
-      "title": "Manager, Partner Success"
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
     },
     {
-      "company": "mastercard",
-      "title": "Manager, Mergers and Acquisitions"
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
     },
     {
-      "company": "mastercard",
-      "title": "Director, North American B2B Secular Shift – B2C Retail & Restaurants"
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
     },
     {
-      "company": "mastercard",
-      "title": "Director, North American B2B Secular Shift – Property & Casualty Insurance"
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
     },
     {
-      "company": "mastercard",
-      "title": "Manager, Economic Modeling"
+      "company": "broadcom",
+      "title": "Mfg Support Ops 3"
     },
     {
-      "company": "mastercard",
-      "title": "Manager, Meeting & Travel Services"
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
     },
     {
-      "company": "mastercard",
-      "title": "Vice President, Enterprise Order Management"
+      "company": "broadcom",
+      "title": "Mfg Support Ops 2"
     },
     {
-      "company": "mastercard",
-      "title": "Vice President, Process Excellence & Standardization"
+      "company": "broadcom",
+      "title": "Product Line Manager"
     },
     {
-      "company": "mastercard",
-      "title": "Vice President, Global Public Sector, Tolling and Parking"
+      "company": "broadcom",
+      "title": "Sr. Facility Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "DA Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "Global Commercial Partner Practice Development & Activation Lead"
+    },
+    {
+      "company": "broadcom",
+      "title": "Material Handler"
+    },
+    {
+      "company": "broadcom",
+      "title": "Agile Leader"
+    },
+    {
+      "company": "broadcom",
+      "title": "Agile Leader"
+    },
+    {
+      "company": "broadcom",
+      "title": "MSD Support Manager"
+    },
+    {
+      "company": "broadcom",
+      "title": "Technical Lead / EPM"
+    },
+    {
+      "company": "broadcom",
+      "title": "Director of Advanced Technology"
     },
     {
       "company": "intel",
@@ -2221,322 +2171,6 @@
     {
       "company": "intel",
       "title": "Module Engineering PhD Intern New 2027"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Learning Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Principal Data Center Project Controls"
-    },
-    {
-      "company": "oracle",
-      "title": "Director/Senior Director and Commercial Owner, Interoperability Solutions"
-    },
-    {
-      "company": "oracle",
-      "title": "Corporate Affairs Snr Director-Ops"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Network Development"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Product Marketer- Oracle Life Sciences"
-    },
-    {
-      "company": "oracle",
-      "title": "Materials Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Corporate Affairs Specialist"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director Special Programs"
-    },
-    {
-      "company": "oracle",
-      "title": "Product Enablement Director"
-    },
-    {
-      "company": "oracle",
-      "title": "ACH Payments Processing Specialist"
-    },
-    {
-      "company": "oracle",
-      "title": "OCI Undergrad Technical Intern - Return Internship, Summer 2027"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Project Technical Director"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Network Development"
-    },
-    {
-      "company": "oracle",
-      "title": "NetSuite ACS - Technical Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Multimedia Producer 2"
-    },
-    {
-      "company": "oracle",
-      "title": "Multimedia Producer 2"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Management Specialist 4"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle NetSuite Director, Solution Consulting"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Federal Learning"
-    },
-    {
-      "company": "oracle",
-      "title": "Revenue Cycle Charge Services Consulting Solution Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Client Engagement Management"
-    },
-    {
-      "company": "oracle",
-      "title": "Oracle Heath Director, Engagement Executive"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Data Center Power Generation (on-site Nashville, TN)"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Project Technical Director"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Technical Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Technical Director Data Migration"
-    },
-    {
-      "company": "oracle",
-      "title": "Consulting Solution Director"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director, Network Development"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director, Strategic Client Programs"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Integrated Technologies Owner"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Private Equity Practice Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Private Equity Practice Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Network Development"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Central Programs"
-    },
-    {
-      "company": "oracle",
-      "title": "Digital Journey Leader"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Customer Acquisition Manager – Growth & Enablement"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Sustainability Reporting and Communication"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Knowledge Leader - VA Federal Consulting"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Principal Data Center Site Selection Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Federal Resource Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Partner Acceleration Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Site Sustainment Executive"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Demand Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Principal Data Center Site Selection Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Support Services"
-    },
-    {
-      "company": "oracle",
-      "title": "Lead Principal Low Voltage & Cabling SME"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Low Voltage & Cabling SME"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Director, Data Center Training (ONSITE: Nashville, TN)"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Manager, Data Center Low Voltage"
-    },
-    {
-      "company": "oracle",
-      "title": "Sr. Data Center MEP PM"
-    },
-    {
-      "company": "oracle",
-      "title": "Federal Knowledge Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "Federal Knowledge Lead"
-    },
-    {
-      "company": "oracle",
-      "title": "TA Business Partner"
-    },
-    {
-      "company": "oracle",
-      "title": "Director, Data Center Building Automation (Nashville, TN on-site)"
-    },
-    {
-      "company": "oracle",
-      "title": "Director of Building Automation (Nashville, TN)"
-    },
-    {
-      "company": "oracle",
-      "title": "Principal Data Center Site Selection Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Data Center Site Selection Manager"
-    },
-    {
-      "company": "oracle",
-      "title": "Enterprise Technical Subject Matter Expert (SME)"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Manager - Network Network Development -NRB"
-    },
-    {
-      "company": "oracle",
-      "title": "SkillBridge NetSuite Military Fellowship: September - November 2026"
-    },
-    {
-      "company": "oracle",
-      "title": "Senior Engagement Owner"
-    },
-    {
-      "company": "chevron",
-      "title": "Global Category Manager, Rigs"
-    },
-    {
-      "company": "chevron",
-      "title": "Senior SCADA Specialist"
-    },
-    {
-      "company": "chevron",
-      "title": "Drill Site Representative"
-    },
-    {
-      "company": "chevron",
-      "title": "Senior Deepwater Clastic Stratigrapher"
-    },
-    {
-      "company": "chevron",
-      "title": "Field Specialist A"
-    },
-    {
-      "company": "chevron",
-      "title": "Field Specialist A"
     },
     {
       "company": "amazon",
@@ -2573,14 +2207,6 @@
     {
       "company": "amazon",
       "title": "GTM Lead — Pipeline Generation, Studio GTM & BD"
-    },
-    {
-      "company": "amazon",
-      "title": "Principal Tech BD, ISV - AWS, Connect, AWS"
-    },
-    {
-      "company": "amazon",
-      "title": "Principal Partner Development Specialist, AWS Private Equity, Industry & Solutions (I&S)"
     },
     {
       "company": "amazon",
@@ -2656,10 +2282,6 @@
     },
     {
       "company": "amazon",
-      "title": "Senior GTM Specialist, MigMod - Media & Entertainment"
-    },
-    {
-      "company": "amazon",
       "title": "Senior Tech Bus Dev Manager, APM Video"
     },
     {
@@ -2707,168 +2329,80 @@
       "title": "Technical Trainer, eero CS"
     },
     {
-      "company": "coca-cola",
-      "title": "Director, Customer Strategic Insights"
+      "company": "mastercard",
+      "title": "Vice President, Product Development, Digital Commerce Services"
     },
     {
-      "company": "coca-cola",
-      "title": "Director, Franchise Commercial Execution"
+      "company": "mastercard",
+      "title": "Manager, Franchise Growth & Enablement team"
     },
     {
-      "company": "coca-cola",
-      "title": "Director, Franchise Commercial Execution"
+      "company": "mastercard",
+      "title": "Director, Center for Inclusive Growth - Tech for Good"
     },
     {
-      "company": "coca-cola",
-      "title": "VIK System & Solutions Director – LA28 Olympic and Paralympic Games"
+      "company": "mastercard",
+      "title": "Manager, Partner Success"
     },
     {
-      "company": "coca-cola",
-      "title": "Director, Alternate Route to Market (ARTM)"
+      "company": "mastercard",
+      "title": "Manager, Mergers and Acquisitions"
     },
     {
-      "company": "coca-cola",
-      "title": "Manager, Business Systems & Data Solutions"
+      "company": "mastercard",
+      "title": "Director, North American B2B Secular Shift – B2C Retail & Restaurants"
     },
     {
-      "company": "coca-cola",
-      "title": "Retail Execution Specialist - New Haven, CT"
+      "company": "mastercard",
+      "title": "Director, North American B2B Secular Shift – Property & Casualty Insurance"
     },
     {
-      "company": "coca-cola",
-      "title": "Senior Manager, Ingredient Application"
+      "company": "mastercard",
+      "title": "Manager, Economic Modeling"
     },
     {
-      "company": "coca-cola",
-      "title": "Director, RGM Franchise Execution (Salt Lake City UT)"
+      "company": "mastercard",
+      "title": "Manager, Meeting & Travel Services"
     },
     {
-      "company": "coca-cola",
-      "title": "Director, Global Flavor Creation"
+      "company": "mastercard",
+      "title": "Vice President, Enterprise Order Management"
     },
     {
-      "company": "procter-and-gamble",
-      "title": "Site Data Activation Leader"
+      "company": "mastercard",
+      "title": "Vice President, Process Excellence & Standardization"
     },
     {
-      "company": "procter-and-gamble",
-      "title": "Digital Commerce Senior Manager"
+      "company": "mastercard",
+      "title": "Vice President, Global Public Sector, Tolling and Parking"
     },
     {
-      "company": "procter-and-gamble",
-      "title": "2027 FIRST Conference - PhD"
+      "company": "chevron",
+      "title": "Global Category Manager, Rigs"
     },
     {
-      "company": "procter-and-gamble",
-      "title": "Site Material Leader, Hair Care"
+      "company": "chevron",
+      "title": "Senior SCADA Specialist"
     },
     {
-      "company": "procter-and-gamble",
-      "title": "Purchases Manager –Innovation and Automation"
+      "company": "chevron",
+      "title": "Drill Site Representative"
     },
     {
-      "company": "procter-and-gamble",
-      "title": "Integrated Growth Leader Walmart"
+      "company": "chevron",
+      "title": "Senior Deepwater Clastic Stratigrapher"
     },
     {
-      "company": "procter-and-gamble",
-      "title": "Introduction to Corporate Aviation Seminar - Pilot"
+      "company": "chevron",
+      "title": "Field Specialist A"
     },
     {
-      "company": "procter-and-gamble",
-      "title": "FHH Capital Purchases Manager - Band 1"
+      "company": "chevron",
+      "title": "Field Specialist A"
     },
     {
-      "company": "procter-and-gamble",
-      "title": "High School Work Based Learning Program"
-    },
-    {
-      "company": "procter-and-gamble",
-      "title": "Start-Up Leader, North Chicago Plant"
-    },
-    {
-      "company": "procter-and-gamble",
-      "title": "Human Resource Business Partner"
-    },
-    {
-      "company": "procter-and-gamble",
-      "title": "PrIME Key User"
-    },
-    {
-      "company": "procter-and-gamble",
-      "title": "Oral Care Quality Assurance Manager External Supply Solutions"
-    },
-    {
-      "company": "procter-and-gamble",
-      "title": "Purchases Internship"
-    },
-    {
-      "company": "procter-and-gamble",
-      "title": "Quality Assurance Internship"
-    },
-    {
-      "company": "procter-and-gamble",
-      "title": "Media Manager Internship"
-    },
-    {
-      "company": "procter-and-gamble",
-      "title": "TikTok Shop Manager - Hair Care"
-    },
-    {
-      "company": "procter-and-gamble",
-      "title": "SNO - PM Leader - Tech 3"
-    },
-    {
-      "company": "cisco",
-      "title": "Senior Manager, Strategic Programs & Content"
-    },
-    {
-      "company": "cisco",
-      "title": "Project Specialist"
-    },
-    {
-      "company": "cisco",
-      "title": "Business Analysis Manager"
-    },
-    {
-      "company": "cisco",
-      "title": "Account Development Representative II (Full Time) United States - Virtual Demand Center"
-    },
-    {
-      "company": "cisco",
-      "title": "Consulting Engineering Technical Leader"
-    },
-    {
-      "company": "cisco",
-      "title": "Consulting Engineering Technical Leader"
-    },
-    {
-      "company": "cisco",
-      "title": "Leader, Supplier Management"
-    },
-    {
-      "company": "cisco",
-      "title": "Consulting Engineering Technical Leader"
-    },
-    {
-      "company": "cisco",
-      "title": "Partner Alliance Manager - Splunk PBST"
-    },
-    {
-      "company": "cisco",
-      "title": "2024886 Consulting Engineering Technical Leader - Enterprise Networking/Automation"
-    },
-    {
-      "company": "cisco",
-      "title": "2024826 Consulting Engineering Technical Leader"
-    },
-    {
-      "company": "cisco",
-      "title": "Safety Engineering Technical Leader (Hybrid)"
-    },
-    {
-      "company": "cisco",
-      "title": "Signal and Power Integrity Technical Leader (Hybrid)"
+      "company": "caterpillar",
+      "title": "Senior Performance/Simulation/Application Engineering Specialist"
     },
     {
       "company": "caterpillar",
@@ -3013,6 +2547,130 @@
     {
       "company": "caterpillar",
       "title": "Melting Specialist- 2nd and 3rd Shift- Cast metal Org. (CMO)"
+    },
+    {
+      "company": "apple",
+      "title": "Flagship Leader"
+    },
+    {
+      "company": "apple",
+      "title": "US - Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "Shipping Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "Change Management Training Lead, AppleCare Technologies"
+    },
+    {
+      "company": "apple",
+      "title": "Caffe Macs Barista"
+    },
+    {
+      "company": "apple",
+      "title": "Caffe Macs Steward"
+    },
+    {
+      "company": "apple",
+      "title": "AIML EPM Manager - Strategic Data Solutions"
+    },
+    {
+      "company": "apple",
+      "title": "Lease Manager"
+    },
+    {
+      "company": "apple",
+      "title": "Senior Development Services Manager"
+    },
+    {
+      "company": "apple",
+      "title": "Specialty Surfaces Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "Strategic Foresight and Trend Intelligence"
+    },
+    {
+      "company": "apple",
+      "title": "Moves, Adds and Changes Specialist"
+    },
+    {
+      "company": "apple",
+      "title": "Digital Experience Strategist"
+    },
+    {
+      "company": "apple",
+      "title": "Caffe Macs Prep Cook"
+    },
+    {
+      "company": "apple",
+      "title": "Development Services Manager"
+    },
+    {
+      "company": "apple",
+      "title": "Americas Region and Executive Travel Manager"
+    },
+    {
+      "company": "apple",
+      "title": "People Services & Support Technology Lead"
+    },
+    {
+      "company": "apple",
+      "title": "Applied Data Solutions Program, Internships – Summer 2027"
+    },
+    {
+      "company": "apple",
+      "title": "Manager, Localization Technology"
+    },
+    {
+      "company": "apple",
+      "title": "MBA Internships"
+    },
+    {
+      "company": "apple",
+      "title": "Agentic Experience Strategist"
+    },
+    {
+      "company": "apple",
+      "title": "Strategic Foresight and Trend Intelligence"
+    },
+    {
+      "company": "apple",
+      "title": "Agentic Experience Intelligence Lead"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Area Vice President (Florida) - Johnson & Johnson MedTech, Circulatory Restoration (Shockwave IVL)"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Post Doc, Real-World Evidence"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Postdoctoral Scholar 3Rs Innovation"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Postdoctoral Scholar 3Rs Innovation"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Senior Thought Leader Liaison, Lymphoid & Myeloid Malignancies – Northeast"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Senior Thought Leader Liaison, Lymphoid & Myeloid Malignancies – Southeast"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Senior Thought Leader Liaison, Lymphoid & Myeloid Malignancies – Central"
+    },
+    {
+      "company": "johnson-and-johnson",
+      "title": "Senior Thought Leader Liaison, Lymphoid & Myeloid Malignancies – West"
     },
     {
       "company": "johnson-and-johnson",
@@ -3231,12 +2889,584 @@
       "title": "ASAM/ SAM - Omaha"
     },
     {
-      "company": "morgan-stanley",
-      "title": "Non Producing, Branch Manager"
+      "company": "oracle",
+      "title": "Senior Manager, Learning Services"
     },
     {
-      "company": "morgan-stanley",
-      "title": "MSIM - Capital Partners - Pre-MBA Acquisitions Associate (2027)"
+      "company": "oracle",
+      "title": "Director, Learning Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Lead Principal Data Center Project Controls"
+    },
+    {
+      "company": "oracle",
+      "title": "Director/Senior Director and Commercial Owner, Interoperability Solutions"
+    },
+    {
+      "company": "oracle",
+      "title": "Corporate Affairs Snr Director-Ops"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Manager, Network Development"
+    },
+    {
+      "company": "oracle",
+      "title": "Lead Product Marketer- Oracle Life Sciences"
+    },
+    {
+      "company": "oracle",
+      "title": "Materials Manager"
+    },
+    {
+      "company": "oracle",
+      "title": "Corporate Affairs Specialist"
+    },
+    {
+      "company": "oracle",
+      "title": "Product Enablement Director"
+    },
+    {
+      "company": "oracle",
+      "title": "ACH Payments Processing Specialist"
+    },
+    {
+      "company": "oracle",
+      "title": "OCI Undergrad Technical Intern - Return Internship, Summer 2027"
+    },
+    {
+      "company": "oracle",
+      "title": "Consulting Project Technical Director"
+    },
+    {
+      "company": "oracle",
+      "title": "Manager, Data Center Low Voltage"
+    },
+    {
+      "company": "oracle",
+      "title": "Manager, Data Center Support Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Director, Network Development"
+    },
+    {
+      "company": "oracle",
+      "title": "NetSuite ACS - Technical Lead"
+    },
+    {
+      "company": "oracle",
+      "title": "Multimedia Producer 2"
+    },
+    {
+      "company": "oracle",
+      "title": "Multimedia Producer 2"
+    },
+    {
+      "company": "oracle",
+      "title": "Lead Management Specialist 4"
+    },
+    {
+      "company": "oracle",
+      "title": "Oracle NetSuite Director, Solution Consulting"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Manager, Federal Learning"
+    },
+    {
+      "company": "oracle",
+      "title": "Revenue Cycle Charge Services Consulting Solution Lead"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Manager, Client Engagement Management"
+    },
+    {
+      "company": "oracle",
+      "title": "Oracle Heath Director, Engagement Executive"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Manager, Data Center Power Generation (on-site Nashville, TN)"
+    },
+    {
+      "company": "oracle",
+      "title": "Consulting Project Technical Director"
+    },
+    {
+      "company": "oracle",
+      "title": "Consulting Technical Manager"
+    },
+    {
+      "company": "oracle",
+      "title": "Consulting Technical Director Data Migration"
+    },
+    {
+      "company": "oracle",
+      "title": "Consulting Solution Director"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Director, Network Development"
+    },
+    {
+      "company": "oracle",
+      "title": "Principal Data Center Support Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Manager, Data Center Support Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Director, Strategic Client Programs"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Integrated Technologies Owner"
+    },
+    {
+      "company": "oracle",
+      "title": "Manager, Data Center Support Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Manager, Data Center Support Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Private Equity Practice Lead"
+    },
+    {
+      "company": "oracle",
+      "title": "Private Equity Practice Lead"
+    },
+    {
+      "company": "oracle",
+      "title": "Manager, Network Development"
+    },
+    {
+      "company": "oracle",
+      "title": "Director, Central Programs"
+    },
+    {
+      "company": "oracle",
+      "title": "Digital Journey Leader"
+    },
+    {
+      "company": "oracle",
+      "title": "Principal Data Center Support Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Principal Data Center Support Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Principal Data Center Support Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Customer Acquisition Manager – Growth & Enablement"
+    },
+    {
+      "company": "oracle",
+      "title": "Director, Sustainability Reporting and Communication"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Knowledge Leader - VA Federal Consulting"
+    },
+    {
+      "company": "oracle",
+      "title": "Lead Principal Data Center Site Selection Manager"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Federal Resource Manager"
+    },
+    {
+      "company": "oracle",
+      "title": "Partner Acceleration Manager"
+    },
+    {
+      "company": "oracle",
+      "title": "Site Sustainment Executive"
+    },
+    {
+      "company": "oracle",
+      "title": "Principal Demand Manager"
+    },
+    {
+      "company": "oracle",
+      "title": "Director, Data Center Low Voltage"
+    },
+    {
+      "company": "oracle",
+      "title": "Director, Data Center Low Voltage"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Manager, Data Center Low Voltage"
+    },
+    {
+      "company": "oracle",
+      "title": "Lead Principal Data Center Site Selection Manager"
+    },
+    {
+      "company": "oracle",
+      "title": "Manager, Data Center Support Services"
+    },
+    {
+      "company": "oracle",
+      "title": "Lead Principal Low Voltage & Cabling SME"
+    },
+    {
+      "company": "oracle",
+      "title": "Principal Low Voltage & Cabling SME"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Director, Data Center Training (ONSITE: Nashville, TN)"
+    },
+    {
+      "company": "oracle",
+      "title": "Manager, Data Center Low Voltage"
+    },
+    {
+      "company": "oracle",
+      "title": "Manager, Data Center Low Voltage"
+    },
+    {
+      "company": "oracle",
+      "title": "Sr. Data Center MEP PM"
+    },
+    {
+      "company": "oracle",
+      "title": "Federal Knowledge Lead"
+    },
+    {
+      "company": "oracle",
+      "title": "Federal Knowledge Lead"
+    },
+    {
+      "company": "oracle",
+      "title": "TA Business Partner"
+    },
+    {
+      "company": "oracle",
+      "title": "Director, Data Center Building Automation (Nashville, TN on-site)"
+    },
+    {
+      "company": "oracle",
+      "title": "Director of Building Automation (Nashville, TN)"
+    },
+    {
+      "company": "oracle",
+      "title": "Principal Data Center Site Selection Manager"
+    },
+    {
+      "company": "oracle",
+      "title": "Data Center Site Selection Manager"
+    },
+    {
+      "company": "oracle",
+      "title": "Enterprise Technical Subject Matter Expert (SME)"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Manager - Network Network Development -NRB"
+    },
+    {
+      "company": "oracle",
+      "title": "SkillBridge NetSuite Military Fellowship: September - November 2026"
+    },
+    {
+      "company": "oracle",
+      "title": "Senior Engagement Owner"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Site Data Activation Leader"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Digital Commerce Senior Manager"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "2027 FIRST Conference - PhD"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Site Material Leader, Hair Care"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Purchases Manager –Innovation and Automation"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Integrated Growth Leader Walmart"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Introduction to Corporate Aviation Seminar - Pilot"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "FHH Capital Purchases Manager - Band 1"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "High School Work Based Learning Program"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Human Resource Business Partner"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "PrIME Key User"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Oral Care Quality Assurance Manager External Supply Solutions"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Purchases Internship"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Quality Assurance Internship"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "Media Manager Internship"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "TikTok Shop Manager - Hair Care"
+    },
+    {
+      "company": "procter-and-gamble",
+      "title": "SNO - PM Leader - Tech 3"
+    },
+    {
+      "company": "cisco",
+      "title": "Senior Manager, Strategic Programs & Content"
+    },
+    {
+      "company": "cisco",
+      "title": "Project Specialist"
+    },
+    {
+      "company": "cisco",
+      "title": "Business Analysis Manager"
+    },
+    {
+      "company": "cisco",
+      "title": "Account Development Representative II (Full Time) United States - Virtual Demand Center"
+    },
+    {
+      "company": "cisco",
+      "title": "Consulting Engineering Technical Leader"
+    },
+    {
+      "company": "cisco",
+      "title": "Consulting Engineering Technical Leader"
+    },
+    {
+      "company": "cisco",
+      "title": "Leader, Supplier Management"
+    },
+    {
+      "company": "cisco",
+      "title": "Consulting Engineering Technical Leader"
+    },
+    {
+      "company": "cisco",
+      "title": "Partner Alliance Manager - Splunk PBST"
+    },
+    {
+      "company": "cisco",
+      "title": "2024886 Consulting Engineering Technical Leader - Enterprise Networking/Automation"
+    },
+    {
+      "company": "cisco",
+      "title": "2024826 Consulting Engineering Technical Leader"
+    },
+    {
+      "company": "cisco",
+      "title": "Safety Engineering Technical Leader (Hybrid)"
+    },
+    {
+      "company": "cisco",
+      "title": "Signal and Power Integrity Technical Leader (Hybrid)"
+    },
+    {
+      "company": "coca-cola",
+      "title": "Director, Customer Strategic Insights"
+    },
+    {
+      "company": "coca-cola",
+      "title": "Director, Franchise Commercial Execution"
+    },
+    {
+      "company": "coca-cola",
+      "title": "Director, Franchise Commercial Execution"
+    },
+    {
+      "company": "coca-cola",
+      "title": "VIK System & Solutions Director – LA28 Olympic and Paralympic Games"
+    },
+    {
+      "company": "coca-cola",
+      "title": "Director, Alternate Route to Market (ARTM)"
+    },
+    {
+      "company": "coca-cola",
+      "title": "Manager, Business Systems & Data Solutions"
+    },
+    {
+      "company": "coca-cola",
+      "title": "Retail Execution Specialist - New Haven, CT"
+    },
+    {
+      "company": "coca-cola",
+      "title": "Senior Manager, Ingredient Application"
+    },
+    {
+      "company": "coca-cola",
+      "title": "Director, RGM Franchise Execution (Salt Lake City UT)"
+    },
+    {
+      "company": "coca-cola",
+      "title": "Director, Global Flavor Creation"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Applications Engineering Intern"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Digital Failure Analysis Intern - MS/PhD - Lehi, UT"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Senior Paid Search Strategist"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Applications Manager | SR-WVB"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Section Manager - YE/Defect Metrology (SM1)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Test Manager | LP-SPS"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program (Santa Clara, CA)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Environmental Specialist (Sherman, Texas)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program - Digital (East Region)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program (Digital Selling – Dallas, TX)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Section Manager - Process Development (SM1)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "SFC (MES) Domain Leader – Wafer Fabs"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "SiGe HBT Device Expert"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program - Digital (Texas Region)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program - Digital (West Region)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program (West Region)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program (Waltham, MA)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program (East Region)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "BCD Technologist"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Product Engineering Intern"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program - Digital (Santa Clara, CA)"
+    },
+    {
+      "company": "texas-instruments",
+      "title": "Field Applications Program (Texas Region)"
+    },
+    {
+      "company": "ge-aerospace",
+      "title": "Sub Section Recovery Leader"
+    },
+    {
+      "company": "ge-aerospace",
+      "title": "Digital Tools Leader-ITC"
+    },
+    {
+      "company": "ge-aerospace",
+      "title": "Senior Utility Manager"
+    },
+    {
+      "company": "ge-aerospace",
+      "title": "Executive – Digital Technology Transformation Leader"
+    },
+    {
+      "company": "ge-aerospace",
+      "title": "FLIGHT DECK Leader"
+    },
+    {
+      "company": "ge-aerospace",
+      "title": "Military Field Service Representative T64"
+    },
+    {
+      "company": "ge-aerospace",
+      "title": "Safety Management System (SMS) Focal"
+    },
+    {
+      "company": "ge-aerospace",
+      "title": "Auburn Quality Systems Leader"
     },
     {
       "company": "morgan-stanley",
@@ -3245,6 +3475,14 @@
     {
       "company": "morgan-stanley",
       "title": "International Registered CSA"
+    },
+    {
+      "company": "morgan-stanley",
+      "title": "Non Producing, Branch Manager"
+    },
+    {
+      "company": "morgan-stanley",
+      "title": "MSIM - Capital Partners - Pre-MBA Acquisitions Associate (2027)"
     },
     {
       "company": "morgan-stanley",
@@ -3265,246 +3503,6 @@
     {
       "company": "morgan-stanley",
       "title": "PWM Intern"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Team Administator"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Associate, Banking"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Executive Service Specialist, Associate"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Associate, Strats"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Quants/Strats (Institutional Securities) : Job Level - Associate"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Fixed Income Division - Vice President, SPG Modeling Strategist (New York)"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Group Director"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Branch Manager, Producing"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "GIMA Operational Due Diligence (OpDD) Vice President/Executive Director"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "KYC Service Director"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Institutional Client Specialist, Associate/AVP - Arizona"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Institutional Client Specialist, Associate/AVP - Utah"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Non Producing, Branch Manager"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "JR044967 Fixed Income Division - Associate/Vice President, Interest Rate Structuring (New York)"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Vice President, Project Controls"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Fixed Income Division – Vice President, FX Options Strat (New York)"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Concentrated Equity Specialist, ED"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Fixed Income Division – Associate/Vice President, Document Negotiator (New York)"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Associate, Banking"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Associate, Research"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Vice President, Lead Tech Program Mgmt"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Associate, Banking"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "2027 Client Engagement Virtual Engagement Associate (VEA) Program | Dallas, TX"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Mortgage Specialist"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Team Manager, Executive Relationship Management"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "NFR Framework Program Support Professional"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Corporate Deposits Service Lead | Product Servicing - Executive Director"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Lead Equity Flow Derivatives Java Dev - Vice President"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "VEA - Team Manager"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Branch Manager, Non-Producing"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Intern"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Fixed Income Division - Municipal Securities - VP/ED, Structuring (New York)"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Lead Solution Manager - Parametric"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Vice President - Enterprise Process Enablement - Parametric"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Branch Manager, Non-Producing"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Restricted Securities Associate"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Branch Manager, Non-Producing"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Institutional Equity Division – Director, Fund Services Investor Experience (New York/Purchase)"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Advisor Legacy Program Execution Lead, AVP / VP"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Institutional Client Specialist, Associate/AVP - New York / Purchase"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Non Producing, Branch Manager"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Group Director"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Group Director"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Restricted Securities Associate"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "NFR Framework Policies Professional"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Director, Bank NFR Policies & Procedures Specialist"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Branch Manager, Non-Producing"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "MSIM Tactical Value, Acquisitions Associate (2027 Program)"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Non Producing, Branch Manager"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "VP, Complaints Intake Manager"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Group Director"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Institutional Equity Division – Director/VP, Fund Services - Documentation (New York/Purchase)"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Institutional Equity Division – Associate, Fund Services Investor Services (New York/Purchase)"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Digital Assets - Vice President"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Equities Trade Support- Director"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Institutional Reporting Specialist"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Intern - Bilingual Eglish/Mandarin"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Intern"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Vice President - Senior KYC Advisory Officer"
-    },
-    {
-      "company": "morgan-stanley",
-      "title": "Branch Manager, Producing"
     }
   ]
 }
