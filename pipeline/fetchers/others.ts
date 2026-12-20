@@ -75,31 +75,27 @@ export const amd: Fetcher = {
 /** Rippling ATS public board API. List, then per-job details. */
 export const rippling: Fetcher = {
   async list({ company, http }) {
-    // The board lists a job once per location; merge them by id.
+    // Rippling's public board API (moved from ats.rippling.com/api/v2 in Dec 2026; that host now sits behind a bot check).
+    // It lists a job once per location, with no country or workplace fields; merge by id and read both from the label.
     const byId = new Map<string, RawJob>();
-    for (let page = 0, pages = 1; page < pages; page++) {
-      const res = await http.json<any>(`https://ats.rippling.com/api/v2/board/${company.board}/jobs?page=${page}&pageSize=100`);
-      pages = res.totalPages ?? 1;
-      for (const j of res.items ?? []) {
-        const prev = byId.get(j.id);
-        if (prev) {
-          prev.locations.push(...(j.locations ?? []).map((l: any) => l.name));
-          prev.countryCodes!.push(...(j.locations ?? []).map((l: any) => l.countryCode).filter(Boolean));
-          continue;
-        }
-        byId.set(j.id, {
-          sourceId: j.id,
-          title: j.name,
-          locations: (j.locations ?? []).map((l: any) => l.name),
-          countryCodes: (j.locations ?? []).map((l: any) => l.countryCode).filter(Boolean),
-          workplace: (j.locations ?? []).some((l: any) => l.workplaceType === 'REMOTE') ? 'remote' : (j.locations ?? []).some((l: any) => l.workplaceType === 'HYBRID') ? 'hybrid' : 'onsite',
-          team: j.department?.displayName,
-          applyUrl: j.url,
-          sourceUrl: j.url,
-          hints: [j.department?.name].filter(Boolean),
-        });
-      }
+    const res = await http.json<any[]>(`https://api.rippling.com/platform/api/ats/v1/board/${company.board}/jobs`);
+    for (const j of res ?? []) {
+      const loc: string = j.workLocation?.label ?? '';
+      const prev = byId.get(j.uuid);
+      if (prev) { if (loc && !prev.locations.includes(loc)) prev.locations.push(loc); continue; }
+      byId.set(j.uuid, {
+        sourceId: j.uuid,
+        title: j.name,
+        locations: loc ? [loc] : [],
+        workplace: /remote/i.test(loc) ? 'remote' : /hybrid/i.test(loc) ? 'hybrid' : 'onsite',
+        team: j.department?.label,
+        applyUrl: j.url,
+        sourceUrl: j.url,
+        hints: [j.department?.label].filter(Boolean),
+      });
     }
+    // A job is remote/hybrid only if every location says so.
+    for (const j of byId.values()) if (j.locations.length > 1 && !j.locations.every((l) => /remote|hybrid/i.test(l))) j.workplace = 'onsite';
     return [...byId.values()];
   },
   async details({ company, http, detailBudget, haveDescription }, jobs) {

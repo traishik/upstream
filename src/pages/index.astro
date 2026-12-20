@@ -21,6 +21,16 @@ const AdsWidget = widgetFor('ads');
 const lowerWidgets = modules.filter((x) => !['ads', 'jobs', 'companies'].includes(x.id) && (x.id !== 'insiders' || visibleNotes().length > 0)).sort((a, b) => (a.navOrder ?? 99) - (b.navOrder ?? 99)).map((x) => widgetFor(x.id)).filter(Boolean);
 ---
 <Base>
+  {/* Tells Google the site's name ("Upstream Jobs"), so a search for it isn't read as the generic "upstream jobs". */}
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'WebSite', name: 'Upstream Jobs', alternateName: ['Upstream', 'upstreamjobs.org', 'UpstreamJobs'],
+    url: 'https://upstreamjobs.org/',
+    potentialAction: { '@type': 'SearchAction', target: 'https://upstreamjobs.org/jobs/?q={search_term_string}', 'query-input': 'required name=search_term_string' },
+  })} />
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'Organization', name: 'Upstream Jobs', url: 'https://upstreamjobs.org/', logo: 'https://upstreamjobs.org/favicon.svg',
+    founder: { '@type': 'Person', name: 'Traishik Akuli', url: 'https://upstreamjobs.org/about/' },
+  })} />
   <Hero live={m.total} newToday={m.newToday} refreshedAgo={timeAgo(new Date(m.generatedAt).getTime())} refreshedAt={m.generatedAt} />
 
   {AdsWidget && <AdsWidget />}

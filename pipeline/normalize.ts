@@ -29,6 +29,7 @@ export function isUsLocation(loc: string): boolean {
   if (!s) return false;
   if (/united states|\bUSA\b|\bU\.S\.A?\b|^US\b|\bUS$|\bUS[,\s-]|\bUS\)|\(US|AMER - US|North America/i.test(s)) return true;
   if (NON_US.test(s)) return false;
+  if (/^[A-Z]{2}$/.test(s) && STATES[s]) return true; // a bare state code, e.g. Rippling's "RI"
   const m = s.match(/,\s*([A-Z]{2})\b/);
   if (m && STATES[m[1]]) return true;
   if (STATE_NAMES.some((n) => new RegExp(`\\b${n}\\b`, 'i').test(s))) return true;
