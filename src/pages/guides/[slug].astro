@@ -1,0 +1,34 @@
+---
+import Base from '@/layouts/Base.astro';
+import { guides, type Guide } from '@/lib/guides';
+import { site } from '@site';
+
+export function getStaticPaths() {
+  return guides().map((g) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props as { g: Guide };
+const fm = g.frontmatter;
+const others = guides().filter((x) => x.slug !== g.slug).slice(0, 3);
+const ld = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: fm.title, description: fm.description,
+  dateModified: fm.updated, author: { '@type': 'Person', name: site.owner, url: `${site.url}/about/` },
+  publisher: { '@type': 'Organization', name: 'Upstream Jobs', url: `${site.url}/` },
+  mainEntityOfPage: `${site.url}/guides/${g.slug}/`,
+};
+---
+<Base title={fm.title} description={fm.description} noindex={!!fm.draft}>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <article class="mx-auto max-w-3xl px-4 pb-24 pt-16 sm:px-8">
+    <a href="/guides/" class="meta hover:text-ink">← All guides</a>
+    <h1 class="mt-6 text-[length:var(--t-h1)]">{fm.title}</h1>
+    <p class="meta mt-4">By <a class="hover:text-ink" href="/about/">{site.owner}</a>{fm.updated && <> · Updated {new Date(fm.updated + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</>}</p>
+    {fm.draft && <p class="meta mt-4 text-accent">Draft: only visible in local previews</p>}
+    <div class="prose-job mt-10"><g.Content /></div>
+    {others.length > 0 && (
+      <aside class="mt-16 border-t border-hairline pt-8">
+        <h2 class="meta">More guides</h2>
+        <ul class="mt-4 space-y-3">{others.map((o) => <li><a class="link" href={`/guides/${o.slug}/`}>{o.frontmatter.title}</a></li>)}</ul>
+      </aside>
+    )}
+  </article>
+</Base>

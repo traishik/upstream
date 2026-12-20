@@ -1,0 +1,49 @@
+---
+// Who is hiring right now: new roles in the last 7 days by company, job family and city.
+import Base from '@/layouts/Base.astro';
+import Bar from '@/components/ui/Bar.astro';
+import { companyStats, overview } from '@/lib/insights';
+import { loadManifest } from '@/lib/manifest';
+
+const o = overview();
+const cs = companyStats(10);
+const top = [...cs].sort((a, b) => b.new7 - a.new7).filter((c) => c.new7 > 0).slice(0, 20);
+const fastest = [...cs].filter((c) => c.live >= 50).sort((a, b) => b.newShare - a.newShare).slice(0, 10);
+const fns = [...o.functions].sort((a, b) => b.new7 - a.new7);
+const asOf = new Date(loadManifest().generatedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/Los_Angeles' });
+const fmt = (n: number) => n.toLocaleString('en-US');
+const lead = top[0];
+---
+<Base title="Who is hiring right now" description={`${fmt(o.new7)} new roles in the last 7 days across ${o.companies} companies' careers pages${lead ? `, led by ${lead.name} (${fmt(lead.new7)})` : ''}. By company, job family and city, updated every 6 hours.`}>
+  <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
+    <a href="/insights/" class="meta hover:text-ink">← Insights</a>
+    <h1 class="mt-6 max-w-3xl text-[length:var(--t-h1)]">Who is hiring right now</h1>
+    <p class="mt-6 max-w-2xl text-lg text-muted">
+      {fmt(o.new7)} roles appeared on company careers pages in the 7 days to {asOf}.
+      {lead && <>{lead.name} posted the most ({fmt(lead.new7)}).</>} Counts are roles we saw for the first time, after checking each one is live.
+    </p>
+
+    <div class="mt-16 grid gap-16 lg:grid-cols-2">
+      <div>
+        <h2 class="text-[length:var(--t-h3)]">Most new roles this week</h2>
+        <ul class="mt-6">{top.map((c) => <Bar label={c.name} value={c.new7} max={top[0]?.new7 ?? 1} href={`/jobs/?company=${c.slug}&posted=7d`} />)}</ul>
+      </div>
+      <div>
+        <h2 class="text-[length:var(--t-h3)]">Growing fastest</h2>
+        <p class="mt-2 text-sm text-muted">Share of each company's open roles that are new this week (companies with 50+ roles).</p>
+        <ul class="mt-6">{fastest.map((c) => <Bar label={c.name} value={c.newShare} max={fastest[0]?.newShare || 1} display={`${c.newShare}%`} tone="live" href={`/companies/${c.slug}/`} />)}</ul>
+      </div>
+      <div>
+        <h2 class="text-[length:var(--t-h3)]">New roles by job family</h2>
+        <ul class="mt-6">{fns.map((f) => <Bar label={f.label} value={f.new7} max={fns[0]?.new7 || 1} href={`/jobs/?function=${f.id}&posted=7d`} />)}</ul>
+      </div>
+      <div>
+        <h2 class="text-[length:var(--t-h3)]">Where the roles are</h2>
+        <p class="mt-2 text-sm text-muted">All live roles by city. A role listed in several cities counts in each. {o.remoteShare}% are fully remote and {o.hybridShare}% hybrid.</p>
+        <ul class="mt-6">{o.cities.map((c) => <Bar label={c.city} value={c.n} max={o.cities[0]?.n ?? 1} tone="muted" href={`/jobs/?loc=${encodeURIComponent(c.city)}`} />)}</ul>
+      </div>
+    </div>
+
+    <p class="mt-16 max-w-2xl text-sm text-muted">We follow {o.companies} large US employers, not the whole market, so a company's share here says as much about how many roles it posts as about how fast it hires. <a class="link" href="/insights/">How we count →</a></p>
+  </section>
+</Base>

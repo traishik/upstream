@@ -1,0 +1,23 @@
+---
+import Base from '@/layouts/Base.astro';
+import { guides } from '@/lib/guides';
+
+const list = guides();
+---
+<Base noindex={list.length === 0} title="Guides for job seekers" description="Practical guides for job seekers: visa sponsorship, spotting ghost jobs, reading pay ranges, asking for referrals and applying at the source.">
+  <section class="mx-auto max-w-4xl px-4 pb-24 pt-16 sm:px-8">
+    <p class="meta">Guides</p>
+    <h1 class="mt-4 text-[length:var(--t-h1)]">Guides for the job hunt</h1>
+    <p class="mt-6 max-w-2xl text-lg text-muted">Short, practical answers to the questions that come up between "this looks interesting" and "I applied".</p>
+    <ul class="mt-12 divide-y divide-hairline border-y border-hairline">
+      {list.map((g) => (
+        <li><a href={`/guides/${g.slug}/`} class="group block py-8">
+          <h2 class="text-[length:var(--t-h3)] transition-colors duration-200 group-hover:text-accent">{g.frontmatter.title}</h2>
+          <p class="mt-2 text-muted">{g.frontmatter.description}</p>
+          {g.frontmatter.draft && <p class="meta mt-2 text-accent">Draft (only visible in local previews)</p>}
+        </a></li>
+      ))}
+    </ul>
+    <p class="mt-12 text-sm text-muted">For data on the market itself, see <a class="link" href="/insights/">Insights</a>.</p>
+  </section>
+</Base>

@@ -1,0 +1,57 @@
+---
+// Pay ranges published in job postings: who publishes them, and what they say by job family.
+import Base from '@/layouts/Base.astro';
+import Bar from '@/components/ui/Bar.astro';
+import { payStats, usd } from '@/lib/insights';
+
+const p = payStats();
+const share = p.total ? Math.round((p.withPay / p.total) * 100) : 0;
+const maxP75 = Math.max(...p.byFunction.map((f) => f.p75), 1);
+const fmt = (n: number) => n.toLocaleString('en-US');
+---
+<Base title="Pay ranges in job postings, by job family and company" description={`What ${fmt(p.withPay)} job postings with a published pay range say: typical ranges by job family, and which large employers publish pay. Updated every 6 hours.`}>
+  <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
+    <a href="/insights/" class="meta hover:text-ink">← Insights</a>
+    <h1 class="mt-6 max-w-3xl text-[length:var(--t-h1)]">What job postings say about pay</h1>
+    <p class="mt-6 max-w-2xl text-lg text-muted">
+      {fmt(p.withPay)} of {fmt(p.total)} live roles ({share}%) publish a yearly pay range in a form we can read. Here is what those ranges say.
+      Many companies put pay in the text of the description instead, so those roles aren't counted here.
+    </p>
+
+    <h2 class="mt-16 text-[length:var(--t-h3)]">Typical pay range by job family</h2>
+    <p class="mt-2 max-w-2xl text-sm text-muted">The middle half of postings (25th to 75th percentile), with the median marked. Each role counts once, at the middle of its range.</p>
+    <ul class="mt-6 max-w-3xl">
+      {p.byFunction.map((f) => (
+        <li class="grid grid-cols-[minmax(7rem,14rem)_1fr_auto] items-center gap-3 py-2 text-sm">
+          <a href={`/jobs/?function=${f.id}`} class="truncate hover:text-accent">{f.label}</a>
+          <span class="relative h-2.5 rounded-full bg-surface-2" aria-hidden="true">
+            <span class="absolute h-full rounded-full bg-accent/50" style={`left:${(f.p25 / maxP75) * 100}%;width:${((f.p75 - f.p25) / maxP75) * 100}%`}></span>
+            <span class="absolute h-full w-0.5 bg-ink" style={`left:${(f.median / maxP75) * 100}%`}></span>
+          </span>
+          <span class="font-mono text-xs text-muted">{usd(f.p25)}–{usd(f.p75)} · median {usd(f.median)} · {fmt(f.n)}</span>
+        </li>
+      ))}
+    </ul>
+
+    <div class="mt-16 grid gap-16 lg:grid-cols-2">
+      <div>
+        <h2 class="text-[length:var(--t-h3)]">Who publishes pay</h2>
+        <p class="mt-2 text-sm text-muted">Share of each company's live roles with a readable pay range (companies with 20+ such roles).</p>
+        <ul class="mt-6">{p.byCompany.slice(0, 20).map((c) => <Bar label={c.name} value={c.share} max={100} display={`${c.share}% · median ${usd(c.median)}`} tone="live" href={`/companies/${c.slug}/`} />)}</ul>
+      </div>
+      {p.seniorSwe.length > 0 && (
+        <div>
+          <h2 class="text-[length:var(--t-h3)]">Senior software engineer, median posted pay</h2>
+          <p class="mt-2 text-sm text-muted">Companies with 5+ senior software engineering roles that publish a range. Base pay only: postings rarely include equity or bonus.</p>
+          <ul class="mt-6">{p.seniorSwe.map((c) => <Bar label={c.name} value={c.median} max={p.seniorSwe[0].median} display={`${usd(c.median)} · ${c.n}`} href={`/jobs/?company=${c.slug}&function=software-engineering&level=senior`} />)}</ul>
+        </div>
+      )}
+    </div>
+
+    <div class="prose-job mt-16 max-w-2xl text-sm text-muted">
+      <h2 class="text-[length:var(--t-h3)] text-ink">Read this with care</h2>
+      <p>These are ranges companies post, not what people are paid. Ranges are often wide and many cover several locations. Companies that publish pay in a structured way are mostly in tech, so the job-family numbers lean toward tech pay. Hourly roles and non-US currencies are left out.</p>
+      <p>Several US states, including California, Washington, New York and Colorado, require pay ranges in job postings. If a posting for a role in one of those states has no range, it's fair to ask the recruiter for it.</p>
+    </div>
+  </section>
+</Base>

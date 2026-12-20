@@ -1,0 +1,12 @@
+---
+/** A horizontal bar row for the /insights/ reports: label, a proportional bar, and the value. */
+interface Props { label: string; value: number; max: number; display?: string; href?: string; tone?: 'accent' | 'live' | 'muted' }
+const { label, value, max, display, href, tone = 'accent' } = Astro.props;
+const w = max > 0 ? Math.max(1, Math.round((value / max) * 100)) : 0;
+const fill = { accent: 'bg-accent/70', live: 'bg-live/70', muted: 'bg-hairline-strong' }[tone];
+---
+<li class="grid grid-cols-[minmax(7rem,12rem)_1fr_auto] items-center gap-3 py-1.5 text-sm">
+  {href ? <a href={href} class="truncate hover:text-accent">{label}</a> : <span class="truncate">{label}</span>}
+  <span class="h-2.5 rounded-full bg-surface-2" aria-hidden="true"><span class={`block h-full rounded-full ${fill}`} style={`width:${w}%`}></span></span>
+  <span class="font-mono text-xs text-muted">{display ?? value.toLocaleString('en-US')}</span>
+</li>

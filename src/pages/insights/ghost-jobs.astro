@@ -1,0 +1,42 @@
+---
+// How long roles stay open, by company: the ghost-job radar as a report.
+import Base from '@/layouts/Base.astro';
+import Bar from '@/components/ui/Bar.astro';
+import { companyStats, overview } from '@/lib/insights';
+import { RADAR } from '@/lib/jobs';
+
+const o = overview();
+const cs = companyStats(25).filter((c) => c.dated >= 25);
+const longest = [...cs].sort((a, b) => b.longShare - a.longShare || b.medianDaysOpen - a.medianDaysOpen).slice(0, 15);
+const freshest = [...cs].sort((a, b) => a.longShare - b.longShare || a.medianDaysOpen - b.medianDaysOpen).slice(0, 15);
+const fmt = (n: number) => n.toLocaleString('en-US');
+---
+<Base title="How long job postings stay open, by company" description={`${o.longShare}% of live roles at ${o.companies} large employers have been open ${RADAR.longDays}+ days; the typical role has been up ${o.medianDaysOpen} days. Which companies keep postings up longest, and which fill fast.`}>
+  <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
+    <a href="/insights/" class="meta hover:text-ink">← Insights</a>
+    <h1 class="mt-6 max-w-3xl text-[length:var(--t-h1)]">How long job postings stay open</h1>
+    <p class="mt-6 max-w-2xl text-lg text-muted">
+      The typical live role has been posted for {o.medianDaysOpen} days. {o.longShare}% have been up for {RADAR.longDays} days or more.
+      A long-open posting isn't always a ghost job: some are "evergreen" roles a company hires for all year. But it's a signal worth knowing before you spend an evening on an application.
+    </p>
+
+    <div class="mt-16 grid gap-16 lg:grid-cols-2">
+      <div>
+        <h2 class="text-[length:var(--t-h3)]">Most long-open postings</h2>
+        <p class="mt-2 text-sm text-muted">Share of each company's dated roles open {RADAR.longDays}+ days, with the typical (median) days open.</p>
+        <ul class="mt-6">{longest.map((c) => <Bar label={c.name} value={c.longShare} max={100} display={`${c.longShare}% · ${c.medianDaysOpen}d`} href={`/companies/${c.slug}/`} />)}</ul>
+      </div>
+      <div>
+        <h2 class="text-[length:var(--t-h3)]">Freshest postings</h2>
+        <p class="mt-2 text-sm text-muted">Companies whose roles turn over fastest: few long-open postings, short typical time open.</p>
+        <ul class="mt-6">{freshest.map((c) => <Bar label={c.name} value={Math.max(c.longShare, 1)} max={100} display={`${c.longShare}% · ${c.medianDaysOpen}d`} tone="live" href={`/companies/${c.slug}/`} />)}</ul>
+      </div>
+    </div>
+
+    <div class="prose-job mt-16 max-w-2xl text-sm text-muted">
+      <h2 class="text-[length:var(--t-h3)] text-ink">What to do with this</h2>
+      <p>At companies with many long-open roles, a cold application competes with a queue that may never be read. A referral or a direct note to the hiring team matters more there. At companies whose postings turn over fast, applying in the first few days counts: on the <a href="/jobs/?radar=fresh">jobs page</a>, "Fresh only" shows roles posted in the last {RADAR.freshDays} days.</p>
+      <p>We measure time open from the posting date each company publishes, and only for companies with at least 25 dated roles ({fmt(cs.length)} companies today). Some companies re-post roles, which resets the date; we can't see that.</p>
+    </div>
+  </section>
+</Base>

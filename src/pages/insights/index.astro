@@ -1,0 +1,48 @@
+---
+// Insights hub: original statistics computed from every live role on the board (updated with each refresh).
+import Base from '@/layouts/Base.astro';
+import { overview } from '@/lib/insights';
+import { loadManifest } from '@/lib/manifest';
+
+const o = overview();
+const asOf = new Date(loadManifest().generatedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/Los_Angeles' });
+const fmt = (n: number) => n.toLocaleString('en-US');
+const reports = [
+  { href: '/insights/hiring/', title: 'Who is hiring right now', hint: 'New roles this week by company, job family and city, from every live posting we track.' },
+  { href: '/insights/ghost-jobs/', title: 'How long roles stay open', hint: 'Which companies keep postings up for months, and which fill fast. Our ghost-job radar, company by company.' },
+  { href: '/insights/pay/', title: 'Pay ranges in job postings', hint: 'Which companies publish pay, and what the ranges say by job family, from the postings themselves.' },
+  { href: '/visa-sponsors/', title: 'Companies that sponsor H-1B visas', hint: 'Sponsors ranked by Department of Labor filings, with their live roles by job family.' },
+];
+---
+<Base title="Job market insights from live postings" description={`Original job-market data from ${fmt(o.live)} live roles at ${o.companies} companies: who is hiring, how long roles stay open, and what postings pay. Updated every 6 hours.`}>
+  <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
+    <p class="meta">Insights</p>
+    <h1 class="mt-4 max-w-3xl text-[length:var(--t-h1)]">What the job market looks like, straight from the source</h1>
+    <p class="mt-6 max-w-2xl text-lg text-muted">
+      Every number here comes from the {fmt(o.live)} live US roles on Upstream, read directly from {o.companies} companies' own careers pages.
+      No surveys and no samples. Updated every 6 hours; this edition is from {asOf}.
+    </p>
+
+    <dl class="mt-12 grid gap-px overflow-hidden rounded-[var(--radius)] border border-hairline bg-hairline sm:grid-cols-2 lg:grid-cols-4">
+      <div class="bg-bg p-6"><dt class="meta">Live roles</dt><dd class="mt-2 font-serif text-4xl">{fmt(o.live)}</dd></div>
+      <div class="bg-bg p-6"><dt class="meta">New in the last 7 days</dt><dd class="mt-2 font-serif text-4xl">{fmt(o.new7)}</dd></div>
+      <div class="bg-bg p-6"><dt class="meta">Typical time open</dt><dd class="mt-2 font-serif text-4xl">{o.medianDaysOpen} days</dd></div>
+      <div class="bg-bg p-6"><dt class="meta">Fully remote</dt><dd class="mt-2 font-serif text-4xl">{o.remoteShare}%</dd></div>
+    </dl>
+
+    <ul class="mt-12 grid gap-px overflow-hidden rounded-[var(--radius)] border border-hairline bg-hairline md:grid-cols-2">
+      {reports.map((r) => (
+        <li><a href={r.href} class="group flex h-full flex-col gap-3 bg-bg p-8 transition-colors duration-200 hover:bg-surface">
+          <h2 class="text-[length:var(--t-h3)]">{r.title}</h2>
+          <p class="text-sm text-muted">{r.hint}</p>
+          <span class="link mt-auto w-fit text-sm">Read the report <span aria-hidden="true">→</span></span>
+        </a></li>
+      ))}
+    </ul>
+
+    <div class="prose-job mt-16 max-w-2xl text-sm text-muted">
+      <h2 class="text-[length:var(--t-h3)] text-ink">How we count</h2>
+      <p>Upstream reads each company's own careers site every 6 hours and checks that every apply link still works. A role counts as "new" from the first time we see it. "Time open" uses the posting date the company publishes, so it only covers roles with a date ({o.datedShare}% of them). We only follow US roles{loadManifest().includeFrontline ? '' : ', and leave out hourly frontline roles such as store and warehouse shifts'}.</p>
+    </div>
+  </section>
+</Base>

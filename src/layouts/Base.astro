@@ -9,6 +9,7 @@ import { site, modules } from '@site';
 import ThemeToggle from '@/components/ui/ThemeToggle.astro';
 import { isEnabled } from '@/lib/modules';
 import { visibleNotes } from '@/lib/insiders';
+import { guides } from '@/lib/guides';
 import Analytics from '@/components/ui/Analytics.astro';
 import { loadManifest } from '@/lib/manifest';
 import { adsenseClient } from '@/lib/ads';
@@ -30,6 +31,8 @@ const nav = [
     .filter((m) => m.enabled && m.navLabel && (m.id !== 'insiders' || visibleNotes().length > 0))
     .map((m) => ({ id: m.id, href: `/${m.id}/`, navLabel: m.navLabel!, navOrder: m.navOrder ?? 99 })),
   { id: 'visa-sponsors', href: '/visa-sponsors/', navLabel: 'Visa sponsors', navOrder: 2.5 },
+  { id: 'insights', href: '/insights/', navLabel: 'Insights', navOrder: 2.6 },
+  ...(guides().length ? [{ id: 'guides', href: '/guides/', navLabel: 'Guides', navOrder: 2.7 }] : []),
 ].sort((a, b) => a.navOrder - b.navOrder);
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const adsenseAccount = isEnabled('ads') ? adsenseClient() : '';
