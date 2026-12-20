@@ -7,6 +7,7 @@
  * 4. Guard against pipeline bugs (>50% drop → skip deploy), write data + run report
  * Exit codes: 0 ok · 2 deploy should be skipped (drop guard) · 1 crash
  */
+import { recordHistory } from './history.ts';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { Classifier } from './classify.ts';
@@ -191,6 +192,9 @@ async function main() {
       includeFrontline: cfg.includeFrontline, newestForHome: cfg.output.newestForHome, staleCompanies,
     });
     state.lastPublishedTotal = published.length;
+    // Market history for the insight reports (skipped on a suspicious drop, like the deploy).
+    const h = recordHistory(published, { stateDir: dirname(path(cfg.output.stateFile)), historyDir: path('data/history') });
+    L(`history ${h.date}: +${h.added} −${h.removed}${h.firstRun ? ' (first run, baseline only)' : ''}`);
   }
   state.validators = Object.fromEntries(http.validators);
   saveState(path(cfg.output.stateFile), state);

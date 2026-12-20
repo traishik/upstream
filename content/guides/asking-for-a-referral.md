@@ -3,10 +3,8 @@ title: "How to ask for a referral (without it being awkward)"
 description: "Who to ask, what to send, and how to make it easy for someone to say yes, including when you've never met them."
 order: 5
 updated: "2026-12-20"
-draft: true
+draft: false
 ---
-
-<!-- ✏️ DRAFT FOR TRAISHIK TO EDIT. Then set draft: false above. -->
 
 At large companies, a referral is often the difference between an application a person reads and one that waits in a queue. Most employees are happy to refer good candidates; many companies pay them a bonus when a referral is hired. The trick is making it easy.
 
@@ -35,4 +33,3 @@ Thank them, and tell them how it turns out, whatever the result. People who refe
 
 If you work at one of the companies on Upstream, you can share a tip or a referral link with people applying there through [Inside Track](/insiders/share/). Every note is reviewed before it appears, and a referral should never cost anyone money.
 
-<!-- ✏️ Optional: a referral that worked for you. -->

@@ -15,7 +15,7 @@ export interface Env extends BaseEnv {
 }
 
 export interface User {
-  id: string; email: string; name: string | null; prefs: string; newsletter: number; unsub_token: string;
+  id: string; email: string; name: string | null; prefs: string; newsletter: number; insights: number; unsub_token: string;
 }
 
 export const SESSION_COOKIE = '__Host-up_s';
@@ -66,7 +66,7 @@ export async function currentUser(env: Env, req: Request): Promise<User | null> 
   const sid = readCookie(req, SESSION_COOKIE);
   if (!sid || sid.length > 100) return null;
   const row = await env.DB.prepare(
-    `SELECT u.id, u.email, u.name, u.prefs, u.newsletter, u.unsub_token FROM sessions s JOIN users u ON u.id = s.user_id
+    `SELECT u.id, u.email, u.name, u.prefs, u.newsletter, u.insights, u.unsub_token FROM sessions s JOIN users u ON u.id = s.user_id
      WHERE s.id_hash = ?1 AND s.expires_at > ?2`,
   ).bind(await sha256(sid), new Date().toISOString()).first<User>();
   return row ?? null;

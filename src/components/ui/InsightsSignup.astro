@@ -1,0 +1,11 @@
+---
+/** Call to action for the insights newsletter: sign in, then switch it on in the account page. */
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+---
+<div class={`rounded-[var(--radius)] border border-hairline ${compact ? 'p-6' : 'p-8'}`}>
+  <p class="meta text-accent">Insights newsletter</p>
+  <p class={`mt-2 font-serif ${compact ? 'text-xl' : 'text-2xl'}`}>The job market, recapped every weekend</p>
+  <p class="mt-2 text-sm text-muted">A short weekly recap of who's hiring, by industry, job family and level, plus monthly, quarterly and yearly reviews. Free, from live postings, and one click to stop.</p>
+  <a href="/signin/?next=%2Faccount%2F%3Finsights%3D1" class="mt-4 inline-flex h-11 items-center rounded-full bg-accent-fill px-6 text-sm font-medium text-on-accent hover:bg-accent-fill-strong">Get the recap by email →</a>
+</div>

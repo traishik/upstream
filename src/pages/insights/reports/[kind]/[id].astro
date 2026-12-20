@@ -1,0 +1,105 @@
+---
+import Base from '@/layouts/Base.astro';
+import Bar from '@/components/ui/Bar.astro';
+import InsightsSignup from '@/components/ui/InsightsSignup.astro';
+import { allReports, fmtSigned, kindLabel, type Report } from '@/lib/reports';
+import { site } from '@site';
+import { loadManifest } from '@/lib/manifest';
+
+export function getStaticPaths() {
+  const all = allReports();
+  return all.map((r) => {
+    const same = all.filter((x) => x.kind === r.kind);
+    const i = same.findIndex((x) => x.id === r.id);
+    return { params: { kind: r.kind, id: r.id }, props: { r, newer: same[i - 1], older: same[i + 1] } };
+  });
+}
+const { r, newer, older } = Astro.props as { r: Report; newer?: Report; older?: Report };
+const hasPage = new Set(loadManifest().companies.map((c) => c.slug));
+const coHref = (slug: string) => (hasPage.has(slug) ? `/companies/${slug}/` : undefined);
+const n = (x: number) => x.toLocaleString('en-US');
+const fmtDate = (s: string) => new Date(`${s}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const partial = r.coverage.days < r.coverage.daysInPeriod;
+const maxInd = Math.max(...r.industries.map((i) => i.added), 1);
+const label = kindLabel(r.kind);
+const ld = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: `${label}: ${r.title}`, description: r.highlights[0],
+  datePublished: r.generatedAt, author: { '@type': 'Person', name: site.owner, url: `${site.url}/about/` },
+  publisher: { '@type': 'Organization', name: 'Upstream Jobs', url: `${site.url}/` },
+};
+const pctLabel = (c?: number | null) => (c == null ? '' : ` (${c > 0 ? '+' : ''}${c}%)`);
+---
+<Base title={`${label}: ${r.title}`} description={`${r.highlights[0]} ${r.highlights[1] ?? ''}`.trim().slice(0, 300)}>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <article class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
+    <a href="/insights/reports/" class="meta hover:text-ink">← All recaps</a>
+    <p class="meta mt-8 text-accent">{label}</p>
+    <h1 class="mt-2 max-w-3xl text-[length:var(--t-h1)]">{r.title}</h1>
+    <p class="meta mt-4">{fmtDate(r.start)} to {fmtDate(r.end)} · By <a class="hover:text-ink" href="/about/">{site.owner}</a></p>
+
+    <dl class="mt-10 grid gap-px overflow-hidden rounded-[var(--radius)] border border-hairline bg-hairline sm:grid-cols-2 lg:grid-cols-4">
+      <div class="bg-bg p-6"><dt class="meta">New roles</dt><dd class="mt-2 font-serif text-4xl">{n(r.totals.added)}</dd>{r.previous?.changePct != null && <dd class="meta mt-1">{r.previous.changePct > 0 ? '+' : ''}{r.previous.changePct}% vs {r.previous.title}</dd>}</div>
+      <div class="bg-bg p-6"><dt class="meta">Roles closed</dt><dd class="mt-2 font-serif text-4xl">{n(r.totals.removed)}</dd></div>
+      <div class="bg-bg p-6"><dt class="meta">Net change</dt><dd class="mt-2 font-serif text-4xl">{fmtSigned(r.totals.net)}</dd></div>
+      <div class="bg-bg p-6"><dt class="meta">New roles per day</dt><dd class="mt-2 font-serif text-4xl">{n(r.totals.perDay)}</dd></div>
+    </dl>
+
+    <div class="mt-12 grid gap-12 lg:grid-cols-[1fr_340px]">
+      <div>
+        <h2 class="text-[length:var(--t-h3)]">The {r.kind === 'weekly' ? 'week' : r.kind === 'monthly' ? 'month' : r.kind === 'quarterly' ? 'quarter' : 'year'} in brief</h2>
+        <ul class="mt-4 list-disc space-y-2 pl-5">{r.highlights.map((h) => <li>{h}</li>)}</ul>
+
+        <h2 class="mt-16 text-[length:var(--t-h3)]">By industry</h2>
+        <p class="mt-2 text-sm text-muted">New roles, with net change (opened minus closed){r.previous ? ' and the change in new roles from the previous period' : ''}.</p>
+        <ul class="mt-6">{r.industries.filter((i) => i.added || i.removed).map((i) => <Bar label={i.label} value={i.added} max={maxInd} display={`${n(i.added)} · net ${fmtSigned(i.net)}${pctLabel(i.changePct)}`} />)}</ul>
+
+        <div class="mt-16 grid gap-12 md:grid-cols-2">
+          <div>
+            <h2 class="text-[length:var(--t-h3)]">Most new roles</h2>
+            <ul class="mt-6">{r.companies.mostAdded.slice(0, 12).map((c) => <Bar label={c.label} value={c.added} max={r.companies.mostAdded[0]?.added || 1} href={coHref(c.id)} />)}</ul>
+          </div>
+          <div>
+            <h2 class="text-[length:var(--t-h3)]">Biggest net growth</h2>
+            <ul class="mt-6">{r.companies.mostNet.map((c) => <Bar label={c.label} value={c.net} max={r.companies.mostNet[0]?.net || 1} display={fmtSigned(c.net)} tone="live" href={coHref(c.id)} />)}</ul>
+            {r.companies.mostRemoved.length > 0 && <>
+              <h2 class="mt-12 text-[length:var(--t-h3)]">Closed more than opened</h2>
+              <ul class="mt-6">{r.companies.mostRemoved.slice(0, 6).map((c) => <Bar label={c.label} value={-c.net} max={-(r.companies.mostRemoved[0]?.net ?? -1) || 1} display={fmtSigned(c.net)} tone="muted" href={coHref(c.id)} />)}</ul>
+            </>}
+          </div>
+        </div>
+
+        {r.functions ? (
+          <>
+            <h2 class="mt-16 text-[length:var(--t-h3)]">By job family</h2>
+            <ul class="mt-6">{r.functions.filter((f) => f.added).map((f) => <Bar label={f.label} value={f.added} max={r.functions![0]?.added || 1} display={`${n(f.added)} · net ${fmtSigned(f.net)}${pctLabel(f.changePct)}`} href={`/jobs/?function=${f.id}`} />)}</ul>
+            <div class="mt-16 grid gap-12 md:grid-cols-2">
+              <div>
+                <h2 class="text-[length:var(--t-h3)]">By level</h2>
+                <ul class="mt-6">{r.levels!.map((l) => <Bar label={l.label} value={l.added} max={Math.max(...r.levels!.map((x) => x.added), 1)} display={`${n(l.added)} · net ${fmtSigned(l.net)}`} tone="live" />)}</ul>
+              </div>
+              <div>
+                <h2 class="text-[length:var(--t-h3)]">Most-posted positions</h2>
+                <ul class="mt-6">{r.positions!.map((p) => <Bar label={`${p.levelLabel} · ${p.fnLabel}`} value={p.added} max={r.positions![0]?.added || 1} href={`/jobs/?function=${p.fn}&level=${p.level}`} />)}</ul>
+              </div>
+            </div>
+          </>
+        ) : (
+          <p class="mt-16 max-w-2xl text-sm text-muted">Job-family and level breakdowns start with data from December 20, 2026, when we began recording them. This period has company and industry figures only.</p>
+        )}
+
+        <div class="prose-job mt-16 max-w-2xl text-sm text-muted">
+          <h2 class="text-[length:var(--t-h3)] text-ink">How we count</h2>
+          <p>A role is "new" the first time it appears on a company's careers page and passes our live check, and "closed" when the company takes it down. Roles that appear or disappear because a whole company joined or left our coverage (a new company added, a careers site we couldn't read) aren't counted as hiring: {n(r.totals.coverageAdded)} and {n(r.totals.coverageRemoved)} roles in this period. Live roles went from {n(r.totals.liveStart)} to {n(r.totals.liveEnd)}.</p>
+          {partial && <p>This period has {r.coverage.days} of {r.coverage.daysInPeriod} days of data ({fmtDate(r.coverage.first)} to {fmtDate(r.coverage.last)}); our tracking began on {fmtDate(r.coverage.trackingStarted)}.</p>}
+          <p>We follow large US employers, not the whole market, and only their US roles. Industries are assigned by each company's main business.</p>
+        </div>
+
+        <nav class="mt-12 flex flex-wrap justify-between gap-4 border-t border-hairline pt-6 text-sm">
+          {older ? <a class="link" href={`/insights/reports/${older.kind}/${older.id}/`}>← {older.title}</a> : <span />}
+          {newer && <a class="link" href={`/insights/reports/${newer.kind}/${newer.id}/`}>{newer.title} →</a>}
+        </nav>
+      </div>
+      <aside class="space-y-6"><InsightsSignup compact /></aside>
+    </div>
+  </article>
+</Base>

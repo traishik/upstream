@@ -1,0 +1,29 @@
+# Industry for each company, used by the insight reports (scripts/reports.ts, /insights/reports/).
+# One industry per company, by its main business. Add new companies here when you add them to companies.yaml;
+# a company missing here is reported under "Other".
+industries:
+  - { id: software-internet, label: "Software & Internet" }
+  - { id: ai, label: "AI labs & AI platforms" }
+  - { id: semiconductors-hardware, label: "Semiconductors & Hardware" }
+  - { id: financial-services, label: "Banking, Payments & Fintech" }
+  - { id: healthcare-life-sciences, label: "Healthcare & Life Sciences" }
+  - { id: consumer-retail, label: "Consumer & Retail" }
+  - { id: industrials-aerospace-energy, label: "Industrials, Aerospace & Energy" }
+  - { id: mobility-transportation, label: "Mobility & Transportation" }
+  - { id: media-gaming, label: "Media, Gaming & Entertainment" }
+  - { id: professional-services, label: "Professional Services" }
+
+companies:
+  software-internet: [google, microsoft, meta, oracle, salesforce, adobe, airbnb, snowflake, servicenow, workday, intuit, pinterest, snap, doordash,
+    dropbox, crowdstrike, palo-alto-networks, datadog, cloudflare, mongodb, reddit, figma, instacart, zoom, tiktok, databricks, rippling, notion,
+    discord, ebay, expedia, zscaler, rubrik, okta, gusto, duolingo, asana, nextdoor, amplitude, elastic, squarespace, faire, airtable, ibm, palantir, toast]
+  ai: [openai, anthropic, scale-ai, xai, perplexity, together-ai, decagon, sierra, abridge]
+  semiconductors-hardware: [nvidia, apple, broadcom, micron, amd, intel, cisco, lam-research, applied-materials, texas-instruments, kla, qualcomm, marvell, hp, verkada, whoop, peloton]
+  financial-services: [berkshire-hathaway, jpmorgan-chase, visa, mastercard, bank-of-america, morgan-stanley, goldman-sachs, wells-fargo, citigroup, american-express,
+    paypal, block, coinbase, robinhood, stripe, ramp, plaid, capital-one, sofi, point72, chime, affirm, jane-street, akuna-capital, ripple, brex]
+  healthcare-life-sciences: [eli-lilly, johnson-and-johnson, abbvie, unitedhealth-group, merck, bristol-myers-squibb, abbott, flatiron-health]
+  consumer-retail: [amazon, walmart, costco, coca-cola, procter-and-gamble, home-depot, philip-morris-international]
+  industrials-aerospace-energy: [exxon-mobil, caterpillar, chevron, ge-aerospace, ge-vernova, rtx, linde, spacex, anduril]
+  mobility-transportation: [tesla, uber, lyft, general-motors, lucid-motors, zoox, nuro, flexport]
+  media-gaming: [netflix, roblox, epic-games, riot-games, twitch]
+  professional-services: [pwc]

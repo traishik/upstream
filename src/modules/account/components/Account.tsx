@@ -10,6 +10,7 @@ export default function Account({ functions, levels, workplace, companies, locat
   const [me, setMe] = useState<Me | null>(null);
   const [prefs, setPrefs] = useState<Prefs>({});
   const [newsletter, setNewsletter] = useState(false);
+  const [insights, setInsights] = useState(false);
   const [status, setStatus] = useState('');
   const [confirmDelete, setConfirmDelete] = useState(false);
 
@@ -19,6 +20,18 @@ export default function Account({ functions, levels, workplace, companies, locat
       setMe(m);
       setPrefs(m.user.prefs ?? {});
       setNewsletter(m.user.newsletter);
+      setInsights(m.user.insights);
+      // Arriving from "Get the recap by email" on an Insights page: switch it on (that click was the opt-in).
+      if (new URLSearchParams(location.search).get('insights') === '1') {
+        history.replaceState(null, '', '/account/');
+        if (!m.user.insights) updateMe({ insights: true }).then((r) => {
+          if (!r.ok) return;
+          setInsights(true);
+          setStatus('Insights newsletter switched on. The next recap arrives this weekend.');
+          (window as any).upstreamTrack?.('insights_on', {});
+        });
+        else setStatus('You already get the insights newsletter.');
+      }
     });
   }, []);
 
@@ -27,7 +40,7 @@ export default function Account({ functions, levels, workplace, companies, locat
   const set = (k: keyof Prefs) => (v: string[]) => setPrefs((p) => ({ ...p, [k]: v }));
   const save = async () => {
     setStatus('Saving…');
-    const r = await updateMe({ prefs, newsletter });
+    const r = await updateMe({ prefs, newsletter, insights });
     setStatus(r.ok ? 'Saved.' : 'Couldn’t save. Please try again.');
     if (r.ok) (window as any).upstreamTrack?.('prefs_saved', { newsletter: newsletter ? 1 : 0 });
   };
@@ -51,10 +64,14 @@ export default function Account({ functions, levels, workplace, companies, locat
       </section>
 
       <section className="flex flex-col gap-4">
-        <h2 className="text-[length:var(--t-h3)]">Weekly email</h2>
+        <h2 className="text-[length:var(--t-h3)]">Emails</h2>
         <label className="flex items-start gap-3 text-sm">
           <input type="checkbox" checked={newsletter} onChange={(e) => setNewsletter(e.target.checked)} className="mt-0.5 size-4 accent-[var(--color-accent)]" />
           <span>Send me a weekly pick of new roles that match the preferences above. <span className="text-muted">Every email has a one-click unsubscribe.</span></span>
+        </label>
+        <label className="flex items-start gap-3 text-sm">
+          <input type="checkbox" checked={insights} onChange={(e) => setInsights(e.target.checked)} className="mt-0.5 size-4 accent-[var(--color-accent)]" />
+          <span>Send me the <a href="/insights/reports/" className="link">insights newsletter</a>: a job-market recap every weekend, plus monthly, quarterly and yearly reviews.</span>
         </label>
       </section>
 

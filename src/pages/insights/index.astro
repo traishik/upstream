@@ -2,6 +2,7 @@
 // Insights hub: original statistics computed from every live role on the board (updated with each refresh).
 import Base from '@/layouts/Base.astro';
 import { overview } from '@/lib/insights';
+import InsightsSignup from '@/components/ui/InsightsSignup.astro';
 import { loadManifest } from '@/lib/manifest';
 
 const o = overview();
@@ -10,6 +11,7 @@ const fmt = (n: number) => n.toLocaleString('en-US');
 const reports = [
   { href: '/insights/hiring/', title: 'Who is hiring right now', hint: 'New roles this week by company, job family and city, from every live posting we track.' },
   { href: '/insights/ghost-jobs/', title: 'How long roles stay open', hint: 'Which companies keep postings up for months, and which fill fast. Our ghost-job radar, company by company.' },
+  { href: '/insights/reports/', title: 'Weekly and monthly recaps', hint: 'Every weekend, what opened and closed last week by industry, job family and level. Plus monthly, quarterly and yearly reviews.' },
   { href: '/insights/pay/', title: 'Pay ranges in job postings', hint: 'Which companies publish pay, and what the ranges say by job family, from the postings themselves.' },
   { href: '/visa-sponsors/', title: 'Companies that sponsor H-1B visas', hint: 'Sponsors ranked by Department of Labor filings, with their live roles by job family.' },
 ];
@@ -44,5 +46,6 @@ const reports = [
       <h2 class="text-[length:var(--t-h3)] text-ink">How we count</h2>
       <p>Upstream reads each company's own careers site every 6 hours and checks that every apply link still works. A role counts as "new" from the first time we see it. "Time open" uses the posting date the company publishes, so it only covers roles with a date ({o.datedShare}% of them). We only follow US roles{loadManifest().includeFrontline ? '' : ', and leave out hourly frontline roles such as store and warehouse shifts'}.</p>
     </div>
+    <div class="mt-16 max-w-2xl"><InsightsSignup /></div>
   </section>
 </Base>

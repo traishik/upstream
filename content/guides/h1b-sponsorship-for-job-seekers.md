@@ -3,14 +3,10 @@ title: "H-1B sponsorship, from the job seeker's side"
 description: "What sponsorship actually involves, which companies do it, when to bring it up, and how to use public filing data to aim your applications."
 order: 1
 updated: "2026-12-20"
-draft: true
+draft: false
 ---
 
-<!-- ✏️ DRAFT FOR TRAISHIK TO EDIT. Check every fact against your own experience, add your story where it says so, then set draft: false above. -->
-
 If you need a company to sponsor your work visa, every application carries a question the posting rarely answers: *will they?* This guide is about answering it before you spend an evening on a cover letter.
-
-<!-- ✏️ Optional: one or two lines on why this matters to you personally. -->
 
 ## What "sponsorship" means for the employer
 
@@ -18,9 +14,14 @@ To hire someone on an H-1B, a US employer has to do real paperwork, and pay for 
 
 1. **A Labor Condition Application (LCA)** with the US Department of Labor, stating the role, the location and the wage. The wage has to be at least the prevailing wage for that job in that area.
 2. **A petition to USCIS** (the immigration agency) once the LCA is certified.
-3. For a new H-1B, **the yearly lottery**. Most new H-1Bs are capped, so employers register candidates in the spring and only some are selected. Universities and some research nonprofits are exempt from the cap.
+3. For a new H-1B, **the yearly lottery**. New H-1Bs are capped at 85,000 a year (65,000, plus 20,000 for people with a US master's degree or higher), so employers register candidates in March and only some are selected. Universities, their affiliated nonprofits and nonprofit or government research organizations are exempt from the cap.
 
-That cost and uncertainty is why some companies sponsor freely, some only for hard-to-fill roles, and some not at all. Rules and fees have changed more than once recently, so check the current USCIS guidance for your own situation; this guide is about finding the right employers, not legal advice.
+## What changed in 2026
+
+- **The lottery is now weighted by pay.** Starting with the March 2026 lottery (for fiscal year 2027), each registration gets one to four entries depending on the wage level of the offer: Level IV, the highest, gets four entries and Level I gets one. Higher-paid offers have better odds; lower-paid and entry-level offers have worse odds than under the old random draw.
+- **The $100,000 fee is blocked, for now.** A September 2025 presidential proclamation added a $100,000 payment for certain new H-1B petitions, and a 2026 proclamation extended it. As of December 2026, federal courts have ruled it unlawful and USCIS is not collecting it, but the government's appeals are pending.
+
+That cost and uncertainty is why some companies sponsor freely, some only for hard-to-fill roles, and some not at all. Rules and fees keep changing, so check the [USCIS H-1B page](https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations) for your own situation. This guide is about finding the right employers, not legal advice.
 
 ## The public data that helps you
 
@@ -48,4 +49,9 @@ If you already hold an H-1B with another employer, say *transfer*: moving an exi
 - **Apply early in a posting's life.** Sponsors still get far more applicants than roles. Roles posted in the last few days are where an application is most likely to be read; the [ghost-job report](/insights/ghost-jobs/) shows which companies keep postings up for months.
 - **Use referrals.** A referral gets your sponsorship question in front of a person instead of a filter.
 
-<!-- ✏️ Optional: what actually worked for you, in two or three bullets. -->
+## Sources
+
+- US Department of Labor, [LCA disclosure data](https://www.dol.gov/agencies/eta/foreign-labor/performance) ; our sponsor counts use this data through the public mirror [h1bdata.info](https://h1bdata.info)
+- USCIS, [H-1B specialty occupations](https://www.uscis.gov/working-in-the-united-states/h-1b-specialty-occupations) and [H-1B cap season](https://www.uscis.gov/working-in-the-united-states/temporary-workers/h-1b-specialty-occupations/h-1b-cap-season)
+- Weighted selection: [Baker Hostetler summary of the final rule](https://www.bakerlaw.com/insights/uscis-implements-wagelevel-h1b-lottery/) (90 FR 60864, effective February 27, 2026)
+- $100,000 fee status: [Fragomen update](https://www.fragomen.com/insights/united-states-president-trump-extends-dollar100000-h-1b-fee-but-policy-currently-vacated-by-court-order.html)

@@ -1,0 +1,47 @@
+---
+import Base from '@/layouts/Base.astro';
+import InsightsSignup from '@/components/ui/InsightsSignup.astro';
+import { KINDS, allReports, fmtSigned } from '@/lib/reports';
+
+const reports = allReports();
+const groups = KINDS.map((k) => ({ ...k, items: reports.filter((r) => r.kind === k.id) })).filter((g) => g.items.length);
+const latest = reports.find((r) => r.kind === 'weekly') ?? reports[0];
+---
+<Base title="Job market recaps: weekly, monthly, quarterly and yearly" description="Weekly recaps and monthly, quarterly and yearly reviews of US hiring at the large employers Upstream follows: new and closed roles by industry, company, job family and level.">
+  <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
+    <a href="/insights/" class="meta hover:text-ink">← Insights</a>
+    <h1 class="mt-6 max-w-3xl text-[length:var(--t-h1)]">Job market recaps</h1>
+    <p class="mt-6 max-w-2xl text-lg text-muted">
+      Every weekend, a recap of the week's hiring at the companies we follow: what opened, what closed, and where. At the end of each month, quarter and year, a longer review.
+      Built from the roles we track every 6 hours on each company's own careers page.
+    </p>
+
+    {latest && (
+      <a href={`/insights/reports/${latest.kind}/${latest.id}/`} class="group mt-12 block rounded-[var(--radius)] border border-hairline p-8 transition-colors duration-200 hover:bg-surface">
+        <p class="meta text-accent">Latest</p>
+        <h2 class="mt-2 text-[length:var(--t-h2)] transition-colors group-hover:text-accent">{latest.title}</h2>
+        <p class="mt-3 max-w-2xl text-muted">{latest.highlights[0]}</p>
+      </a>
+    )}
+
+    <div class="mt-16 grid gap-12 lg:grid-cols-[1fr_340px]">
+      <div class="space-y-12">
+        {groups.map((g) => (
+          <div>
+            <h2 class="text-[length:var(--t-h3)]">{g.plural}</h2>
+            <ul class="mt-4 divide-y divide-hairline border-y border-hairline">
+              {g.items.map((r) => (
+                <li><a href={`/insights/reports/${r.kind}/${r.id}/`} class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 py-4 hover:text-accent">
+                  <span>{r.title}</span>
+                  <span class="meta">{r.totals.added.toLocaleString('en-US')} new · net {fmtSigned(r.totals.net)}</span>
+                </a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+        {!groups.length && <p class="text-muted">The first weekly recap is published the weekend after tracking begins.</p>}
+      </div>
+      <aside><InsightsSignup compact /></aside>
+    </div>
+  </section>
+</Base>

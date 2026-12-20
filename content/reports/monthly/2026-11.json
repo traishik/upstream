@@ -1,0 +1,401 @@
+{
+  "kind": "monthly",
+  "id": "2026-11",
+  "title": "November 2026",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
+  "generatedAt": "2026-12-20T22:01:55.655Z",
+  "coverage": {
+    "days": 16,
+    "daysInPeriod": 30,
+    "detailDays": 0,
+    "first": "2026-11-15",
+    "last": "2026-11-30",
+    "trackingStarted": "2026-11-15"
+  },
+  "totals": {
+    "added": 18989,
+    "removed": 16213,
+    "net": 2776,
+    "liveStart": 40685,
+    "liveEnd": 49863,
+    "coverageAdded": 77423,
+    "coverageRemoved": 1778,
+    "perDay": 1187,
+    "busiest": {
+      "date": "2026-11-16",
+      "added": 4267
+    },
+    "weekendShare": 2
+  },
+  "industries": [
+    {
+      "id": "financial-services",
+      "label": "Banking, Payments & Fintech",
+      "added": 6060,
+      "removed": 5322,
+      "net": 738,
+      "live": 9234
+    },
+    {
+      "id": "industrials-aerospace-energy",
+      "label": "Industrials, Aerospace & Energy",
+      "added": 3779,
+      "removed": 2831,
+      "net": 948,
+      "live": 9493
+    },
+    {
+      "id": "consumer-retail",
+      "label": "Consumer & Retail",
+      "added": 3733,
+      "removed": 3237,
+      "net": 496,
+      "live": 12730
+    },
+    {
+      "id": "semiconductors-hardware",
+      "label": "Semiconductors & Hardware",
+      "added": 2227,
+      "removed": 1607,
+      "net": 620,
+      "live": 7482
+    },
+    {
+      "id": "software-internet",
+      "label": "Software & Internet",
+      "added": 2058,
+      "removed": 1886,
+      "net": 172,
+      "live": 8225
+    },
+    {
+      "id": "healthcare-life-sciences",
+      "label": "Healthcare & Life Sciences",
+      "added": 825,
+      "removed": 1023,
+      "net": -198,
+      "live": 629
+    },
+    {
+      "id": "ai",
+      "label": "AI labs & AI platforms",
+      "added": 252,
+      "removed": 221,
+      "net": 31,
+      "live": 1653
+    },
+    {
+      "id": "media-gaming",
+      "label": "Media, Gaming & Entertainment",
+      "added": 40,
+      "removed": 64,
+      "net": -24,
+      "live": 347
+    },
+    {
+      "id": "mobility-transportation",
+      "label": "Mobility & Transportation",
+      "added": 15,
+      "removed": 22,
+      "net": -7,
+      "live": 70
+    }
+  ],
+  "companies": {
+    "mostAdded": [
+      {
+        "id": "amazon",
+        "label": "Amazon",
+        "added": 3128,
+        "removed": 2810,
+        "net": 318,
+        "live": 11721
+      },
+      {
+        "id": "jpmorgan-chase",
+        "label": "JPMorgan Chase",
+        "added": 2547,
+        "removed": 1888,
+        "net": 659,
+        "live": 4118
+      },
+      {
+        "id": "wells-fargo",
+        "label": "Wells Fargo",
+        "added": 1831,
+        "removed": 1870,
+        "net": -39,
+        "live": 485
+      },
+      {
+        "id": "rtx",
+        "label": "RTX",
+        "added": 1318,
+        "removed": 1403,
+        "net": -85,
+        "live": 3256
+      },
+      {
+        "id": "anduril",
+        "label": "Anduril",
+        "added": 1040,
+        "removed": 354,
+        "net": 686,
+        "live": 2440
+      },
+      {
+        "id": "nvidia",
+        "label": "NVIDIA",
+        "added": 809,
+        "removed": 217,
+        "net": 592,
+        "live": 1352
+      },
+      {
+        "id": "spacex",
+        "label": "SpaceX",
+        "added": 800,
+        "removed": 351,
+        "net": 449,
+        "live": 3088
+      },
+      {
+        "id": "oracle",
+        "label": "Oracle",
+        "added": 683,
+        "removed": 646,
+        "net": 37,
+        "live": 2081
+      },
+      {
+        "id": "citigroup",
+        "label": "Citigroup",
+        "added": 674,
+        "removed": 463,
+        "net": 211,
+        "live": 1201
+      },
+      {
+        "id": "johnson-and-johnson",
+        "label": "Johnson & Johnson",
+        "added": 558,
+        "removed": 675,
+        "net": -117,
+        "live": 431
+      },
+      {
+        "id": "home-depot",
+        "label": "Home Depot",
+        "added": 493,
+        "removed": 288,
+        "net": 205,
+        "live": 742
+      },
+      {
+        "id": "apple",
+        "label": "Apple",
+        "added": 425,
+        "removed": 393,
+        "net": 32,
+        "live": 3367
+      },
+      {
+        "id": "caterpillar",
+        "label": "Caterpillar",
+        "added": 379,
+        "removed": 462,
+        "net": -83,
+        "live": 336
+      },
+      {
+        "id": "cisco",
+        "label": "Cisco",
+        "added": 376,
+        "removed": 444,
+        "net": -68,
+        "live": 417
+      },
+      {
+        "id": "merck",
+        "label": "Merck",
+        "added": 267,
+        "removed": 348,
+        "net": -81,
+        "live": 198
+      }
+    ],
+    "mostNet": [
+      {
+        "id": "anduril",
+        "label": "Anduril",
+        "added": 1040,
+        "removed": 354,
+        "net": 686,
+        "live": 2440
+      },
+      {
+        "id": "jpmorgan-chase",
+        "label": "JPMorgan Chase",
+        "added": 2547,
+        "removed": 1888,
+        "net": 659,
+        "live": 4118
+      },
+      {
+        "id": "nvidia",
+        "label": "NVIDIA",
+        "added": 809,
+        "removed": 217,
+        "net": 592,
+        "live": 1352
+      },
+      {
+        "id": "spacex",
+        "label": "SpaceX",
+        "added": 800,
+        "removed": 351,
+        "net": 449,
+        "live": 3088
+      },
+      {
+        "id": "amazon",
+        "label": "Amazon",
+        "added": 3128,
+        "removed": 2810,
+        "net": 318,
+        "live": 11721
+      },
+      {
+        "id": "citigroup",
+        "label": "Citigroup",
+        "added": 674,
+        "removed": 463,
+        "net": 211,
+        "live": 1201
+      },
+      {
+        "id": "home-depot",
+        "label": "Home Depot",
+        "added": 493,
+        "removed": 288,
+        "net": 205,
+        "live": 742
+      },
+      {
+        "id": "databricks",
+        "label": "Databricks",
+        "added": 132,
+        "removed": 55,
+        "net": 77,
+        "live": 441
+      },
+      {
+        "id": "broadcom",
+        "label": "Broadcom",
+        "added": 95,
+        "removed": 42,
+        "net": 53,
+        "live": 276
+      },
+      {
+        "id": "intel",
+        "label": "Intel",
+        "added": 165,
+        "removed": 114,
+        "net": 51,
+        "live": 474
+      }
+    ],
+    "mostRemoved": [
+      {
+        "id": "johnson-and-johnson",
+        "label": "Johnson & Johnson",
+        "added": 558,
+        "removed": 675,
+        "net": -117,
+        "live": 431
+      },
+      {
+        "id": "rtx",
+        "label": "RTX",
+        "added": 1318,
+        "removed": 1403,
+        "net": -85,
+        "live": 3256
+      },
+      {
+        "id": "caterpillar",
+        "label": "Caterpillar",
+        "added": 379,
+        "removed": 462,
+        "net": -83,
+        "live": 336
+      },
+      {
+        "id": "mastercard",
+        "label": "Mastercard",
+        "added": 21,
+        "removed": 103,
+        "net": -82,
+        "live": 154
+      },
+      {
+        "id": "merck",
+        "label": "Merck",
+        "added": 267,
+        "removed": 348,
+        "net": -81,
+        "live": 198
+      },
+      {
+        "id": "amd",
+        "label": "AMD",
+        "added": 174,
+        "removed": 242,
+        "net": -68,
+        "live": 605
+      },
+      {
+        "id": "cisco",
+        "label": "Cisco",
+        "added": 376,
+        "removed": 444,
+        "net": -68,
+        "live": 417
+      },
+      {
+        "id": "wells-fargo",
+        "label": "Wells Fargo",
+        "added": 1831,
+        "removed": 1870,
+        "net": -39,
+        "live": 485
+      },
+      {
+        "id": "coca-cola",
+        "label": "Coca-Cola",
+        "added": 82,
+        "removed": 106,
+        "net": -24,
+        "live": 61
+      },
+      {
+        "id": "stripe",
+        "label": "Stripe",
+        "added": 75,
+        "removed": 98,
+        "net": -23,
+        "live": 372
+      }
+    ]
+  },
+  "highlights": [
+    "The companies we follow posted 18,989 new roles and closed 16,213 between Nov 15 and Nov 30 (our tracking began Nov 15, 2026), a net change of +2,776.",
+    "Banking, Payments & Fintech posted the most new roles (6,060, 32% of the total).",
+    "Industrials, Aerospace & Energy grew the most relative to its size: +948 roles, net.",
+    "Healthcare & Life Sciences closed more roles than it opened (−198).",
+    "Amazon posted the most new roles of any company: 3,128."
+  ],
+  "sentAt": "not-sent (backfill)"
+}

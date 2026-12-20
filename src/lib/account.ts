@@ -7,7 +7,7 @@ import { readSaved, writeSaved, type SavedEntry } from './jobs';
 export interface Prefs { functions?: string[]; levels?: string[]; locations?: string[]; workplace?: string[]; companies?: string[] }
 export interface Me {
   configured: { email: boolean; google: boolean };
-  user: null | { email: string; name: string | null; newsletter: boolean; prefs: Prefs };
+  user: null | { email: string; name: string | null; newsletter: boolean; insights: boolean; prefs: Prefs };
 }
 
 const OFF: Me = { configured: { email: false, google: false }, user: null };
@@ -54,7 +54,7 @@ export async function mergeLocalSaves(): Promise<number> {
   return r.ok ? local.length : 0;
 }
 
-export const updateMe = (patch: { prefs?: Prefs; newsletter?: boolean }) => send('PATCH', '/api/me', patch);
+export const updateMe = (patch: { prefs?: Prefs; newsletter?: boolean; insights?: boolean }) => send('PATCH', '/api/me', patch);
 export const deleteAccount = () => send('DELETE', '/api/me');
 export const signOut = () => send('POST', '/api/auth/logout');
 export const requestLink = (body: Record<string, string>) => send('POST', '/api/auth/email', body);

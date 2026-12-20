@@ -3,20 +3,16 @@ title: "How to spot a ghost job before you apply"
 description: "Postings that stay up for months, roles that never close, listings copied across job boards: the signs, why companies do it, and where your time is better spent."
 order: 2
 updated: "2026-12-20"
-draft: true
+draft: false
 ---
-
-<!-- ✏️ DRAFT FOR TRAISHIK TO EDIT. Add your own experience where marked, then set draft: false above. -->
 
 A "ghost job" is a posting for a role nobody is actively trying to fill. It might be a position that was filled quietly, a team that lost its budget, a listing kept up to collect résumés, or one copied onto a job board long after the company took it down. You can't always tell from the outside, but you can stack the odds.
 
-<!-- ✏️ Optional: a ghost job you applied to, and how you found out. -->
-
 ## The signs
 
-**It has been open a long time.** Most real roles at large companies get filled or reworked within a couple of months. On Upstream, the typical live role has been up for about [six weeks](/insights/). A posting that has been open for four months or more isn't necessarily fake, but it's either hard to fill, an "evergreen" role the company hires for continuously, or forgotten.
+**It has been open a long time.** On Upstream, half of all live roles at the companies we follow have been up for about six weeks or less (the current figure is on [Insights](/insights/)). A posting that has been open for four months or more isn't necessarily fake, but it's either hard to fill, an "evergreen" role the company hires for continuously, or forgotten.
 
-**It isn't on the company's own site.** Aggregators copy listings and don't always remove them when the company does. If you can't find the role on the company's careers page, assume it's gone. Every role on Upstream comes from the company's own careers page and is re-checked every few hours, and we drop it as soon as the company does.
+**It isn't on the company's own site.** Aggregators copy listings and don't always remove them when the company does. If you can't find the role on the company's careers page, assume it's gone. Every role on Upstream comes from the company's own careers page and is re-checked every few hours, and we drop it within hours of the company taking it down.
 
 **It's vague in specific ways.** No team, no manager, no location beyond "United States", a description that could fit five different jobs. Real hiring managers usually know what they need.
 

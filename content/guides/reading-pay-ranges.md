@@ -3,10 +3,8 @@ title: "How to read the pay range in a job posting"
 description: "Why ranges are so wide, what the numbers usually leave out, which states require them, and how to use a posted range when you negotiate."
 order: 4
 updated: "2026-12-20"
-draft: true
+draft: false
 ---
-
-<!-- ✏️ DRAFT FOR TRAISHIK TO EDIT. Then set draft: false above. -->
 
 More and more postings include a pay range, largely because several US states now require it. That's useful, but a range like "$140,000 – $260,000" can raise more questions than it answers. Here's how to read one.
 
@@ -22,7 +20,9 @@ Most ranges are **base salary only**. At many tech companies, equity and bonus c
 
 ## Where ranges are required
 
-California, Colorado, Washington, New York and Illinois are among the states that require pay ranges in job postings, and more have followed. The details differ (some apply to all employers above a size, some to roles that *could* be filled in the state, including remote roles). If a posting for a role in one of those states has no range, it's reasonable to ask the recruiter for it.
+As of late 2026, roughly 14 states and Washington, DC require a pay range in job postings. They include California, Colorado, Hawaii, Illinois, Maryland, Massachusetts, Minnesota, New Jersey, New York, Vermont and Washington, with Maine and Connecticut adding the requirement in 2026 and Delaware due in 2027. Rhode Island and Nevada require employers to share the range when an applicant asks.
+
+The details differ by state: who is covered depends on company size, and several laws apply to remote roles that *could* be filled by someone in the state. If a posting covered by one of these laws has no range, it's reasonable to ask the recruiter for it. Check your state labor department's page for the exact rules.
 
 ## Using a range when you negotiate
 
@@ -31,4 +31,7 @@ California, Colorado, Washington, New York and Illinois are among the states tha
 3. **Compare like with like.** Upstream's [pay report](/insights/pay/) shows the typical ranges companies post by job family, from thousands of live postings. Use it as a sense check, not a promise.
 4. **Negotiate the whole package.** If base is fixed, sign-on bonus, equity, start date and title sometimes aren't.
 
-<!-- ✏️ Optional: one thing you learned about negotiating. -->
+## Sources
+
+- State-by-state summaries: [Rippling pay transparency guide](https://www.rippling.com/blog/pay-transparency-laws-state-by-state-guide), [Clockspot](https://www.clockspot.com/articles/pay-transparency-laws-by-state)
+- Pay ranges by job family from live postings: [Upstream pay report](/insights/pay/)

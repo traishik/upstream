@@ -3,14 +3,10 @@ title: "Why applying on the company's own site matters"
 description: "Job boards copy listings, add steps and lose track of closed roles. What changes when you apply at the source, and how to make that application count."
 order: 3
 updated: "2026-12-20"
-draft: true
+draft: false
 ---
 
-<!-- ✏️ DRAFT FOR TRAISHIK TO EDIT. This one explains why Upstream exists; make it sound like you. Then set draft: false above. -->
-
 Most large job boards don't hire anyone. They collect listings from company careers pages, re-publish them, and send your application back to the same place, sometimes through extra forms, sometimes not at all. Upstream was built on a simple rule: every role comes straight from the company's own careers page, and the Apply button goes straight back to it.
-
-<!-- ✏️ Your origin story in two or three sentences: why you built Upstream. -->
 
 ## What goes wrong with copies
 
