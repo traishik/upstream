@@ -14,7 +14,7 @@ export const copy = {
     primaryCta: 'Browse live roles',
     secondaryCta: 'How we verify',
   },
-  trust: ['Straight from career pages', 'Verified live every few hours', 'Built by a job seeker, for job seekers'],
+  trust: ['Straight from career pages', 'Verified live every few hours', 'Free for everyone looking for work'],
   entryPaths: [
     { label: 'Students & New Grads', hint: 'Internships, new grad and early-career roles', href: '/jobs/?level=internship,new-grad' },
     { label: 'Experienced', hint: 'Mid, senior, staff and principal roles', href: '/jobs/?level=mid,senior,staff' },

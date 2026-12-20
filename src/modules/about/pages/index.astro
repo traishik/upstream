@@ -12,7 +12,7 @@ const person = {
   },
 };
 ---
-<Base title={`${site.owner}, founder`} description={`${site.owner} built ${site.name}, a free job board of roles verified straight from company careers pages. The story, background and how the site works.`}>
+<Base title={`About ${site.name} Jobs`} description={`${site.owner} built ${site.name}, a free job board of roles verified straight from company careers pages. The story, background and how the site works.`}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(person)} />
   <section class="mx-auto max-w-6xl px-4 pb-24 pt-16 sm:px-8">
     <div class="grid gap-12 md:grid-cols-[280px_1fr]">
@@ -27,7 +27,7 @@ const person = {
       </div>
       <div>
         <p class="meta flex items-center gap-4"><span class="rule-accent inline-block"></span>About</p>
-        <h1 class="mt-6 text-[length:var(--t-h1)]">Built by a job seeker, for job seekers.</h1>
+        <h1 class="mt-6 text-[length:var(--t-h1)]">Built for everyone looking for work.</h1>
         <div class="prose-job about mt-10 max-w-2xl"><Content /></div>
         <div id="how-we-verify" class="mt-16 max-w-2xl rounded-[var(--radius)] border border-hairline bg-surface p-8">
           <h2 class="text-[length:var(--t-h2)]">How we verify</h2>

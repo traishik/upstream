@@ -24,7 +24,7 @@ const maxInd = Math.max(...r.industries.map((i) => i.added), 1);
 const label = kindLabel(r.kind);
 const ld = {
   '@context': 'https://schema.org', '@type': 'Article', headline: `${label}: ${r.title}`, description: r.highlights[0],
-  datePublished: r.generatedAt, author: { '@type': 'Person', name: site.owner, url: `${site.url}/about/` },
+  datePublished: r.generatedAt, author: { '@type': 'Organization', name: 'Upstream Jobs', url: `${site.url}/` },
   publisher: { '@type': 'Organization', name: 'Upstream Jobs', url: `${site.url}/` },
 };
 const pctLabel = (c?: number | null) => (c == null ? '' : ` (${c > 0 ? '+' : ''}${c}%)`);
@@ -35,7 +35,7 @@ const pctLabel = (c?: number | null) => (c == null ? '' : ` (${c > 0 ? '+' : ''}
     <a href="/insights/reports/" class="meta hover:text-ink">← All recaps</a>
     <p class="meta mt-8 text-accent">{label}</p>
     <h1 class="mt-2 max-w-3xl text-[length:var(--t-h1)]">{r.title}</h1>
-    <p class="meta mt-4">{fmtDate(r.start)} to {fmtDate(r.end)} · By <a class="hover:text-ink" href="/about/">{site.owner}</a></p>
+    <p class="meta mt-4">{fmtDate(r.start)} to {fmtDate(r.end)} · By Upstream</p>
 
     <dl class="mt-10 grid gap-px overflow-hidden rounded-[var(--radius)] border border-hairline bg-hairline sm:grid-cols-2 lg:grid-cols-4">
       <div class="bg-bg p-6"><dt class="meta">New roles</dt><dd class="mt-2 font-serif text-4xl">{n(r.totals.added)}</dd>{r.previous?.changePct != null && <dd class="meta mt-1">{r.previous.changePct > 0 ? '+' : ''}{r.previous.changePct}% vs {r.previous.title}</dd>}</div>
