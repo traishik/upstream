@@ -1,0 +1,721 @@
+{
+  "kind": "monthly",
+  "id": "2026-12",
+  "title": "December 2026",
+  "start": "2026-12-01",
+  "end": "2026-12-31",
+  "generatedAt": "2027-01-01T15:34:36.229Z",
+  "coverage": {
+    "days": 31,
+    "daysInPeriod": 31,
+    "detailDays": 11,
+    "first": "2026-12-01",
+    "last": "2026-12-31",
+    "trackingStarted": "2026-11-15"
+  },
+  "totals": {
+    "added": 31590,
+    "removed": 32316,
+    "net": -726,
+    "liveStart": 49863,
+    "liveEnd": 54723,
+    "coverageAdded": 28624,
+    "coverageRemoved": 9680,
+    "perDay": 1019,
+    "busiest": {
+      "date": "2026-12-10",
+      "added": 2189
+    },
+    "weekendShare": 2
+  },
+  "industries": [
+    {
+      "id": "financial-services",
+      "label": "Banking, Payments & Fintech",
+      "added": 8276,
+      "removed": 8608,
+      "net": -332,
+      "live": 10336,
+      "prevAdded": 6060,
+      "changePct": 37
+    },
+    {
+      "id": "consumer-retail",
+      "label": "Consumer & Retail",
+      "added": 6473,
+      "removed": 6610,
+      "net": -137,
+      "live": 12579,
+      "prevAdded": 3733,
+      "changePct": 73
+    },
+    {
+      "id": "software-internet",
+      "label": "Software & Internet",
+      "added": 5554,
+      "removed": 5601,
+      "net": -47,
+      "live": 9326,
+      "prevAdded": 2058,
+      "changePct": 170
+    },
+    {
+      "id": "industrials-aerospace-energy",
+      "label": "Industrials, Aerospace & Energy",
+      "added": 5351,
+      "removed": 5493,
+      "net": -142,
+      "live": 9283,
+      "prevAdded": 3779,
+      "changePct": 42
+    },
+    {
+      "id": "semiconductors-hardware",
+      "label": "Semiconductors & Hardware",
+      "added": 3231,
+      "removed": 3151,
+      "net": 80,
+      "live": 7891,
+      "prevAdded": 2227,
+      "changePct": 45
+    },
+    {
+      "id": "healthcare-life-sciences",
+      "label": "Healthcare & Life Sciences",
+      "added": 1724,
+      "removed": 1935,
+      "net": -211,
+      "live": 1701,
+      "prevAdded": 825,
+      "changePct": 109
+    },
+    {
+      "id": "ai",
+      "label": "AI labs & AI platforms",
+      "added": 480,
+      "removed": 412,
+      "net": 68,
+      "live": 1769,
+      "prevAdded": 252,
+      "changePct": 90
+    },
+    {
+      "id": "mobility-transportation",
+      "label": "Mobility & Transportation",
+      "added": 396,
+      "removed": 369,
+      "net": 27,
+      "live": 1396,
+      "prevAdded": 15,
+      "changePct": 2540
+    },
+    {
+      "id": "media-gaming",
+      "label": "Media, Gaming & Entertainment",
+      "added": 105,
+      "removed": 137,
+      "net": -32,
+      "live": 442,
+      "prevAdded": 40,
+      "changePct": 163
+    }
+  ],
+  "companies": {
+    "mostAdded": [
+      {
+        "id": "amazon",
+        "label": "Amazon",
+        "added": 5773,
+        "removed": 5782,
+        "net": -9,
+        "live": 11686
+      },
+      {
+        "id": "wells-fargo",
+        "label": "Wells Fargo",
+        "added": 3019,
+        "removed": 2803,
+        "net": 216,
+        "live": 423
+      },
+      {
+        "id": "oracle",
+        "label": "Oracle",
+        "added": 2332,
+        "removed": 2144,
+        "net": 188,
+        "live": 2249
+      },
+      {
+        "id": "jpmorgan-chase",
+        "label": "JPMorgan Chase",
+        "added": 2221,
+        "removed": 2522,
+        "net": -301,
+        "live": 3896
+      },
+      {
+        "id": "rtx",
+        "label": "RTX",
+        "added": 1740,
+        "removed": 2523,
+        "net": -783,
+        "live": 2476
+      },
+      {
+        "id": "spacex",
+        "label": "SpaceX",
+        "added": 1399,
+        "removed": 873,
+        "net": 526,
+        "live": 3595
+      },
+      {
+        "id": "apple",
+        "label": "Apple",
+        "added": 917,
+        "removed": 766,
+        "net": 151,
+        "live": 3496
+      },
+      {
+        "id": "anduril",
+        "label": "Anduril",
+        "added": 868,
+        "removed": 838,
+        "net": 30,
+        "live": 2467
+      },
+      {
+        "id": "citigroup",
+        "label": "Citigroup",
+        "added": 792,
+        "removed": 845,
+        "net": -53,
+        "live": 1152
+      },
+      {
+        "id": "johnson-and-johnson",
+        "label": "Johnson & Johnson",
+        "added": 772,
+        "removed": 835,
+        "net": -63,
+        "live": 326
+      },
+      {
+        "id": "cisco",
+        "label": "Cisco",
+        "added": 769,
+        "removed": 849,
+        "net": -80,
+        "live": 323
+      },
+      {
+        "id": "ge-vernova",
+        "label": "GE Vernova",
+        "added": 629,
+        "removed": 549,
+        "net": 80,
+        "live": 365
+      },
+      {
+        "id": "caterpillar",
+        "label": "Caterpillar",
+        "added": 591,
+        "removed": 578,
+        "net": 13,
+        "live": 318
+      },
+      {
+        "id": "nvidia",
+        "label": "NVIDIA",
+        "added": 487,
+        "removed": 373,
+        "net": 114,
+        "live": 1460
+      },
+      {
+        "id": "merck",
+        "label": "Merck",
+        "added": 477,
+        "removed": 451,
+        "net": 26,
+        "live": 207
+      }
+    ],
+    "mostNet": [
+      {
+        "id": "spacex",
+        "label": "SpaceX",
+        "added": 1399,
+        "removed": 873,
+        "net": 526,
+        "live": 3595
+      },
+      {
+        "id": "wells-fargo",
+        "label": "Wells Fargo",
+        "added": 3019,
+        "removed": 2803,
+        "net": 216,
+        "live": 423
+      },
+      {
+        "id": "oracle",
+        "label": "Oracle",
+        "added": 2332,
+        "removed": 2144,
+        "net": 188,
+        "live": 2249
+      },
+      {
+        "id": "airbnb",
+        "label": "Airbnb",
+        "added": 244,
+        "removed": 61,
+        "net": 183,
+        "live": 85
+      },
+      {
+        "id": "apple",
+        "label": "Apple",
+        "added": 917,
+        "removed": 766,
+        "net": 151,
+        "live": 3496
+      },
+      {
+        "id": "nvidia",
+        "label": "NVIDIA",
+        "added": 487,
+        "removed": 373,
+        "net": 114,
+        "live": 1460
+      },
+      {
+        "id": "anthropic",
+        "label": "Anthropic",
+        "added": 230,
+        "removed": 130,
+        "net": 100,
+        "live": 619
+      },
+      {
+        "id": "ge-vernova",
+        "label": "GE Vernova",
+        "added": 629,
+        "removed": 549,
+        "net": 80,
+        "live": 365
+      },
+      {
+        "id": "paypal",
+        "label": "PayPal",
+        "added": 222,
+        "removed": 149,
+        "net": 73,
+        "live": 301
+      },
+      {
+        "id": "kla",
+        "label": "KLA",
+        "added": 193,
+        "removed": 142,
+        "net": 51,
+        "live": 532
+      }
+    ],
+    "mostRemoved": [
+      {
+        "id": "rtx",
+        "label": "RTX",
+        "added": 1740,
+        "removed": 2523,
+        "net": -783,
+        "live": 2476
+      },
+      {
+        "id": "jpmorgan-chase",
+        "label": "JPMorgan Chase",
+        "added": 2221,
+        "removed": 2522,
+        "net": -301,
+        "live": 3896
+      },
+      {
+        "id": "tiktok",
+        "label": "TikTok",
+        "added": 217,
+        "removed": 419,
+        "net": -202,
+        "live": 1599
+      },
+      {
+        "id": "salesforce",
+        "label": "Salesforce",
+        "added": 380,
+        "removed": 527,
+        "net": -147,
+        "live": 423
+      },
+      {
+        "id": "home-depot",
+        "label": "Home Depot",
+        "added": 464,
+        "removed": 587,
+        "net": -123,
+        "live": 640
+      },
+      {
+        "id": "texas-instruments",
+        "label": "Texas Instruments",
+        "added": 102,
+        "removed": 224,
+        "net": -122,
+        "live": 381
+      },
+      {
+        "id": "abbott",
+        "label": "Abbott",
+        "added": 337,
+        "removed": 458,
+        "net": -121,
+        "live": 848
+      },
+      {
+        "id": "morgan-stanley",
+        "label": "Morgan Stanley",
+        "added": 239,
+        "removed": 322,
+        "net": -83,
+        "live": 700
+      },
+      {
+        "id": "cisco",
+        "label": "Cisco",
+        "added": 769,
+        "removed": 849,
+        "net": -80,
+        "live": 323
+      },
+      {
+        "id": "capital-one",
+        "label": "Capital One",
+        "added": 146,
+        "removed": 219,
+        "net": -73,
+        "live": 767
+      }
+    ]
+  },
+  "highlights": [
+    "The companies we follow posted 31,590 new roles and closed 32,316 this month, a net change of −726.",
+    "That's 66% more new roles than November 2026 (18,989).",
+    "Banking, Payments & Fintech posted the most new roles (8,276, 26% of the total).",
+    "AI labs & AI platforms grew the most relative to its size: +68 roles, net.",
+    "Healthcare & Life Sciences closed more roles than it opened (−211).",
+    "Amazon posted the most new roles of any company: 5,773.",
+    "By job family, Software Engineering had the most new roles (896).",
+    "5% of new roles were internships or new-grad roles (258).",
+    "9% of new roles were fully remote."
+  ],
+  "previous": {
+    "id": "2026-11",
+    "title": "November 2026",
+    "added": 18989,
+    "removed": 16213,
+    "net": 2776,
+    "changePct": 66
+  },
+  "functions": [
+    {
+      "id": "software-engineering",
+      "label": "Software Engineering",
+      "added": 896,
+      "removed": 1286,
+      "net": -390,
+      "live": 11701
+    },
+    {
+      "id": "sales-partnerships",
+      "label": "Sales & Partnerships",
+      "added": 882,
+      "removed": 1103,
+      "net": -221,
+      "live": 6227
+    },
+    {
+      "id": "operations-supply-chain",
+      "label": "Operations & Supply Chain",
+      "added": 840,
+      "removed": 1048,
+      "net": -208,
+      "live": 6256
+    },
+    {
+      "id": "manufacturing-trades",
+      "label": "Manufacturing & Skilled Trades",
+      "added": 446,
+      "removed": 503,
+      "net": -57,
+      "live": 3175
+    },
+    {
+      "id": "data-ai-ml",
+      "label": "Data, AI & ML",
+      "added": 359,
+      "removed": 536,
+      "net": -177,
+      "live": 4873
+    },
+    {
+      "id": "hardware-silicon",
+      "label": "Hardware & Silicon",
+      "added": 308,
+      "removed": 387,
+      "net": -79,
+      "live": 4911
+    },
+    {
+      "id": "customer-success-support",
+      "label": "Customer Success & Support",
+      "added": 234,
+      "removed": 286,
+      "net": -52,
+      "live": 1554
+    },
+    {
+      "id": "finance-accounting",
+      "label": "Finance & Accounting",
+      "added": 221,
+      "removed": 322,
+      "net": -101,
+      "live": 2077
+    },
+    {
+      "id": "program-management",
+      "label": "Program & Project Management",
+      "added": 187,
+      "removed": 251,
+      "net": -64,
+      "live": 2205
+    },
+    {
+      "id": "security-it",
+      "label": "Security & IT",
+      "added": 184,
+      "removed": 252,
+      "net": -68,
+      "live": 2187
+    },
+    {
+      "id": "product-management",
+      "label": "Product Management",
+      "added": 160,
+      "removed": 212,
+      "net": -52,
+      "live": 1695
+    },
+    {
+      "id": "marketing-communications",
+      "label": "Marketing & Communications",
+      "added": 158,
+      "removed": 197,
+      "net": -39,
+      "live": 1268
+    },
+    {
+      "id": "legal-policy-compliance",
+      "label": "Legal, Policy & Compliance",
+      "added": 139,
+      "removed": 178,
+      "net": -39,
+      "live": 1091
+    },
+    {
+      "id": "healthcare-science",
+      "label": "Healthcare, Science & Research",
+      "added": 131,
+      "removed": 186,
+      "net": -55,
+      "live": 841
+    },
+    {
+      "id": "people-recruiting",
+      "label": "People & Recruiting",
+      "added": 108,
+      "removed": 117,
+      "net": -9,
+      "live": 920
+    },
+    {
+      "id": "design-research",
+      "label": "Design & Research",
+      "added": 95,
+      "removed": 147,
+      "net": -52,
+      "live": 1450
+    },
+    {
+      "id": "engineering-management",
+      "label": "Engineering Management",
+      "added": 44,
+      "removed": 82,
+      "net": -38,
+      "live": 784
+    }
+  ],
+  "levels": [
+    {
+      "id": "internship",
+      "label": "Internship",
+      "added": 100,
+      "removed": 179,
+      "net": -79,
+      "live": 1617
+    },
+    {
+      "id": "new-grad",
+      "label": "New Grad / Early Career",
+      "added": 158,
+      "removed": 222,
+      "net": -64,
+      "live": 1254
+    },
+    {
+      "id": "mid",
+      "label": "Mid",
+      "added": 2673,
+      "removed": 3437,
+      "net": -764,
+      "live": 23559
+    },
+    {
+      "id": "senior",
+      "label": "Senior",
+      "added": 1460,
+      "removed": 1876,
+      "net": -416,
+      "live": 14384
+    },
+    {
+      "id": "staff",
+      "label": "Staff / Principal",
+      "added": 350,
+      "removed": 560,
+      "net": -210,
+      "live": 5818
+    },
+    {
+      "id": "manager",
+      "label": "Manager",
+      "added": 426,
+      "removed": 561,
+      "net": -135,
+      "live": 3880
+    },
+    {
+      "id": "senior-manager",
+      "label": "Senior Manager",
+      "added": 184,
+      "removed": 224,
+      "net": -40,
+      "live": 1428
+    },
+    {
+      "id": "director",
+      "label": "Director",
+      "added": 198,
+      "removed": 327,
+      "net": -129,
+      "live": 2126
+    },
+    {
+      "id": "vp",
+      "label": "VP & Executive",
+      "added": 74,
+      "removed": 86,
+      "net": -12,
+      "live": 657
+    }
+  ],
+  "positions": [
+    {
+      "fn": "sales-partnerships",
+      "fnLabel": "Sales & Partnerships",
+      "level": "mid",
+      "levelLabel": "Mid",
+      "added": 517
+    },
+    {
+      "fn": "operations-supply-chain",
+      "fnLabel": "Operations & Supply Chain",
+      "level": "mid",
+      "levelLabel": "Mid",
+      "added": 410
+    },
+    {
+      "fn": "software-engineering",
+      "fnLabel": "Software Engineering",
+      "level": "mid",
+      "levelLabel": "Mid",
+      "added": 360
+    },
+    {
+      "fn": "manufacturing-trades",
+      "fnLabel": "Manufacturing & Skilled Trades",
+      "level": "mid",
+      "levelLabel": "Mid",
+      "added": 338
+    },
+    {
+      "fn": "software-engineering",
+      "fnLabel": "Software Engineering",
+      "level": "senior",
+      "levelLabel": "Senior",
+      "added": 337
+    },
+    {
+      "fn": "sales-partnerships",
+      "fnLabel": "Sales & Partnerships",
+      "level": "senior",
+      "levelLabel": "Senior",
+      "added": 220
+    },
+    {
+      "fn": "hardware-silicon",
+      "fnLabel": "Hardware & Silicon",
+      "level": "mid",
+      "levelLabel": "Mid",
+      "added": 166
+    },
+    {
+      "fn": "operations-supply-chain",
+      "fnLabel": "Operations & Supply Chain",
+      "level": "senior",
+      "levelLabel": "Senior",
+      "added": 146
+    },
+    {
+      "fn": "data-ai-ml",
+      "fnLabel": "Data, AI & ML",
+      "level": "mid",
+      "levelLabel": "Mid",
+      "added": 133
+    },
+    {
+      "fn": "customer-success-support",
+      "fnLabel": "Customer Success & Support",
+      "level": "mid",
+      "levelLabel": "Mid",
+      "added": 130
+    }
+  ],
+  "entryLevel": {
+    "added": 258,
+    "share": 5
+  },
+  "remoteShare": 9,
+  "sentAt": "2027-01-01T15:36:08.079Z",
+  "sentTo": 0
+}
